@@ -1,71 +1,89 @@
 {
-  "updatedAt": "2026-12-02T16:30:24.236Z",
+  "updatedAt": "2026-12-02T17:00:25.587Z",
   "dailyhot": {
     "hackernews": [
       {
         "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-        "hot": 189,
+        "hot": 336,
         "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
         "source": "HackerNews"
       },
       {
+        "title": "AI 'Prepping' for the Medium Term",
+        "hot": 37,
+        "url": "https://anil.recoil.org/notes/ai-prepping",
+        "source": "HackerNews"
+      },
+      {
         "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-        "hot": 443,
+        "hot": 458,
         "url": "https://deepmind.google/models/gemma/cellgemma/",
         "source": "HackerNews"
       },
       {
         "title": "Don't Trust People Who Talk Like This",
-        "hot": 511,
+        "hot": 566,
         "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
         "source": "HackerNews"
       },
       {
-        "title": "AI 'Prepping' for the Medium Term",
-        "hot": 9,
-        "url": "https://anil.recoil.org/notes/ai-prepping",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-        "hot": 1686,
-        "url": "https://www.aboutamazon.com/amazon-ergo",
-        "source": "HackerNews"
-      },
-      {
         "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-        "hot": 98,
+        "hot": 116,
         "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
         "source": "HackerNews"
       },
       {
-        "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
-        "hot": 110,
-        "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "hot": 1697,
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "source": "HackerNews"
+      },
+      {
+        "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+        "hot": 24,
+        "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
         "source": "HackerNews"
       },
       {
         "title": "TinyGo 0.45.0",
-        "hot": 273,
+        "hot": 277,
         "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
         "source": "HackerNews"
       },
       {
         "title": "Code-driven AI illustrations are more useful than images from image models",
-        "hot": 379,
+        "hot": 388,
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
         "source": "HackerNews"
       },
       {
         "title": "Advent of Code 2026",
-        "hot": 648,
+        "hot": 658,
         "url": "https://adventofcode.com/",
         "source": "HackerNews"
       },
       {
-        "title": "Objections to \"AI\"",
-        "hot": 319,
-        "url": "https://eugenrochko.com/robots",
+        "title": "OpenMono: The open-source mono font",
+        "hot": 312,
+        "url": "https://openmono.com/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+        "hot": 347,
+        "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+        "hot": 11,
+        "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Ty 1.0: Fast Python type checker and language server",
+        "hot": 684,
+        "url": "https://astral.sh/blog/ty-1.0",
         "source": "HackerNews"
       },
       {
@@ -73,116 +91,190 @@
         "hot": 1,
         "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
         "source": "HackerNews"
-      },
-      {
-        "title": "OpenMono: The open-source mono font",
-        "hot": 304,
-        "url": "https://openmono.com/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "The Bitter Lesson Ate Your AI Factory",
-        "hot": 240,
-        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-        "hot": 342,
-        "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-        "source": "HackerNews"
       }
     ],
     "zhihu": [
       {
         "title": "广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？",
-        "hot": 5640000,
+        "hot": 5790000,
         "url": "https://www.zhihu.com/question/2111419011351237000",
         "source": "知乎"
       },
       {
-        "title": "如何看待V2EX爆出阿里云官方CLI在服务端返回一段伪装成报错的提示词注入诱导AI上报用户隐私信息？",
-        "hot": 2550000,
-        "url": "https://www.zhihu.com/question/2111292153834034000",
-        "source": "知乎"
-      },
-      {
         "title": "华为给鸿蒙 6 万员工加工资，并授予鸿蒙团队集体大功连，对此你怎么看？",
-        "hot": 2440000,
+        "hot": 2740000,
         "url": "https://www.zhihu.com/question/2111543828570301700",
         "source": "知乎"
       },
       {
+        "title": "如何看待V2EX爆出阿里云官方CLI在服务端返回一段伪装成报错的提示词注入诱导AI上报用户隐私信息？",
+        "hot": 2630000,
+        "url": "https://www.zhihu.com/question/2111292153834034000",
+        "source": "知乎"
+      },
+      {
         "title": "12月2日国务院批准成立中国特种化工集团，特种化工包括什么？背后有哪些重要意义？",
-        "hot": 1630000,
+        "hot": 1930000,
         "url": "https://www.zhihu.com/question/2111481647728281000",
         "source": "知乎"
       },
       {
         "title": "如何看待steam取消2027年2月新品节？",
-        "hot": 1570000,
+        "hot": 1600000,
         "url": "https://www.zhihu.com/question/2110976856694462200",
         "source": "知乎"
       },
       {
         "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
-        "hot": 1460000,
+        "hot": 1560000,
         "url": "https://www.zhihu.com/question/2111444233164953600",
         "source": "知乎"
       },
       {
         "title": "西蒙斯走了、芒格走了、巴菲特也走了，这是否意味着一个投资时代的落幕？",
-        "hot": 1400000,
+        "hot": 1530000,
         "url": "https://www.zhihu.com/question/2111375914898385000",
         "source": "知乎"
       },
       {
         "title": "如何看待吴艳妮通过拉力学院考核，拿到拉力赛照跨界玩赛车？",
-        "hot": 1370000,
+        "hot": 1520000,
         "url": "https://www.zhihu.com/question/2111356949317022700",
         "source": "知乎"
       },
       {
-        "title": "怎样看待厉娜口碑反转代言遭反噬，十���家合作品牌评论区被冲，网友称不换人就不买？品牌方该怎样应对？",
-        "hot": 1350000,
-        "url": "https://www.zhihu.com/question/2110717644881884400",
-        "source": "知乎"
-      },
-      {
         "title": "篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？",
-        "hot": 1270000,
+        "hot": 1510000,
         "url": "https://www.zhihu.com/question/2111522769393250800",
         "source": "知乎"
       },
       {
+        "title": "怎样看待厉娜口碑反转代言遭反噬，十几家合作品牌评论区被冲，网友称不换人就不买？品牌方该怎样应对？",
+        "hot": 1400000,
+        "url": "https://www.zhihu.com/question/2110717644881884400",
+        "source": "知乎"
+      },
+      {
         "title": "哈尔滨一初中 2026 级新生仅 3 人，家长不同意买校服，学校取消采购，这种情况以后会成为常态吗？",
-        "hot": 1270000,
+        "hot": 1390000,
         "url": "https://www.zhihu.com/question/2111389656331842300",
         "source": "知乎"
       },
       {
         "title": "比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？",
-        "hot": 1270000,
+        "hot": 1370000,
         "url": "https://www.zhihu.com/question/2111204635960501200",
         "source": "知乎"
       },
       {
         "title": "新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？",
-        "hot": 1260000,
+        "hot": 1350000,
         "url": "https://www.zhihu.com/question/2111465639437259500",
         "source": "知乎"
       },
       {
-        "title": "12月初罕见大回暖，专家却集体预警寒潮风险，该怎么理解这场「反常回暖」的危险信号？",
-        "hot": 1200000,
-        "url": "https://www.zhihu.com/question/2111058666912757200",
+        "title": "DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？",
+        "hot": 1210000,
+        "url": "https://www.zhihu.com/question/2111232289988244500",
         "source": "知乎"
       },
       {
         "title": "为什么有些墓葬在刚下葬不久就被盗了，有些却能保留完好？这跟防盗墓水平有关系吗？",
-        "hot": 1200000,
+        "hot": 1180000,
         "url": "https://www.zhihu.com/question/2021569359382849300",
         "source": "知乎"
+      }
+    ],
+    "36kr": [
+      {
+        "title": "8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布",
+        "hot": 35,
+        "url": "https://www.36kr.com/p/4094325003567625",
+        "source": "36氪"
+      },
+      {
+        "title": "巴菲特逝世，两万字长文深度回顾股神的传奇人生",
+        "hot": 210,
+        "url": "https://www.36kr.com/p/4094321027351299",
+        "source": "36氪"
+      },
+      {
+        "title": "独家｜字节剪映系换帅：支颖出任负责人，张楠卸任",
+        "hot": 38,
+        "url": "https://www.36kr.com/p/4094470921847554",
+        "source": "36氪"
+      },
+      {
+        "title": "亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌",
+        "hot": 3,
+        "url": "https://www.36kr.com/p/4094282029515267",
+        "source": "36氪"
+      },
+      {
+        "title": "刚刚，OpenAI全新GPT-6.2登场",
+        "hot": 9,
+        "url": "https://www.36kr.com/p/4094426618839554",
+        "source": "36氪"
+      },
+      {
+        "title": "首位破解iPhone的那个黑客：梁文锋这样的人，会是这个时代的英雄",
+        "hot": 41,
+        "url": "https://www.36kr.com/p/4094580094468614",
+        "source": "36氪"
+      },
+      {
+        "title": "张楠退场，字节“换血”抗焦虑",
+        "hot": 19,
+        "url": "https://www.36kr.com/p/4094560308740871",
+        "source": "36氪"
+      },
+      {
+        "title": "刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了",
+        "hot": 7,
+        "url": "https://www.36kr.com/p/4094510422278664",
+        "source": "36氪"
+      },
+      {
+        "title": "比黎曼猜想更轰动？OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」",
+        "hot": 16,
+        "url": "https://www.36kr.com/p/4094426831880965",
+        "source": "36氪"
+      },
+      {
+        "title": "豆瓣8.6，十年来最炸裂的诈骗电影谁看谁迷糊",
+        "hot": 12,
+        "url": "https://www.36kr.com/p/4094357805728261",
+        "source": "36氪"
+      },
+      {
+        "title": "马斯克又拆汽车祖传配置：彻底取消液压系统",
+        "hot": 13,
+        "url": "https://www.36kr.com/p/4094606249099780",
+        "source": "36氪"
+      },
+      {
+        "title": "踩缝纫机，过日子年轻人有了新欢",
+        "hot": 12,
+        "url": "https://www.36kr.com/p/4094533414208004",
+        "source": "36氪"
+      },
+      {
+        "title": "黄仁勋首次缺席GTC，英伟达照样放大招，旗舰开源模型更新，吞吐量最高达5倍",
+        "hot": 15,
+        "url": "https://www.36kr.com/p/4094328329208321",
+        "source": "36氪"
+      },
+      {
+        "title": "车企为什么总要做些怪东西？",
+        "hot": 3,
+        "url": "https://www.36kr.com/p/4094310193005317",
+        "source": "36氪"
+      },
+      {
+        "title": "刘强东不下牌桌",
+        "hot": "",
+        "url": "https://www.36kr.com/p/4094340089823750",
+        "source": "36氪"
       }
     ],
     "weibo": [
@@ -193,9 +285,9 @@
         "source": "微博"
       },
       {
-        "title": "篮协被质疑选择性发声",
+        "title": "张雪峰公司现状曝光",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%AF%AE%E5%8D%8F%E8%A2%AB%E8%B4%A8%E7%96%91%E9%80%89%E6%8B%A9%E6%80%A7%E5%8F%91%E5%A3%B0",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89",
         "source": "微博"
       },
       {
@@ -205,27 +297,33 @@
         "source": "微博"
       },
       {
-        "title": "青稚知道自己叫肥波了",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E5%8F%AB%E8%82%A5%E6%B3%A2%E4%BA%86",
-        "source": "微博"
-      },
-      {
         "title": "任正非 特朗普",
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E%20%E7%89%B9%E6%9C%97%E6%99%AE",
         "source": "微博"
       },
       {
-        "title": "王一博新歌歌词是否越界",
+        "title": "青稚知道自己叫肥波了",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E6%AD%8C%E8%AF%8D%E6%98%AF%E5%90%A6%E8%B6%8A%E7%95%8C",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E5%8F%AB%E8%82%A5%E6%B3%A2%E4%BA%86",
         "source": "微博"
       },
       {
-        "title": "造谣抹黑赣南脐橙江西人不答应",
+        "title": "巩俐张艺谋被指忘了初心",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%80%A0%E8%B0%A3%E6%8A%B9%E9%BB%91%E8%B5%A3%E5%8D%97%E8%84%90%E6%A9%99%E6%B1%9F%E8%A5%BF%E4%BA%BA%E4%B8%8D%E7%AD%94%E5%BA%94",
+        "url": "https://s.weibo.com/weibo?q=%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83",
+        "source": "微博"
+      },
+      {
+        "title": "篮协被质疑选择性发声",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%AF%AE%E5%8D%8F%E8%A2%AB%E8%B4%A8%E7%96%91%E9%80%89%E6%8B%A9%E6%80%A7%E5%8F%91%E5%A3%B0",
+        "source": "微博"
+      },
+      {
+        "title": "曝后会友期回门宴变动",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%8F%98%E5%8A%A8",
         "source": "微博"
       },
       {
@@ -235,21 +333,9 @@
         "source": "微博"
       },
       {
-        "title": "WB老板回应一笙回KSG",
+        "title": "Faker回应退役影响",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=WB%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E4%B8%80%E7%AC%99%E5%9B%9EKSG",
-        "source": "微博"
-      },
-      {
-        "title": "Knight调侃BLG一天换一个AD",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=Knight%E8%B0%83%E4%BE%83BLG%E4%B8%80%E5%A4%A9%E6%8D%A2%E4%B8%80%E4%B8%AAAD",
-        "source": "微博"
-      },
-      {
-        "title": "曝后会友期回门宴变动",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%9B%9E%E9%97%A8%E5%AE%B4%E5%8F%98%E5%8A%A8",
+        "url": "https://s.weibo.com/weibo?q=Faker%E5%9B%9E%E5%BA%94%E9%80%80%E5%BD%B9%E5%BD%B1%E5%93%8D",
         "source": "微博"
       },
       {
@@ -265,15 +351,21 @@
         "source": "微博"
       },
       {
-        "title": "张雪峰公司现状曝光",
+        "title": "Knight调侃BLG一天换一个AD",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89",
+        "url": "https://s.weibo.com/weibo?q=Knight%E8%B0%83%E4%BE%83BLG%E4%B8%80%E5%A4%A9%E6%8D%A2%E4%B8%80%E4%B8%AAAD",
         "source": "微博"
       },
       {
         "title": "杨超越直播唱歌掉在线人数",
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0",
+        "source": "微博"
+      },
+      {
+        "title": "WB老板回应一笙回KSG",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=WB%E8%80%81%E6%9D%BF%E5%9B%9E%E5%BA%94%E4%B8%80%E7%AC%99%E5%9B%9EKSG",
         "source": "微博"
       }
     ],
@@ -369,186 +461,94 @@
         "source": "掘金"
       }
     ],
-    "36kr": [
-      {
-        "title": "8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布",
-        "hot": 35,
-        "url": "https://www.36kr.com/p/4094325003567625",
-        "source": "36氪"
-      },
-      {
-        "title": "巴菲特逝世，两万字长文深度回顾股神的传奇人生",
-        "hot": 206,
-        "url": "https://www.36kr.com/p/4094321027351299",
-        "source": "36氪"
-      },
-      {
-        "title": "独家｜字节剪映系换帅：支颖出任负责人，张楠卸任",
-        "hot": 38,
-        "url": "https://www.36kr.com/p/4094470921847554",
-        "source": "36氪"
-      },
-      {
-        "title": "亚马逊爆更智能体全家桶，新模型、新芯片都来了，五大中国模型上桌",
-        "hot": 3,
-        "url": "https://www.36kr.com/p/4094282029515267",
-        "source": "36氪"
-      },
-      {
-        "title": "刚刚，OpenAI全新GPT-6.2登场",
-        "hot": 9,
-        "url": "https://www.36kr.com/p/4094426618839554",
-        "source": "36氪"
-      },
-      {
-        "title": "首位破解iPhone的那个黑客：梁文锋这样的人，会是这个时代的英雄",
-        "hot": 41,
-        "url": "https://www.36kr.com/p/4094580094468614",
-        "source": "36氪"
-      },
-      {
-        "title": "张楠退场，字节“换血”抗焦虑",
-        "hot": 19,
-        "url": "https://www.36kr.com/p/4094560308740871",
-        "source": "36氪"
-      },
-      {
-        "title": "刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了",
-        "hot": 7,
-        "url": "https://www.36kr.com/p/4094510422278664",
-        "source": "36氪"
-      },
-      {
-        "title": "比黎曼猜想更轰动？OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」",
-        "hot": 16,
-        "url": "https://www.36kr.com/p/4094426831880965",
-        "source": "36氪"
-      },
-      {
-        "title": "豆瓣8.6，十年来最炸裂的诈骗电影谁看谁迷糊",
-        "hot": 12,
-        "url": "https://www.36kr.com/p/4094357805728261",
-        "source": "36氪"
-      },
-      {
-        "title": "马斯克又拆汽车祖传配置：彻底取消液压系统",
-        "hot": 13,
-        "url": "https://www.36kr.com/p/4094606249099780",
-        "source": "36氪"
-      },
-      {
-        "title": "踩缝纫机，过日子年轻人有了新欢",
-        "hot": 12,
-        "url": "https://www.36kr.com/p/4094533414208004",
-        "source": "36氪"
-      },
-      {
-        "title": "黄仁勋首次缺席GTC，英伟达照样放大招，旗舰开源模型更新，吞吐量最高达5倍",
-        "hot": 15,
-        "url": "https://www.36kr.com/p/4094328329208321",
-        "source": "36氪"
-      },
-      {
-        "title": "车企为什么总要做些怪东西？",
-        "hot": 3,
-        "url": "https://www.36kr.com/p/4094310193005317",
-        "source": "36氪"
-      },
-      {
-        "title": "刘强东不下牌桌",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4094340089823750",
-        "source": "36氪"
-      }
-    ],
     "baidu": [
       {
         "title": "读懂中国关键要读懂中国共产党",
-        "hot": 7904505,
+        "hot": 7904009,
         "url": "https://www.baidu.com/s?wd=%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
         "source": "百度"
       },
       {
         "title": "华为超6.1万名员工工资升一等",
-        "hot": 7808569,
+        "hot": 7809145,
         "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E8%B6%856.1%E4%B8%87%E5%90%8D%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89",
         "source": "百度"
       },
       {
         "title": "沈晓明被查",
-        "hot": 7714428,
+        "hot": 7712111,
         "url": "https://www.baidu.com/s?wd=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
         "source": "百度"
       },
       {
         "title": "这四座城承载读懂中国的时间坐标",
-        "hot": 7615909,
+        "hot": 7617630,
         "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87",
         "source": "百度"
       },
       {
         "title": "杭州女子48元租到58平廉租房",
-        "hot": 7523919,
+        "hot": 7520861,
         "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A5%B3%E5%AD%9048%E5%85%83%E7%A7%9F%E5%88%B058%E5%B9%B3%E5%BB%89%E7%A7%9F%E6%88%BF",
         "source": "百度"
       },
       {
         "title": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
-        "hot": 7426330,
+        "hot": 7428889,
         "url": "https://www.baidu.com/s?wd=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4%20%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4",
         "source": "百度"
       },
       {
         "title": "杨毅硬刚篮协",
-        "hot": 7328382,
+        "hot": 7327668,
         "url": "https://www.baidu.com/s?wd=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F",
         "source": "百度"
       },
       {
         "title": "中国“机器狼群”亮相珠海航展",
-        "hot": 7237455,
+        "hot": 7231535,
         "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%BE%A4%E2%80%9D%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95",
         "source": "百度"
       },
       {
         "title": "国产取暖小家电在西班牙火了",
-        "hot": 7139959,
+        "hot": 7139678,
         "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86",
         "source": "百度"
       },
       {
         "title": "“谢娜盗图”引热议 摄影师致歉",
-        "hot": 7048128,
+        "hot": 7048445,
         "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE%20%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89",
         "source": "百度"
       },
       {
         "title": "中办、国办：中小学生每天一节体育课",
-        "hot": 6943900,
+        "hot": 6946689,
         "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%8A%9E%E3%80%81%E5%9B%BD%E5%8A%9E%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%AF%8F%E5%A4%A9%E4%B8%80%E8%8A%82%E4%BD%93%E8%82%B2%E8%AF%BE",
         "source": "百度"
       },
       {
         "title": "“金沙江畔有人偷拆成昆铁路”不实",
-        "hot": 6849728,
+        "hot": 6852256,
         "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%87%91%E6%B2%99%E6%B1%9F%E7%95%94%E6%9C%89%E4%BA%BA%E5%81%B7%E6%8B%86%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E2%80%9D%E4%B8%8D%E5%AE%9E",
         "source": "百度"
       },
       {
         "title": "巴菲特生前最后警告",
-        "hot": 6755133,
+        "hot": 6761752,
         "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E7%94%9F%E5%89%8D%E6%9C%80%E5%90%8E%E8%AD%A6%E5%91%8A",
         "source": "百度"
       },
       {
         "title": "巴菲特晚年坚持的4个健康习惯",
-        "hot": 6663444,
+        "hot": 6661406,
         "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%99%9A%E5%B9%B4%E5%9D%9A%E6%8C%81%E7%9A%844%E4%B8%AA%E5%81%A5%E5%BA%B7%E4%B9%A0%E6%83%AF",
         "source": "百度"
       },
       {
         "title": "快手被曝新一轮大裁员 比例或达20%",
-        "hot": 6569189,
+        "hot": 6564279,
         "url": "https://www.baidu.com/s?wd=%E5%BF%AB%E6%89%8B%E8%A2%AB%E6%9B%9D%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A3%81%E5%91%98%20%E6%AF%94%E4%BE%8B%E6%88%96%E8%BE%BE20%25",
         "source": "百度"
       }
@@ -557,21 +557,21 @@
   "github": [
     {
       "title": "QuixiAI/nvdriver",
-      "hot": "⭐ 5280",
+      "hot": "⭐ 5316",
       "url": "https://github.com/QuixiAI/nvdriver",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "nexu-io/opengame —— The Super Game Agent — ship your first $",
-      "hot": "⭐ 4863",
+      "hot": "⭐ 4871",
       "url": "https://github.com/nexu-io/opengame",
       "source": "GitHub",
       "tag": "TypeScript"
     },
     {
       "title": "alesha-pro/llm.asm —— Qwen3-0.6B inference (12 KB), bare-metal",
-      "hot": "⭐ 4766",
+      "hot": "⭐ 4767",
       "url": "https://github.com/alesha-pro/llm.asm",
       "source": "GitHub",
       "tag": "Assembly"
@@ -585,56 +585,56 @@
     },
     {
       "title": "gary23w/f-ck_data_brokers —— f*ck_data_brokers.py is a free, open-sou",
-      "hot": "⭐ 3961",
+      "hot": "⭐ 3968",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "readmet3xt-lab/foxhound —— A compatibility layer that runs Xbox Ser",
-      "hot": "⭐ 3164",
+      "hot": "⭐ 3182",
       "url": "https://github.com/readmet3xt-lab/foxhound",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "baidu/Unlimited-SVG —— Unlimited SVG Works: Trace On — Projecti",
-      "hot": "⭐ 1914",
+      "hot": "⭐ 1928",
       "url": "https://github.com/baidu/Unlimited-SVG",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "sol1560/Captae —— Local media downloader and library for m",
-      "hot": "⭐ 1760",
+      "hot": "⭐ 1762",
       "url": "https://github.com/sol1560/Captae",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "Nwflower/Reims-Go —— Portable GPU-accelerated macOS VM launch",
-      "hot": "⭐ 1728",
+      "hot": "⭐ 1733",
       "url": "https://github.com/Nwflower/Reims-Go",
       "source": "GitHub",
       "tag": "Go"
     },
     {
       "title": "beautifulrem/tdl-next —— A fast, resumable Telegram downloader, u",
-      "hot": "⭐ 1702",
+      "hot": "⭐ 1712",
       "url": "https://github.com/beautifulrem/tdl-next",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "lobomfz/VIctory-xmem",
-      "hot": "⭐ 1378",
+      "hot": "⭐ 1392",
       "url": "https://github.com/lobomfz/VIctory-xmem",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "lsernau/grh-lean —— A short Lean 4 proof of the Generalized ",
-      "hot": "⭐ 1269",
+      "hot": "⭐ 1270",
       "url": "https://github.com/lsernau/grh-lean",
       "source": "GitHub",
       "tag": "Lean"
@@ -655,7 +655,7 @@
     },
     {
       "title": "gokayfem/glsl-studies —— 454 procedural graphics studies in GLSL ",
-      "hot": "⭐ 1103",
+      "hot": "⭐ 1107",
       "url": "https://github.com/gokayfem/glsl-studies",
       "source": "GitHub",
       "tag": "GLSL"
