@@ -1,96 +1,188 @@
 {
-  "updatedAt": "2026-12-06T05:00:39.629Z",
+  "updatedAt": "2026-12-06T05:30:40.394Z",
   "dailyhot": {
     "hackernews": [
       {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "hot": 1008,
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "source": "HackerNews"
-      },
-      {
         "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-        "hot": 30,
+        "hot": 68,
         "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
         "source": "HackerNews"
       },
       {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "hot": 1021,
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "HackerNews"
+      },
+      {
         "title": "The bitter lesson for agent memory",
-        "hot": 190,
+        "hot": 205,
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
         "source": "HackerNews"
       },
       {
-        "title": "Open Music Theory",
-        "hot": 65,
-        "url": "https://viva.pressbooks.pub/openmusictheory/",
-        "source": "HackerNews"
-      },
-      {
         "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-        "hot": 39,
+        "hot": 49,
         "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
         "source": "HackerNews"
       },
       {
+        "title": "Open Music Theory",
+        "hot": 78,
+        "url": "https://viva.pressbooks.pub/openmusictheory/",
+        "source": "HackerNews"
+      },
+      {
         "title": "I gave Claude a $100 drone and some instructions",
-        "hot": 99,
+        "hot": 112,
         "url": "https://oleksgorpynich.com/blog/claude-drone",
         "source": "HackerNews"
       },
       {
-        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-        "hot": 87,
-        "url": "https://github.com/ActionRetro/nugget-linux",
-        "source": "HackerNews"
-      },
-      {
         "title": "OpenBridge, a modern standard for industrial UIs",
-        "hot": 236,
+        "hot": 245,
         "url": "https://www.openbridge.no",
         "source": "HackerNews"
       },
       {
+        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+        "hot": 92,
+        "url": "https://github.com/ActionRetro/nugget-linux",
+        "source": "HackerNews"
+      },
+      {
         "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-        "hot": 26,
+        "hot": 36,
         "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
         "source": "HackerNews"
       },
       {
-        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-        "hot": 584,
-        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-        "source": "HackerNews"
-      },
-      {
         "title": "Two-Photon Mesoscope",
-        "hot": 8,
+        "hot": 13,
         "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
         "source": "HackerNews"
       },
       {
+        "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+        "hot": 29,
+        "url": "https://github.com/baidu/Unlimited-SVG/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "hot": 588,
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "source": "HackerNews"
+      },
+      {
         "title": "The need for at least a third mobile OS option",
-        "hot": 173,
+        "hot": 184,
         "url": "https://blog.ovalerio.net/archives/3359",
         "source": "HackerNews"
       },
       {
-        "title": "Owls in Towels",
-        "hot": 360,
-        "url": "https://owlsintowels.org/",
-        "source": "HackerNews"
-      },
-      {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "hot": 357,
+        "hot": 361,
         "url": "https://mistral.ai/products/vibe/",
         "source": "HackerNews"
       },
       {
-        "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-        "hot": 192,
-        "url": "https://dreamstation.systems/personal/dkimdebian.html",
+        "title": "Owls in Towels",
+        "hot": 370,
+        "url": "https://owlsintowels.org/",
         "source": "HackerNews"
+      }
+    ],
+    "zhihu": [
+      {
+        "title": "新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？",
+        "hot": 9370000,
+        "url": "https://www.zhihu.com/question/2111981991000274400",
+        "source": "知乎"
+      },
+      {
+        "title": "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？",
+        "hot": 8470000,
+        "url": "https://www.zhihu.com/question/2111909321026152000",
+        "source": "知乎"
+      },
+      {
+        "title": "手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？",
+        "hot": 3190000,
+        "url": "https://www.zhihu.com/question/2111675083508937200",
+        "source": "知乎"
+      },
+      {
+        "title": "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
+        "hot": 2900000,
+        "url": "https://www.zhihu.com/question/2112665017787213600",
+        "source": "知乎"
+      },
+      {
+        "title": "为什么英语“black tea”会被中国人翻译为“红茶”？",
+        "hot": 2610000,
+        "url": "https://www.zhihu.com/question/2043466686905448000",
+        "source": "知乎"
+      },
+      {
+        "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？",
+        "hot": 2510000,
+        "url": "https://www.zhihu.com/question/2111883353607763500",
+        "source": "知乎"
+      },
+      {
+        "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
+        "hot": 2230000,
+        "url": "https://www.zhihu.com/question/2112344261580670200",
+        "source": "知乎"
+      },
+      {
+        "title": "华人厨师梁杰财遭美国未成年围殴致死，检方将申请把17 岁主嫌控罪升级为二级谋杀，目前定罪有哪些难点？",
+        "hot": 2110000,
+        "url": "https://www.zhihu.com/question/2112819994220423000",
+        "source": "知乎"
+      },
+      {
+        "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
+        "hot": 2000000,
+        "url": "https://www.zhihu.com/question/2112618749786329300",
+        "source": "知乎"
+      },
+      {
+        "title": "刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？",
+        "hot": 1900000,
+        "url": "https://www.zhihu.com/question/2111968947083948500",
+        "source": "知乎"
+      },
+      {
+        "title": "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
+        "hot": 1790000,
+        "url": "https://www.zhihu.com/question/2112321945593181700",
+        "source": "知乎"
+      },
+      {
+        "title": "鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？",
+        "hot": 1690000,
+        "url": "https://www.zhihu.com/question/2111131498166183400",
+        "source": "知乎"
+      },
+      {
+        "title": "牛魔王只是没借一把扇子而已，为什么佛道两界派重兵围剿它？",
+        "hot": 1660000,
+        "url": "https://www.zhihu.com/question/21489218",
+        "source": "知乎"
+      },
+      {
+        "title": "怎么看 DeepSeek 下���划分开源AI门槛声明，目前传闻是法务误传？",
+        "hot": 1630000,
+        "url": "https://www.zhihu.com/question/2112565731204375800",
+        "source": "知乎"
+      },
+      {
+        "title": "《家有儿女》主角一家的生活水平在中国社会算什么水平？",
+        "hot": 1600000,
+        "url": "https://www.zhihu.com/question/4298531159",
+        "source": "知乎"
       }
     ],
     "weibo": [
@@ -101,9 +193,9 @@
         "source": "微博"
       },
       {
-        "title": "省考",
+        "title": "尖叫之夜数据",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83",
+        "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E6%95%B0%E6%8D%AE",
         "source": "微博"
       },
       {
@@ -113,21 +205,15 @@
         "source": "微博"
       },
       {
-        "title": "享把快乐带回家",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BA%AB%E6%8A%8A%E5%BF%AB%E4%B9%90%E5%B8%A6%E5%9B%9E%E5%AE%B6",
-        "source": "微博"
-      },
-      {
         "title": "张凌赫跑过去和田曦薇合影",
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%91%E8%BF%87%E5%8E%BB%E5%92%8C%E7%94%B0%E6%9B%A6%E8%96%87%E5%90%88%E5%BD%B1",
         "source": "微博"
       },
       {
-        "title": "山东省考",
+        "title": "省考你自由了",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83",
+        "url": "https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83%E4%BD%A0%E8%87%AA%E7%94%B1%E4%BA%86",
         "source": "微博"
       },
       {
@@ -137,9 +223,15 @@
         "source": "微博"
       },
       {
-        "title": "麻辣王子年轻之夜爆了",
+        "title": "省考",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%BA%BB%E8%BE%A3%E7%8E%8B%E5%AD%90%E5%B9%B4%E8%BD%BB%E4%B9%8B%E5%A4%9C%E7%88%86%E4%BA%86",
+        "url": "https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83",
+        "source": "微博"
+      },
+      {
+        "title": "故宫",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E6%95%85%E5%AE%AB",
         "source": "微博"
       },
       {
@@ -149,27 +241,9 @@
         "source": "微博"
       },
       {
-        "title": "检察官称遭袭身亡华人厨师是自卫",
+        "title": "山东省考",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%A3%80%E5%AF%9F%E5%AE%98%E7%A7%B0%E9%81%AD%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%98%AF%E8%87%AA%E5%8D%AB",
-        "source": "微博"
-      },
-      {
-        "title": "江苏省考 写不完",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%B1%9F%E8%8B%8F%E7%9C%81%E8%80%83%20%E5%86%99%E4%B8%8D%E5%AE%8C",
-        "source": "微博"
-      },
-      {
-        "title": "四川省考 高分",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E5%B7%9D%E7%9C%81%E8%80%83%20%E9%AB%98%E5%88%86",
-        "source": "微博"
-      },
-      {
-        "title": "王橹杰点赞朱志鑫",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A9%B9%E6%9D%B0%E7%82%B9%E8%B5%9E%E6%9C%B1%E5%BF%97%E9%91%AB",
+        "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83",
         "source": "微博"
       },
       {
@@ -179,194 +253,28 @@
         "source": "微博"
       },
       {
+        "title": "王橹杰点赞朱志鑫",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A9%B9%E6%9D%B0%E7%82%B9%E8%B5%9E%E6%9C%B1%E5%BF%97%E9%91%AB",
+        "source": "微博"
+      },
+      {
+        "title": "美国华人枪友会持枪和平游行",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%9E%AA%E5%8F%8B%E4%BC%9A%E6%8C%81%E6%9E%AA%E5%92%8C%E5%B9%B3%E6%B8%B8%E8%A1%8C",
+        "source": "微博"
+      },
+      {
         "title": "白鹿张凌赫内场擦身而过",
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%86%85%E5%9C%BA%E6%93%A6%E8%BA%AB%E8%80%8C%E8%BF%87",
         "source": "微博"
-      }
-    ],
-    "zhihu": [
-      {
-        "title": "新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？",
-        "hot": 18470000,
-        "url": "https://www.zhihu.com/question/2111981991000274400",
-        "source": "知乎"
       },
       {
-        "title": "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？",
-        "hot": 8110000,
-        "url": "https://www.zhihu.com/question/2111909321026152000",
-        "source": "知乎"
-      },
-      {
-        "title": "手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？",
-        "hot": 3390000,
-        "url": "https://www.zhihu.com/question/2111675083508937200",
-        "source": "知乎"
-      },
-      {
-        "title": "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
-        "hot": 3280000,
-        "url": "https://www.zhihu.com/question/2112665017787213600",
-        "source": "知乎"
-      },
-      {
-        "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？",
-        "hot": 2440000,
-        "url": "https://www.zhihu.com/question/2111883353607763500",
-        "source": "知乎"
-      },
-      {
-        "title": "为什么英语“black tea”会被中国人翻译为“红茶”？",
-        "hot": 2210000,
-        "url": "https://www.zhihu.com/question/2043466686905448000",
-        "source": "知乎"
-      },
-      {
-        "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
-        "hot": 1990000,
-        "url": "https://www.zhihu.com/question/2112344261580670200",
-        "source": "知乎"
-      },
-      {
-        "title": "华人厨师梁杰财遭美国未成年围殴致死，检方将申请把17 岁主嫌控罪升级为二级谋杀，目前定罪有哪些难点？",
-        "hot": 1850000,
-        "url": "https://www.zhihu.com/question/2112819994220423000",
-        "source": "知乎"
-      },
-      {
-        "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
-        "hot": 1720000,
-        "url": "https://www.zhihu.com/question/2112618749786329300",
-        "source": "知乎"
-      },
-      {
-        "title": "刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？",
-        "hot": 1680000,
-        "url": "https://www.zhihu.com/question/2111968947083948500",
-        "source": "知乎"
-      },
-      {
-        "title": "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
-        "hot": 1660000,
-        "url": "https://www.zhihu.com/question/2112321945593181700",
-        "source": "知乎"
-      },
-      {
-        "title": "鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？",
-        "hot": 1630000,
-        "url": "https://www.zhihu.com/question/2111131498166183400",
-        "source": "知乎"
-      },
-      {
-        "title": "牛魔王只是没借一把扇子而已，为什么佛道两界派重兵围剿它？",
-        "hot": 1610000,
-        "url": "https://www.zhihu.com/question/21489218",
-        "source": "知乎"
-      },
-      {
-        "title": "怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？",
-        "hot": 1590000,
-        "url": "https://www.zhihu.com/question/2112565731204375800",
-        "source": "知乎"
-      },
-      {
-        "title": "《家有儿女》主角一家的生活水平在中国社会算什么水平？",
-        "hot": 1490000,
-        "url": "https://www.zhihu.com/question/4298531159",
-        "source": "知乎"
-      }
-    ],
-    "36kr": [
-      {
-        "title": "英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了",
-        "hot": 47,
-        "url": "https://www.36kr.com/p/4098800733078793",
-        "source": "36氪"
-      },
-      {
-        "title": "给机器人做鞋垫，成了一门大生意",
-        "hot": 20,
-        "url": "https://www.36kr.com/p/4099068768765189",
-        "source": "36氪"
-      },
-      {
-        "title": "OpenAI被困在增长里",
-        "hot": 20,
-        "url": "https://www.36kr.com/p/4098980176074629",
-        "source": "36氪"
-      },
-      {
-        "title": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
-        "hot": 26,
-        "url": "https://www.36kr.com/p/4100074339714049",
-        "source": "36氪"
-      },
-      {
-        "title": "离谱！情话约会都找AI代劳，这样的恋爱还能算真心吗？",
-        "hot": 15,
-        "url": "https://www.36kr.com/p/4099082168309633",
-        "source": "36氪"
-      },
-      {
-        "title": "半年股价大涨40%，国产「中女」品牌都想活成它",
-        "hot": 14,
-        "url": "https://www.36kr.com/p/4096018274468613",
-        "source": "36氪"
-      },
-      {
-        "title": "酱油四巨头杀疯了！海天、中炬、千禾、李锦记谁在闷声发大财？",
-        "hot": 4,
-        "url": "https://www.36kr.com/p/4099086786680704",
-        "source": "36氪"
-      },
-      {
-        "title": "昂跑想把LightSpray从精英跑鞋做成规模生意｜最前线",
-        "hot": 9,
-        "url": "https://www.36kr.com/p/4099304593163523",
-        "source": "36氪"
-      },
-      {
-        "title": "坏了，甲方会写软件了",
-        "hot": 9,
-        "url": "https://www.36kr.com/p/4098668955698438",
-        "source": "36氪"
-      },
-      {
-        "title": "刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了",
-        "hot": 3,
-        "url": "https://www.36kr.com/p/4099053133497600",
-        "source": "36氪"
-      },
-      {
-        "title": "印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了",
-        "hot": 5,
-        "url": "https://www.36kr.com/p/4098787016901641",
-        "source": "36氪"
-      },
-      {
-        "title": "马伯庸，长了一张大IP的脸",
-        "hot": 2,
-        "url": "https://www.36kr.com/p/4099119168701696",
-        "source": "36氪"
-      },
-      {
-        "title": "从接纳到重拳出击，音乐流媒体平台对AI祛魅",
-        "hot": 7,
-        "url": "https://www.36kr.com/p/4099133673849859",
-        "source": "36氪"
-      },
-      {
-        "title": "中餐申遗成功背后：70万家中餐馆海外闯关，卡在了调料不自由？",
-        "hot": 7,
-        "url": "https://www.36kr.com/p/4099135700681736",
-        "source": "36氪"
-      },
-      {
-        "title": "蜜雪冰城不要的野果，让这个小县城狂赚90亿",
-        "hot": 10,
-        "url": "https://www.36kr.com/p/4098880014369801",
-        "source": "36氪"
+        "title": "曝江疏影结婚���",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86",
+        "source": "微博"
       }
     ],
     "juejin": [
@@ -378,7 +286,7 @@
       },
       {
         "title": "一线大厂的Git规范",
-        "hot": 369,
+        "hot": 378,
         "url": "https://juejin.cn/post/7715284568966037554",
         "source": "掘金"
       },
@@ -420,7 +328,7 @@
       },
       {
         "title": "抖音官方 CLI 上线：一句话搜同行爆款、扒文案，实测全记录",
-        "hot": 189,
+        "hot": 198,
         "url": "https://juejin.cn/post/7715389914153533483",
         "source": "掘金"
       },
@@ -455,101 +363,193 @@
         "source": "掘金"
       },
       {
-        "title": "用 SolidJS 复刻 DeepSeek Chat —— 顺便把 ew-solid-ui 拷打了一遍",
-        "hot": 144,
-        "url": "https://juejin.cn/post/7715263486980440105",
+        "title": "前端转 Agent：真正要重写的不是接口层，是交互层",
+        "hot": 153,
+        "url": "https://juejin.cn/post/7714886803333414952",
         "source": "掘金"
+      }
+    ],
+    "36kr": [
+      {
+        "title": "英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了",
+        "hot": 47,
+        "url": "https://www.36kr.com/p/4098800733078793",
+        "source": "36氪"
+      },
+      {
+        "title": "给机器人做鞋垫，成了一门大生意",
+        "hot": 20,
+        "url": "https://www.36kr.com/p/4099068768765189",
+        "source": "36氪"
+      },
+      {
+        "title": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
+        "hot": 30,
+        "url": "https://www.36kr.com/p/4100074339714049",
+        "source": "36氪"
+      },
+      {
+        "title": "OpenAI被困在增长里",
+        "hot": 20,
+        "url": "https://www.36kr.com/p/4098980176074629",
+        "source": "36氪"
+      },
+      {
+        "title": "离谱！情话约会都找AI代劳，这样的恋爱还能算真心吗？",
+        "hot": 15,
+        "url": "https://www.36kr.com/p/4099082168309633",
+        "source": "36氪"
+      },
+      {
+        "title": "半年股价大涨40%，国产「中女」品牌都想活成它",
+        "hot": 14,
+        "url": "https://www.36kr.com/p/4096018274468613",
+        "source": "36氪"
+      },
+      {
+        "title": "酱油四巨头杀疯了！海天、中炬、千禾、李锦记谁在闷声发大财？",
+        "hot": 4,
+        "url": "https://www.36kr.com/p/4099086786680704",
+        "source": "36氪"
+      },
+      {
+        "title": "昂跑想把LightSpray从精英跑鞋做成规模生意｜最前线",
+        "hot": 9,
+        "url": "https://www.36kr.com/p/4099304593163523",
+        "source": "36氪"
+      },
+      {
+        "title": "刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了",
+        "hot": 3,
+        "url": "https://www.36kr.com/p/4099053133497600",
+        "source": "36氪"
+      },
+      {
+        "title": "印度码农神话破灭？AI逼停20���“免学费包分配”软件学院：他们找不到工作了",
+        "hot": 5,
+        "url": "https://www.36kr.com/p/4098787016901641",
+        "source": "36氪"
+      },
+      {
+        "title": "马伯庸，长了一张大IP的脸",
+        "hot": 2,
+        "url": "https://www.36kr.com/p/4099119168701696",
+        "source": "36氪"
+      },
+      {
+        "title": "中餐申遗成功背后：70万家中餐馆海外闯关，卡在了调料不自由？",
+        "hot": 7,
+        "url": "https://www.36kr.com/p/4099135700681736",
+        "source": "36氪"
+      },
+      {
+        "title": "从接纳到重拳出击，音乐流媒体平台对AI祛魅",
+        "hot": 7,
+        "url": "https://www.36kr.com/p/4099133673849859",
+        "source": "36氪"
+      },
+      {
+        "title": "蜜雪冰城不要的野果，让这个小县城狂赚90亿",
+        "hot": 10,
+        "url": "https://www.36kr.com/p/4098880014369801",
+        "source": "36氪"
+      },
+      {
+        "title": "AI跨过山海关：上海“老牌电商”闯进东北小厂做小包装生意，把3块钱敦化大米卖出翻倍价",
+        "hot": 15,
+        "url": "https://www.36kr.com/p/4099061568259079",
+        "source": "36氪"
       }
     ],
     "baidu": [
       {
         "title": "坚定维护宪法权威和尊严",
-        "hot": 7904858,
+        "hot": 7904346,
         "url": "https://www.baidu.com/s?wd=%E5%9D%9A%E5%AE%9A%E7%BB%B4%E6%8A%A4%E5%AE%AA%E6%B3%95%E6%9D%83%E5%A8%81%E5%92%8C%E5%B0%8A%E4%B8%A5",
         "source": "百度"
       },
       {
-        "title": "物业是不是业主请来的“保姆”",
-        "hot": 7808593,
-        "url": "https://www.baidu.com/s?wd=%E7%89%A9%E4%B8%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%9A%E4%B8%BB%E8%AF%B7%E6%9D%A5%E7%9A%84%E2%80%9C%E4%BF%9D%E5%A7%86%E2%80%9D",
+        "title": "珠海发布致全体市民的倡议书",
+        "hot": 7808870,
+        "url": "https://www.baidu.com/s?wd=%E7%8F%A0%E6%B5%B7%E5%8F%91%E5%B8%83%E8%87%B4%E5%85%A8%E4%BD%93%E5%B8%82%E6%B0%91%E7%9A%84%E5%80%A1%E8%AE%AE%E4%B9%A6",
         "source": "百度"
       },
       {
-        "title": "华裔男子被殴打致死 美国华人愤怒了",
-        "hot": 7712309,
-        "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E8%A3%94%E7%94%B7%E5%AD%90%E8%A2%AB%E6%AE%B4%E6%89%93%E8%87%B4%E6%AD%BB%20%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%84%A4%E6%80%92%E4%BA%86",
+        "title": "纽约万人游行为遇害华人厨师讨公道",
+        "hot": 7713127,
+        "url": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%87%E4%BA%BA%E6%B8%B8%E8%A1%8C%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%AE%A8%E5%85%AC%E9%81%93",
         "source": "百度"
       },
       {
         "title": "持续提升！“数”看中国经济活力",
-        "hot": 7619277,
+        "hot": 7617696,
         "url": "https://www.baidu.com/s?wd=%E6%8C%81%E7%BB%AD%E6%8F%90%E5%8D%87%EF%BC%81%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%B4%BB%E5%8A%9B",
         "source": "百度"
       },
       {
-        "title": "普京深情凝视列宁格勒号入水",
-        "hot": 7523959,
-        "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%B7%B1%E6%83%85%E5%87%9D%E8%A7%86%E5%88%97%E5%AE%81%E6%A0%BC%E5%8B%92%E5%8F%B7%E5%85%A5%E6%B0%B4",
+        "title": "在泰国失联的英语老师已找到",
+        "hot": 7523202,
+        "url": "https://www.baidu.com/s?wd=%E5%9C%A8%E6%B3%B0%E5%9B%BD%E5%A4%B1%E8%81%94%E7%9A%84%E8%8B%B1%E8%AF%AD%E8%80%81%E5%B8%88%E5%B7%B2%E6%89%BE%E5%88%B0",
         "source": "百度"
       },
       {
-        "title": "小米首家城市旗舰店一块玻璃10万",
-        "hot": 7425499,
-        "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E9%A6%96%E5%AE%B6%E5%9F%8E%E5%B8%82%E6%97%97%E8%88%B0%E5%BA%97%E4%B8%80%E5%9D%97%E7%8E%BB%E7%92%8310%E4%B8%87",
+        "title": "搞笑配音博主“小水怪”去世",
+        "hot": 7424162,
+        "url": "https://www.baidu.com/s?wd=%E6%90%9E%E7%AC%91%E9%85%8D%E9%9F%B3%E5%8D%9A%E4%B8%BB%E2%80%9C%E5%B0%8F%E6%B0%B4%E6%80%AA%E2%80%9D%E5%8E%BB%E4%B8%96",
         "source": "百度"
       },
       {
-        "title": "1分钟了解吉坑隧道起火事故始末",
-        "hot": 7331631,
-        "url": "https://www.baidu.com/s?wd=1%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%A7%8B%E6%9C%AB",
+        "title": "华裔男子被殴打致死 美国华人愤怒了",
+        "hot": 7334193,
+        "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E8%A3%94%E7%94%B7%E5%AD%90%E8%A2%AB%E6%AE%B4%E6%89%93%E8%87%B4%E6%AD%BB%20%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%84%A4%E6%80%92%E4%BA%86",
         "source": "百度"
       },
       {
-        "title": "北京下雪",
-        "hot": 7236520,
-        "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA",
+        "title": "雪落北京 一起“云赏雪”",
+        "hot": 7239039,
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E8%90%BD%E5%8C%97%E4%BA%AC%20%E4%B8%80%E8%B5%B7%E2%80%9C%E4%BA%91%E8%B5%8F%E9%9B%AA%E2%80%9D",
         "source": "百度"
       },
       {
-        "title": "张雪：世界冠军骑头驴也拿不了冠军",
-        "hot": 7135734,
-        "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%EF%BC%9A%E4%B8%96%E7%95%8C%E5%86%A0%E5%86%9B%E9%AA%91%E5%A4%B4%E9%A9%B4%E4%B9%9F%E6%8B%BF%E4%B8%8D%E4%BA%86%E5%86%A0%E5%86%9B",
+        "title": "长沙一水果摊主因颜值走红",
+        "hot": 7139286,
+        "url": "https://www.baidu.com/s?wd=%E9%95%BF%E6%B2%99%E4%B8%80%E6%B0%B4%E6%9E%9C%E6%91%8A%E4%B8%BB%E5%9B%A0%E9%A2%9C%E5%80%BC%E8%B5%B0%E7%BA%A2",
         "source": "百度"
       },
       {
-        "title": "揭秘“南天门计划”未来战士",
-        "hot": 7040752,
+        "title": "��秘“南天门计划”未来战士",
+        "hot": 7047755,
         "url": "https://www.baidu.com/s?wd=%E6%8F%AD%E7%A7%98%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E6%9C%AA%E6%9D%A5%E6%88%98%E5%A3%AB",
         "source": "百度"
       },
       {
         "title": "山东省考难度",
-        "hot": 6947833,
+        "hot": 6945521,
         "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83%E9%9A%BE%E5%BA%A6",
         "source": "百度"
       },
       {
         "title": "“爷爷手写退货申请书”是剧本",
-        "hot": 6854106,
+        "hot": 6847124,
         "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%88%B7%E7%88%B7%E6%89%8B%E5%86%99%E9%80%80%E8%B4%A7%E7%94%B3%E8%AF%B7%E4%B9%A6%E2%80%9D%E6%98%AF%E5%89%A7%E6%9C%AC",
         "source": "百度"
       },
       {
+        "title": "隧道事故有遇难者是分拣鲍鱼苗女工",
+        "hot": 6762903,
+        "url": "https://www.baidu.com/s?wd=%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%9C%89%E9%81%87%E9%9A%BE%E8%80%85%E6%98%AF%E5%88%86%E6%8B%A3%E9%B2%8D%E9%B1%BC%E8%8B%97%E5%A5%B3%E5%B7%A5",
+        "source": "百度"
+      },
+      {
         "title": "42天1万5的月嫂被曝虐待婴儿",
-        "hot": 6753914,
+        "hot": 6655270,
         "url": "https://www.baidu.com/s?wd=42%E5%A4%A91%E4%B8%875%E7%9A%84%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E8%99%90%E5%BE%85%E5%A9%B4%E5%84%BF",
         "source": "百度"
       },
       {
-        "title": "杨紫得知自己获奖满脸懵",
-        "hot": 6663865,
-        "url": "https://www.baidu.com/s?wd=%E6%9D%A8%E7%B4%AB%E5%BE%97%E7%9F%A5%E8%87%AA%E5%B7%B1%E8%8E%B7%E5%A5%96%E6%BB%A1%E8%84%B8%E6%87%B5",
-        "source": "百度"
-      },
-      {
-        "title": "薛之谦患疲劳性失聪 左耳几乎听不到",
-        "hot": 6573376,
-        "url": "https://www.baidu.com/s?wd=%E8%96%9B%E4%B9%8B%E8%B0%A6%E6%82%A3%E7%96%B2%E5%8A%B3%E6%80%A7%E5%A4%B1%E8%81%AA%20%E5%B7%A6%E8%80%B3%E5%87%A0%E4%B9%8E%E5%90%AC%E4%B8%8D%E5%88%B0",
+        "title": "张雪：世界冠军骑头驴也拿不了冠军",
+        "hot": 6562646,
+        "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%EF%BC%9A%E4%B8%96%E7%95%8C%E5%86%A0%E5%86%9B%E9%AA%91%E5%A4%B4%E9%A9%B4%E4%B9%9F%E6%8B%BF%E4%B8%8D%E4%BA%86%E5%86%A0%E5%86%9B",
         "source": "百度"
       }
     ]
@@ -557,49 +557,49 @@
   "github": [
     {
       "title": "wrong-nebula/forma —— A 1.2 MB pure-Rust rewrite of headless B",
-      "hot": "⭐ 10092",
+      "hot": "⭐ 10136",
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "mxhm11cr/WSM —— Run macOS applications on your Windows d",
-      "hot": "⭐ 3834",
+      "hot": "⭐ 3844",
       "url": "https://github.com/mxhm11cr/WSM",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "gamingwithhomie/larp —— larp (CNF Build) - GPL-3.0-or-later Xbox",
-      "hot": "⭐ 2784",
+      "hot": "⭐ 2858",
       "url": "https://github.com/gamingwithhomie/larp",
       "source": "GitHub",
       "tag": "HLSL"
     },
     {
       "title": "openai/mcpfs —— MCP Filesystem Tools",
-      "hot": "⭐ 1882",
+      "hot": "⭐ 1895",
       "url": "https://github.com/openai/mcpfs",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "luka0x12/Lyra —— A 326M-parameter decoder-only Transforme",
-      "hot": "⭐ 1652",
+      "hot": "⭐ 1653",
       "url": "https://github.com/luka0x12/Lyra",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "paipiange/uncensored-nsfw-ai-zh —— 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 ",
-      "hot": "⭐ 1266",
+      "hot": "⭐ 1267",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "source": "GitHub",
       "tag": "HTML"
     },
     {
       "title": "Futureppo/fuck_baidunetdisk —— 去你妈的限速，百度网盘不限速���载！",
-      "hot": "⭐ 1183",
+      "hot": "⭐ 1187",
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
       "source": "GitHub",
       "tag": "Go"
@@ -613,8 +613,15 @@
     },
     {
       "title": "rinbayconra1977/mit-institute-free-ai-api —— Massachusetts Institute of Technology - ",
-      "hot": "⭐ 1163",
+      "hot": "⭐ 1176",
       "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "source": "GitHub",
+      "tag": ""
+    },
+    {
+      "title": "okimesem1983/blender-ai-mcp-addon —— AI assistant and MCP server for Blender:",
+      "hot": "⭐ 1163",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
       "source": "GitHub",
       "tag": ""
     },
@@ -626,22 +633,15 @@
       "tag": "TypeScript"
     },
     {
-      "title": "okimesem1983/blender-ai-mcp-addon —— AI assistant and MCP server for Blender:",
-      "hot": "⭐ 1147",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "source": "GitHub",
-      "tag": ""
-    },
-    {
       "title": "seeARMS/keystone —— A free, open-source virtual AI Key and A",
-      "hot": "⭐ 1110",
+      "hot": "⭐ 1113",
       "url": "https://github.com/seeARMS/keystone",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "MiniMax-AI/MiniMax-M4",
-      "hot": "⭐ 1041",
+      "hot": "⭐ 1042",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "source": "GitHub",
       "tag": ""
