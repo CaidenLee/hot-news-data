@@ -1,59 +1,77 @@
 {
-  "updatedAt": "2026-12-13T14:31:14.313Z",
+  "updatedAt": "2026-12-13T15:01:07.430Z",
   "dailyhot": {
     "hackernews": [
       {
+        "title": "First Steps on a New Server",
+        "hot": 39,
+        "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+        "source": "HackerNews"
+      },
+      {
         "title": "Apple's password reset is offline with error 503",
-        "hot": 54,
+        "hot": 82,
         "url": "https://iforgot.apple.com/",
         "source": "HackerNews"
       },
       {
-        "title": "Disappearing White Christmas",
-        "hot": 137,
-        "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-        "source": "HackerNews"
-      },
-      {
         "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-        "hot": 63,
+        "hot": 71,
         "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
         "source": "HackerNews"
       },
       {
-        "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-        "hot": 218,
-        "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+        "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+        "hot": 16,
+        "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
         "source": "HackerNews"
       },
       {
         "title": "Ask HN: What are you optimistic about?",
-        "hot": 311,
+        "hot": 326,
         "url": "https://news.ycombinator.com/item?id=50872798",
         "source": "HackerNews"
       },
       {
-        "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
-        "hot": 16,
-        "url": "https://garo-lang.interjectedfuture.com/",
+        "title": "Disappearing White Christmas",
+        "hot": 155,
+        "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+        "hot": 285,
+        "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
         "source": "HackerNews"
       },
       {
         "title": "Memory safe C and C++, checked at compile time",
-        "hot": 245,
+        "hot": 249,
         "url": "https://safe-c-project.github.io/",
         "source": "HackerNews"
       },
       {
+        "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+        "hot": 21,
+        "url": "https://garo-lang.interjectedfuture.com/",
+        "source": "HackerNews"
+      },
+      {
         "title": "I found re-used images in Alzheimer's papers",
-        "hot": 597,
+        "hot": 608,
         "url": "https://science.caseyhandmer.com/alzheimers/",
         "source": "HackerNews"
       },
       {
         "title": "The extended Riemann hypothesis",
-        "hot": 415,
+        "hot": 420,
         "url": "https://math.mit.edu/~drew/erh/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "The CertiRocq Verified Compiler",
+        "hot": 43,
+        "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
         "source": "HackerNews"
       },
       {
@@ -63,34 +81,108 @@
         "source": "HackerNews"
       },
       {
-        "title": "The CertiRocq Verified Compiler",
-        "hot": 41,
-        "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-        "source": "HackerNews"
-      },
-      {
         "title": "Periodic Table of Endangered Elements",
-        "hot": 17,
+        "hot": 19,
         "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
         "source": "HackerNews"
       },
       {
         "title": "The abc conjecture [pdf]",
-        "hot": 582,
+        "hot": 585,
         "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
         "source": "HackerNews"
+      }
+    ],
+    "juejin": [
+      {
+        "title": "AI 做出来的页面，为什么一眼就能看出来",
+        "hot": 549,
+        "url": "https://juejin.cn/post/7717589133097435190",
+        "source": "掘金"
       },
       {
-        "title": "Ask HN: Best Podcasts of 2026?",
-        "hot": 12,
-        "url": "https://news.ycombinator.com/item?id=50876124",
-        "source": "HackerNews"
+        "title": "Flutter 准备重写 Android Hybrid Composition，终于啊！！",
+        "hot": 441,
+        "url": "https://juejin.cn/post/7717572795618377743",
+        "source": "掘金"
       },
       {
-        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-        "hot": 139,
-        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "source": "HackerNews"
+        "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+        "hot": 378,
+        "url": "https://juejin.cn/post/7717591358976229419",
+        "source": "掘金"
+      },
+      {
+        "title": "TypeScript 创始人使用 MoonBit 实现黎曼猜想证明器",
+        "hot": 243,
+        "url": "https://juejin.cn/post/7717667079604600882",
+        "source": "掘金"
+      },
+      {
+        "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降���成，我拿 Codex 实测了 4 场硬仗！",
+        "hot": 234,
+        "url": "https://juejin.cn/post/7717966830875017266",
+        "source": "掘金"
+      },
+      {
+        "title": "今年重构最多的居然是模块化",
+        "hot": 234,
+        "url": "https://juejin.cn/post/7717852082158960650",
+        "source": "掘金"
+      },
+      {
+        "title": "我把炒股这件事，做成了一套系统",
+        "hot": 216,
+        "url": "https://juejin.cn/post/7717938508913410083",
+        "source": "掘金"
+      },
+      {
+        "title": "做完一个临时 HTML 页面发给同事看，怎么就这么难？我用 Cloudflare 撸了个自带加密和自动过期的分享工具",
+        "hot": 207,
+        "url": "https://juejin.cn/post/7718076392206483465",
+        "source": "掘金"
+      },
+      {
+        "title": "【AI炼丹】我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的",
+        "hot": 198,
+        "url": "https://juejin.cn/post/7717597612393103403",
+        "source": "掘金"
+      },
+      {
+        "title": "Android 17 QPR2 解读，看下谷歌还有什么花活",
+        "hot": 153,
+        "url": "https://juejin.cn/post/7718207197440507913",
+        "source": "掘金"
+      },
+      {
+        "title": "做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关",
+        "hot": 153,
+        "url": "https://juejin.cn/post/7717591823287992355",
+        "source": "掘金"
+      },
+      {
+        "title": "我不允许你还不知道：华为每天白送 5 亿 Token，DeepSeek V4.1 Flash 登录就能用",
+        "hot": 153,
+        "url": "https://juejin.cn/post/7717963403164467250",
+        "source": "掘金"
+      },
+      {
+        "title": "没改一行业务代码，我把一个“卡成狗”的祖传后台从 20 帧拉到了 60 帧",
+        "hot": 144,
+        "url": "https://juejin.cn/post/7717523443019055147",
+        "source": "掘金"
+      },
+      {
+        "title": "OpenAI 发布 GPT-6.3 As",
+        "hot": 126,
+        "url": "https://juejin.cn/post/7717880494365818943",
+        "source": "掘金"
+      },
+      {
+        "title": "手搓一个能看穴位的3D网页：当我把300年前的古书变成了可执行代码",
+        "hot": 126,
+        "url": "https://juejin.cn/post/7717885604922703891",
+        "source": "掘金"
       }
     ],
     "weibo": [
@@ -119,21 +211,21 @@
         "source": "微博"
       },
       {
-        "title": "孙颖莎vs王艺迪决赛",
+        "title": "英国首相囤大量水和狗粮备战风险",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8Evs%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%86%B3%E8%B5%9B",
-        "source": "微博"
-      },
-      {
-        "title": "奥迪A4L跌到19.5万",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87",
+        "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9",
         "source": "微博"
       },
       {
         "title": "仅3C认证的充电宝或不能登机",
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA",
+        "source": "微博"
+      },
+      {
+        "title": "奥迪A4L跌到19.5万",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87",
         "source": "微博"
       },
       {
@@ -161,21 +253,15 @@
         "source": "微博"
       },
       {
-        "title": "金晨综艺效果口碑",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E7%BB%BC%E8%89%BA%E6%95%88%E6%9E%9C%E5%8F%A3%E7%A2%91",
-        "source": "微博"
-      },
-      {
         "title": "人民日报评师生互扇耳光辞退教师",
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E8%80%B3%E5%85%89%E8%BE%9E%E9%80%80%E6%95%99%E5%B8%88",
         "source": "微博"
       },
       {
-        "title": "叶其聪后悔离婚",
+        "title": "金晨综艺效果口碑",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%8F%B6%E5%85%B6%E8%81%AA%E5%90%8E%E6%82%94%E7%A6%BB%E5%A9%9A",
+        "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E7%BB%BC%E8%89%BA%E6%95%88%E6%9E%9C%E5%8F%A3%E7%A2%91",
         "source": "微博"
       },
       {
@@ -183,280 +269,194 @@
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E9%9F%A9%E7%94%B7%E5%9B%A2%E5%8F%91%E5%8D%8A%E5%88%86%E9%92%9F%E6%8E%A5%E5%90%BB%E8%A7%86%E9%A2%91%E9%A2%84%E7%83%AD%E6%96%B0%E6%AD%8C",
         "source": "微博"
+      },
+      {
+        "title": "孙颖莎哽咽快哭了",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%93%BD%E5%92%BD%E5%BF%AB%E5%93%AD%E4%BA%86",
+        "source": "微博"
       }
     ],
     "zhihu": [
       {
         "title": "徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？",
-        "hot": 2940000,
+        "hot": 3200000,
         "url": "https://www.zhihu.com/question/2115366102150681900",
         "source": "知乎"
       },
       {
         "title": "妈妈辅导儿子做作业双双崩溃，陪孩子写作业该如何避免情绪失控？",
-        "hot": 2290000,
+        "hot": 2680000,
         "url": "https://www.zhihu.com/question/2114007911869556500",
         "source": "知乎"
       },
       {
-        "title": "专家称2027年或成史上最热一年，背后的成因是什么？影响大吗？",
-        "hot": 1650000,
-        "url": "https://www.zhihu.com/question/2093812611951360000",
+        "title": "WTT 香港总决赛女单决赛，孙颖莎 4-3 王艺迪，赢得女单冠军，如何评价这场比赛？",
+        "hot": 2160000,
+        "url": "https://www.zhihu.com/question/2115547109021837000",
         "source": "知乎"
       },
       {
         "title": "为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？",
-        "hot": 1610000,
+        "hot": 1970000,
         "url": "https://www.zhihu.com/question/22600905",
         "source": "知乎"
       },
       {
         "title": "中央定调2027年继续「国补」，专家建议将家政、养老、文旅纳入补贴范围，补贴范围和力度可能有哪些变化？",
-        "hot": 1590000,
+        "hot": 1870000,
         "url": "https://www.zhihu.com/question/2114450159992160300",
         "source": "知乎"
       },
       {
         "title": "南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？",
-        "hot": 1580000,
+        "hot": 1820000,
         "url": "https://www.zhihu.com/question/2115360759978972200",
         "source": "知乎"
       },
       {
-        "title": "WTT 香港总决赛女单决赛，孙颖莎 4-3 王艺迪，赢得女单冠军，如何评价这场比赛？",
-        "hot": 1580000,
-        "url": "https://www.zhihu.com/question/2115547109021837000",
+        "title": "专家称2027年或成史上最热一年，���后的成因是什么？影响大吗？",
+        "hot": 1770000,
+        "url": "https://www.zhihu.com/question/2093812611951360000",
+        "source": "知乎"
+      },
+      {
+        "title": "‌怎样看待蔚来致歉「承认投诉比亚迪漠河充电测试视频属误判‌，系第三方信息分析人员错误预判所致」？",
+        "hot": 1540000,
+        "url": "https://www.zhihu.com/question/2115418737289589200",
         "source": "知乎"
       },
       {
         "title": "如何看待自媒体称《流浪地球3》可能由上、下两部改为上、中、下三部上映？是真的吗？",
-        "hot": 1340000,
+        "hot": 1420000,
         "url": "https://www.zhihu.com/question/2114115688369604000",
         "source": "知乎"
       },
       {
+        "title": "为什么品质不错的咖啡店容易撑不下去，靠营销的店却天天排队？",
+        "hot": 1250000,
+        "url": "https://www.zhihu.com/question/2106440494200918300",
+        "source": "知乎"
+      },
+      {
         "title": "比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？",
-        "hot": 1220000,
+        "hot": 1090000,
         "url": "https://www.zhihu.com/question/2110830220714496500",
         "source": "知乎"
       },
       {
+        "title": "不看BBC也得交钱，不少英国民众取消电视牌照，怒斥BBC是「寄生虫」，能阻止电视牌照费扩大至流媒体吗？",
+        "hot": 1010000,
+        "url": "https://www.zhihu.com/question/2115410830963635500",
+        "source": "知乎"
+      },
+      {
         "title": "用白菜怎么做菜会更好吃?",
-        "hot": 890000,
+        "hot": 930000,
         "url": "https://www.zhihu.com/question/13545208037",
         "source": "知乎"
       },
       {
         "title": "为什么任天堂不把红帽子和绿帽子的IP授权给腾讯做手游？",
-        "hot": 880000,
+        "hot": 920000,
         "url": "https://www.zhihu.com/question/527379483",
         "source": "知乎"
       },
       {
-        "title": "不看BBC也得交钱，不少英���民众取消电视牌照，怒斥BBC是「寄生虫」，能阻止电视牌照费扩大至流媒体吗？",
-        "hot": 840000,
-        "url": "https://www.zhihu.com/question/2115410830963635500",
-        "source": "知乎"
-      },
-      {
-        "title": "为什么AI没有帮助游戏像短剧一样爆发？",
-        "hot": 800000,
-        "url": "https://www.zhihu.com/question/2107863979511042800",
-        "source": "知乎"
-      },
-      {
-        "title": "为什么感觉《兰香如故》塑造的「女性互助」这么矛盾？",
-        "hot": 730000,
-        "url": "https://www.zhihu.com/question/2094020737128297000",
-        "source": "知乎"
-      },
-      {
         "title": "一个人劝另一个人大度、控制一下情绪，但相同性质的事情发生在自己身上，为什么他就情绪失控，也不大度了？",
-        "hot": 730000,
+        "hot": 880000,
         "url": "https://www.zhihu.com/question/2112323650980520400",
         "source": "知乎"
-      }
-    ],
-    "juejin": [
-      {
-        "title": "AI 做出来的页面，为什么一眼就能看出来",
-        "hot": 540,
-        "url": "https://juejin.cn/post/7717589133097435190",
-        "source": "掘金"
-      },
-      {
-        "title": "Flutter 准备重写 Android Hybrid Composition，终于啊！！",
-        "hot": 441,
-        "url": "https://juejin.cn/post/7717572795618377743",
-        "source": "掘金"
-      },
-      {
-        "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
-        "hot": 378,
-        "url": "https://juejin.cn/post/7717591358976229419",
-        "source": "掘金"
-      },
-      {
-        "title": "TypeScript 创始人使用 MoonBit 实现黎曼猜想证明器",
-        "hot": 243,
-        "url": "https://juejin.cn/post/7717667079604600882",
-        "source": "掘金"
-      },
-      {
-        "title": "今年重构最多的居然是模块化",
-        "hot": 234,
-        "url": "https://juejin.cn/post/7717852082158960650",
-        "source": "掘金"
-      },
-      {
-        "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！",
-        "hot": 225,
-        "url": "https://juejin.cn/post/7717966830875017266",
-        "source": "掘金"
-      },
-      {
-        "title": "我把炒股这件事，做成了一套系统",
-        "hot": 207,
-        "url": "https://juejin.cn/post/7717938508913410083",
-        "source": "掘金"
-      },
-      {
-        "title": "做完一个临时 HTML 页面发给同事看，怎么就这么难？我用 Cloudflare 撸了个自带加密和自动过期的分享工具",
-        "hot": 198,
-        "url": "https://juejin.cn/post/7718076392206483465",
-        "source": "掘金"
-      },
-      {
-        "title": "【AI炼丹】我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的",
-        "hot": 189,
-        "url": "https://juejin.cn/post/7717597612393103403",
-        "source": "掘金"
-      },
-      {
-        "title": "Android 17 QPR2 解读，看下谷歌还有什么花活",
-        "hot": 153,
-        "url": "https://juejin.cn/post/7718207197440507913",
-        "source": "掘金"
-      },
-      {
-        "title": "做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关",
-        "hot": 153,
-        "url": "https://juejin.cn/post/7717591823287992355",
-        "source": "掘金"
-      },
-      {
-        "title": "我不允许你还不知道：华为每天白送 5 亿 Token，DeepSeek V4.1 Flash 登录就能用",
-        "hot": 135,
-        "url": "https://juejin.cn/post/7717963403164467250",
-        "source": "掘金"
-      },
-      {
-        "title": "没改一行业务代码，我把一个“卡成狗”的祖传后台从 20 帧拉到了 60 帧",
-        "hot": 135,
-        "url": "https://juejin.cn/post/7717523443019055147",
-        "source": "掘金"
-      },
-      {
-        "title": "47.8K Star 开源 AI 网关 Magpie ��测：多号 Free 额度池化、智能路由与云服务器部署全指南",
-        "hot": 126,
-        "url": "https://juejin.cn/post/7717714933547712546",
-        "source": "掘金"
-      },
-      {
-        "title": "手搓一个能看穴位的3D网页：当我把300年前的古书变成了可执行代码",
-        "hot": 117,
-        "url": "https://juejin.cn/post/7717885604922703891",
-        "source": "掘金"
       }
     ],
     "baidu": [
       {
         "title": "一起“秒懂”G20 迈阿密峰会谈什么",
-        "hot": 7904826,
+        "hot": 7904343,
         "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%B5%B7%E2%80%9C%E7%A7%92%E6%87%82%E2%80%9DG20%20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E8%B0%88%E4%BB%80%E4%B9%88",
         "source": "百度"
       },
       {
+        "title": "8省区部分地区有大到暴雪",
+        "hot": 7807996,
+        "url": "https://www.baidu.com/s?wd=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "source": "百度"
+      },
+      {
         "title": "孙颖莎4比3王艺迪夺得女单冠军",
-        "hot": 7808589,
+        "hot": 7713065,
         "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B",
         "source": "百度"
       },
       {
-        "title": "“我是人民警察 不会害你”",
-        "hot": 7711808,
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F%20%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D",
-        "source": "百度"
-      },
-      {
         "title": "从APEC到G20 中国方案汇聚发展合力",
-        "hot": 7619134,
+        "hot": 7619542,
         "url": "https://www.baidu.com/s?wd=%E4%BB%8EAPEC%E5%88%B0G20%20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B",
         "source": "百度"
       },
       {
-        "title": "央视曝光成瘾药网上暗语交易",
-        "hot": 7521588,
-        "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E6%88%90%E7%98%BE%E8%8D%AF%E7%BD%91%E4%B8%8A%E6%9A%97%E8%AF%AD%E4%BA%A4%E6%98%93",
+        "title": "“之后开车前不会要先看30秒广告吧”",
+        "hot": 7519999,
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B9%8B%E5%90%8E%E5%BC%80%E8%BD%A6%E5%89%8D%E4%B8%8D%E4%BC%9A%E8%A6%81%E5%85%88%E7%9C%8B30%E7%A7%92%E5%B9%BF%E5%91%8A%E5%90%A7%E2%80%9D",
         "source": "百度"
       },
       {
-        "title": "南京大屠杀照片震动欧美",
-        "hot": 7423916,
-        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E",
+        "title": "女大学生在遇难同胞纪念馆外痛哭",
+        "hot": 7425932,
+        "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9C%A8%E9%81%87%E9%9A%BE%E5%90%8C%E8%83%9E%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%A4%96%E7%97%9B%E5%93%AD",
         "source": "百度"
       },
       {
         "title": "湖北多地紧急通知可临时停课",
-        "hot": 7331893,
+        "hot": 7333255,
         "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE",
         "source": "百度"
       },
       {
         "title": "特朗普：将为G20与会政要举行晚宴",
-        "hot": 7236494,
+        "hot": 7239160,
         "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4",
         "source": "百度"
       },
       {
-        "title": "“之后开车前不会要先看30秒广告吧”",
-        "hot": 7142187,
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B9%8B%E5%90%8E%E5%BC%80%E8%BD%A6%E5%89%8D%E4%B8%8D%E4%BC%9A%E8%A6%81%E5%85%88%E7%9C%8B30%E7%A7%92%E5%B9%BF%E5%91%8A%E5%90%A7%E2%80%9D",
+        "title": "山东济宁邹城市发生3.3级地震",
+        "hot": 7137410,
+        "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E6%B5%8E%E5%AE%81%E9%82%B9%E5%9F%8E%E5%B8%82%E5%8F%91%E7%94%9F3.3%E7%BA%A7%E5%9C%B0%E9%9C%87",
         "source": "百度"
       },
       {
         "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
-        "hot": 7042471,
+        "hot": 7040103,
         "url": "https://www.baidu.com/s?wd=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D%20%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82",
         "source": "百度"
       },
       {
-        "title": "8省区部分地区有大到暴雪",
-        "hot": 6952037,
-        "url": "https://www.baidu.com/s?wd=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "title": "孙颖莎回应夺冠",
+        "hot": 6949762,
+        "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%9B%9E%E5%BA%94%E5%A4%BA%E5%86%A0",
         "source": "百度"
       },
       {
         "title": "光伏板辐射大、快充伤电池？谣言",
-        "hot": 6857584,
+        "hot": 6847926,
         "url": "https://www.baidu.com/s?wd=%E5%85%89%E4%BC%8F%E6%9D%BF%E8%BE%90%E5%B0%84%E5%A4%A7%E3%80%81%E5%BF%AB%E5%85%85%E4%BC%A4%E7%94%B5%E6%B1%A0%EF%BC%9F%E8%B0%A3%E8%A8%80",
         "source": "百度"
       },
       {
         "title": "波司登营销部年终奖要没了",
-        "hot": 6760902,
+        "hot": 6752987,
         "url": "https://www.baidu.com/s?wd=%E6%B3%A2%E5%8F%B8%E7%99%BB%E8%90%A5%E9%94%80%E9%83%A8%E5%B9%B4%E7%BB%88%E5%A5%96%E8%A6%81%E6%B2%A1%E4%BA%86",
         "source": "百度"
       },
       {
         "title": "游客冒雪爬老君山冰美式越喝冰越多",
-        "hot": 6662266,
+        "hot": 6667138,
         "url": "https://www.baidu.com/s?wd=%E6%B8%B8%E5%AE%A2%E5%86%92%E9%9B%AA%E7%88%AC%E8%80%81%E5%90%9B%E5%B1%B1%E5%86%B0%E7%BE%8E%E5%BC%8F%E8%B6%8A%E5%96%9D%E5%86%B0%E8%B6%8A%E5%A4%9A",
         "source": "百度"
       },
       {
         "title": "财政部：将适当提高养老金",
-        "hot": 6568012,
+        "hot": 6564960,
         "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91",
         "source": "百度"
       }
@@ -464,7 +464,7 @@
     "36kr": [
       {
         "title": "如何在喧嚣的世界里推销自己",
-        "hot": 55,
+        "hot": 62,
         "url": "https://www.36kr.com/p/4071802669650824",
         "source": "36氪"
       },
@@ -476,14 +476,8 @@
       },
       {
         "title": "《时代》年度人物的事，能叫偷书吗？",
-        "hot": 34,
+        "hot": 36,
         "url": "https://www.36kr.com/p/4109077181597186",
-        "source": "36氪"
-      },
-      {
-        "title": "房费一两百元，配置过万也救不活电竞酒店?",
-        "hot": 25,
-        "url": "https://www.36kr.com/p/4110102037890566",
         "source": "36氪"
       },
       {
@@ -494,8 +488,14 @@
       },
       {
         "title": "如何利用 AI 打造你的\"不公平优势\"",
-        "hot": 36,
+        "hot": 37,
         "url": "https://www.36kr.com/p/4073560957326213",
+        "source": "36氪"
+      },
+      {
+        "title": "房费一两百元，配置过万也救不活电竞酒店?",
+        "hot": 25,
+        "url": "https://www.36kr.com/p/4110102037890566",
         "source": "36氪"
       },
       {
@@ -517,15 +517,15 @@
         "source": "36氪"
       },
       {
-        "title": "中国公司全球化周报｜袁记食品登陆港交所 / 雷鸟创新宣布完成数亿元C轮融资",
-        "hot": 2,
-        "url": "https://www.36kr.com/p/4109965787678464",
+        "title": "财富的失衡：别再攀登错误的人生高峰",
+        "hot": 32,
+        "url": "https://www.36kr.com/p/4072520368034696",
         "source": "36氪"
       },
       {
-        "title": "财富的失衡：别再攀登错误的人生高峰",
-        "hot": 29,
-        "url": "https://www.36kr.com/p/4072520368034696",
+        "title": "中国公司全球化周报｜袁记食品登陆港交所 / 雷鸟创新宣布完成数亿元C轮融资",
+        "hot": 2,
+        "url": "https://www.36kr.com/p/4109965787678464",
         "source": "36氪"
       },
       {
@@ -539,98 +539,98 @@
   "github": [
     {
       "title": "tiann/iDroid —— Open an app. You're in iOS.",
-      "hot": "⭐ 11038",
+      "hot": "⭐ 11092",
       "url": "https://github.com/tiann/iDroid",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "skuza-oss/vodka —— VODKA — high-performance Windows D3D12 X",
-      "hot": "⭐ 7202",
+      "hot": "⭐ 7259",
       "url": "https://github.com/skuza-oss/vodka",
       "source": "GitHub",
       "tag": "HLSL"
     },
     {
       "title": "HKUDS/Game-Anything —— Game-Anything: Play Games. Learn Anythin",
-      "hot": "⭐ 6875",
+      "hot": "⭐ 6893",
       "url": "https://github.com/HKUDS/Game-Anything",
       "source": "GitHub",
       "tag": "JavaScript"
     },
     {
       "title": "51bodila/all-uncensored-ai —— Your own uncensored AI on your computer ",
-      "hot": "⭐ 6081",
+      "hot": "⭐ 6086",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "RitOnchain/awesome-claude-trading —— Curated list of awesome Claude trading r",
-      "hot": "⭐ 4496",
+      "hot": "⭐ 4498",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "51bodila/quant-trading-math —— The math behind quant trading bots: 10 l",
-      "hot": "⭐ 3718",
+      "hot": "⭐ 3721",
       "url": "https://github.com/51bodila/quant-trading-math",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "anshpay/simbox —— Run Apple's ecosystem at near-native spe",
-      "hot": "⭐ 3056",
+      "hot": "⭐ 3066",
       "url": "https://github.com/anshpay/simbox",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "QwenLM/Qwen-SVG",
-      "hot": "⭐ 3041",
+      "hot": "⭐ 3040",
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "GitHub",
       "tag": ""
     },
     {
       "title": "Misakago/langcore-live2d-studio —— Zero-SDK WebGL2 Live2D Studio for LangCo",
-      "hot": "⭐ 3035",
+      "hot": "⭐ 3040",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "source": "GitHub",
       "tag": "TypeScript"
     },
     {
       "title": "sai2fast/zword —— The reverse engineering engine built for",
-      "hot": "⭐ 2737",
+      "hot": "⭐ 2738",
       "url": "https://github.com/sai2fast/zword",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "RitOnchain/awesome-free-ai-apis —— Curated factory of every free AI API : 8",
-      "hot": "⭐ 2671",
+      "hot": "⭐ 2681",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "atomsprout/vphone-windows —— Run full iOS as a windowed app on x86-64",
-      "hot": "⭐ 2108",
+      "hot": "⭐ 2109",
       "url": "https://github.com/atomsprout/vphone-windows",
       "source": "GitHub",
       "tag": "Swift"
     },
     {
       "title": "QwinkleTee/fastsh —— Fast native Windows 10/11 command runner",
-      "hot": "⭐ 2103",
+      "hot": "⭐ 2104",
       "url": "https://github.com/QwinkleTee/fastsh",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "ACE-Music/ACE-Music-V1-Flash —— ACE Music V1 Flash: text to whole songs ",
-      "hot": "⭐ 1737",
+      "hot": "⭐ 1756",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub",
       "tag": "Python"
