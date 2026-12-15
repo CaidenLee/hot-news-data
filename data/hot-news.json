@@ -1,138 +1,46 @@
 {
-  "updatedAt": "2026-12-15T21:01:05.033Z",
+  "updatedAt": "2026-12-15T21:31:06.452Z",
   "dailyhot": {
-    "hackernews": [
-      {
-        "title": "Researcher releases iOS zero-day after no response from Apple",
-        "hot": 1229,
-        "url": "https://github.com/lostfnm/hotd0g",
-        "source": "HackerNews"
-      },
-      {
-        "title": "OpenPilot 1.0",
-        "hot": 208,
-        "url": "https://blog.comma.ai/openpilot1.0/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-        "hot": 97,
-        "url": "https://github.com/rfgplk/fibmalloc",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Ask HN: How do I stop getting dumber",
-        "hot": 401,
-        "url": "https://news.ycombinator.com/item?id=50906074",
-        "source": "HackerNews"
-      },
-      {
-        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-        "hot": 113,
-        "url": "https://jo3-l.dev/posts/chonky-sdk/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Go Contributions in the LLM Era",
-        "hot": 205,
-        "url": "https://go.dev/blog/llm-era",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-        "hot": 18,
-        "url": "https://news.ycombinator.com/item?id=50905886",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-        "hot": 101,
-        "url": "https://news.ycombinator.com/item?id=50908326",
-        "source": "HackerNews"
-      },
-      {
-        "title": "ZRuby: A Ruby Implementation in Zig",
-        "hot": 136,
-        "url": "https://github.com/tenderlove/zruby",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Pwned Rewind",
-        "hot": 10,
-        "url": "https://rewind.haveibeenpwned.com/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Sprites 2",
-        "hot": 75,
-        "url": "https://docs.fly.io/sprites/sprites-2/overview",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Principles of Loop Engineering",
-        "hot": 461,
-        "url": "https://jonathannen.com/principles-of-loop-engineering/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin",
-        "hot": 29,
-        "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-        "hot": 17,
-        "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
-        "hot": 30,
-        "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
-        "source": "HackerNews"
-      }
-    ],
     "zhihu": [
       {
         "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？",
-        "hot": 13970000,
+        "hot": 13820000,
         "url": "https://www.zhihu.com/question/2115872306731947000",
         "source": "知乎"
       },
       {
         "title": "贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？",
-        "hot": 4350000,
+        "hot": 4230000,
         "url": "https://www.zhihu.com/question/2112241975160263000",
         "source": "知乎"
       },
       {
-        "title": "大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？",
-        "hot": 1950000,
-        "url": "https://www.zhihu.com/question/2115900596557440000",
-        "source": "知乎"
-      },
-      {
-        "title": "一律师沉迷AI短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载APP，这种戒断办法有用吗？",
-        "hot": 1830000,
-        "url": "https://www.zhihu.com/question/2113655682415194600",
-        "source": "知乎"
-      },
-      {
-        "title": "如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？",
-        "hot": 1760000,
-        "url": "https://www.zhihu.com/question/2115844135286601000",
-        "source": "知乎"
-      },
-      {
-        "title": "GPT-6.3称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？",
+        "title": "GPT-6.3称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效��",
         "hot": 1700000,
         "url": "https://www.zhihu.com/question/2115833257485001500",
         "source": "知乎"
       },
       {
+        "title": "一律师沉迷AI短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载APP，这种戒断办法有用吗？",
+        "hot": 1690000,
+        "url": "https://www.zhihu.com/question/2113655682415194600",
+        "source": "知乎"
+      },
+      {
+        "title": "如何看待高市早苗抵达迈阿密后现场冷清��有红毯，遭日本网友群嘲别丢人了？",
+        "hot": 1690000,
+        "url": "https://www.zhihu.com/question/2115844135286601000",
+        "source": "知乎"
+      },
+      {
+        "title": "大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？",
+        "hot": 1680000,
+        "url": "https://www.zhihu.com/question/2115900596557440000",
+        "source": "知乎"
+      },
+      {
         "title": "美国黑人男子种族歧视亚裔老兵，遭其现场回击回旋踢赶走，在美国遇种族歧视，当场反击是最好的自卫方式吗？",
-        "hot": 1220000,
+        "hot": 1200000,
         "url": "https://www.zhihu.com/question/2116127913791844900",
         "source": "知乎"
       },
@@ -156,7 +64,7 @@
       },
       {
         "title": "巴菲特遗嘱公开，分给妻子 1 亿、孩子每人 2000 万、员工数百万，如何看待他的安排？",
-        "hot": 1070000,
+        "hot": 1060000,
         "url": "https://www.zhihu.com/question/2116091586006214400",
         "source": "知乎"
       },
@@ -167,9 +75,9 @@
         "source": "知乎"
       },
       {
-        "title": "媒体称猪排骨、牛腩等看起来不算肥，脂肪含量却可能很高，是真的吗？日常买肉时如何识别这些「隐形肥肉」？",
+        "title": "追光动画电影《林冲：风雪山神庙》定档 12 月 31 日上映，看完预告你有哪些期待？",
         "hot": 1050000,
-        "url": "https://www.zhihu.com/question/2115894603706659800",
+        "url": "https://www.zhihu.com/question/2115750307623986000",
         "source": "知乎"
       },
       {
@@ -297,15 +205,9 @@
         "source": "微博"
       },
       {
-        "title": "享界G9总有享法在路上",
+        "title": "李宇春余额宝首位全球品牌代言人",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BA%AB%E7%95%8CG9%E6%80%BB%E6%9C%89%E4%BA%AB%E6%B3%95%E5%9C%A8%E8%B7%AF%E4%B8%8A",
-        "source": "微博"
-      },
-      {
-        "title": "咚咚 4AM",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%92%9A%E5%92%9A%204AM",
+        "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%AE%87%E6%98%A5%E4%BD%99%E9%A2%9D%E5%AE%9D%E9%A6%96%E4%BD%8D%E5%85%A8%E7%90%83%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80%E4%BA%BA",
         "source": "微博"
       },
       {
@@ -315,15 +217,15 @@
         "source": "微博"
       },
       {
-        "title": "娜然不和宾客握手霍启山头都大了",
+        "title": "咚咚 4AM",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%A8%9C%E7%84%B6%E4%B8%8D%E5%92%8C%E5%AE%BE%E5%AE%A2%E6%8F%A1%E6%89%8B%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A4%B4%E9%83%BD%E5%A4%A7%E4%BA%86",
+        "url": "https://s.weibo.com/weibo?q=%E5%92%9A%E5%92%9A%204AM",
         "source": "微博"
       },
       {
-        "title": "冰雪大世界里想吹空调找海尔",
+        "title": "娜然不和宾客握手霍启山头都大了",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C%E9%87%8C%E6%83%B3%E5%90%B9%E7%A9%BA%E8%B0%83%E6%89%BE%E6%B5%B7%E5%B0%94",
+        "url": "https://s.weibo.com/weibo?q=%E5%A8%9C%E7%84%B6%E4%B8%8D%E5%92%8C%E5%AE%BE%E5%AE%A2%E6%8F%A1%E6%89%8B%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A4%B4%E9%83%BD%E5%A4%A7%E4%BA%86",
         "source": "微博"
       },
       {
@@ -367,98 +269,104 @@
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E5%AD%9F%E7%BE%8E%E5%B2%90%E8%BF%99%E4%BA%94%E5%B9%B4%E7%9A%84%E4%BB%A3%E4%BB%B7%E6%98%AF%E4%BB%80%E4%B9%88",
         "source": "微博"
+      },
+      {
+        "title": "遇害母亲被曝近百万存款",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E9%81%87%E5%AE%B3%E6%AF%8D%E4%BA%B2%E8%A2%AB%E6%9B%9D%E8%BF%91%E7%99%BE%E4%B8%87%E5%AD%98%E6%AC%BE",
+        "source": "微博"
       }
     ],
-    "baidu": [
+    "hackernews": [
       {
-        "title": "从深圳到迈阿密",
-        "hot": 7904678,
-        "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86",
-        "source": "百度"
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "hot": 1351,
+        "url": "https://github.com/lostfnm/hotd0g",
+        "source": "HackerNews"
       },
       {
-        "title": "习近平出席G20峰会第二阶段会议",
-        "hot": 7808318,
-        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE",
-        "source": "百度"
+        "title": "OpenPilot 1.0",
+        "hot": 296,
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "source": "HackerNews"
       },
       {
-        "title": "宇树科技：拟用35亿闲置资金理财",
-        "hot": 7712662,
-        "url": "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2",
-        "source": "百度"
+        "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+        "hot": 41,
+        "url": "https://www.health100.com/phr_privacy_policy",
+        "source": "HackerNews"
       },
       {
-        "title": "消费税新政落地带来哪些变化",
-        "hot": 7616519,
-        "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
-        "source": "百度"
+        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+        "hot": 30,
+        "url": "https://news.ycombinator.com/item?id=50905886",
+        "source": "HackerNews"
       },
       {
-        "title": "新疆塔克拉玛干沙漠下雪了",
-        "hot": 7521925,
-        "url": "https://www.baidu.com/s?wd=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86",
-        "source": "百度"
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "hot": 101,
+        "url": "https://github.com/rfgplk/fibmalloc",
+        "source": "HackerNews"
       },
       {
-        "title": "普京：俄罗斯已准备好实现和平",
-        "hot": 7424367,
-        "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3",
-        "source": "百度"
+        "title": "Ask HN: How do I stop getting dumber",
+        "hot": 443,
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "source": "HackerNews"
       },
       {
-        "title": "武汉教育局：12月16日再停课一天",
-        "hot": 7330199,
-        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%95%99%E8%82%B2%E5%B1%80%EF%BC%9A12%E6%9C%8816%E6%97%A5%E5%86%8D%E5%81%9C%E8%AF%BE%E4%B8%80%E5%A4%A9",
-        "source": "百度"
+        "title": "Go Contributions in the LLM Era",
+        "hot": 231,
+        "url": "https://go.dev/blog/llm-era",
+        "source": "HackerNews"
       },
       {
-        "title": "G20会场上的这个细节 寓意十分深远",
-        "hot": 7231445,
-        "url": "https://www.baidu.com/s?wd=G20%E4%BC%9A%E5%9C%BA%E4%B8%8A%E7%9A%84%E8%BF%99%E4%B8%AA%E7%BB%86%E8%8A%82%20%E5%AF%93%E6%84%8F%E5%8D%81%E5%88%86%E6%B7%B1%E8%BF%9C",
-        "source": "百度"
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "hot": 122,
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "source": "HackerNews"
       },
       {
-        "title": "六大行集体发声",
-        "hot": 7135817,
-        "url": "https://www.baidu.com/s?wd=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0",
-        "source": "百度"
+        "title": "Pwned Rewind",
+        "hot": 30,
+        "url": "https://rewind.haveibeenpwned.com/",
+        "source": "HackerNews"
       },
       {
-        "title": "各方物资持续运抵会宁地震灾区",
-        "hot": 7044104,
-        "url": "https://www.baidu.com/s?wd=%E5%90%84%E6%96%B9%E7%89%A9%E8%B5%84%E6%8C%81%E7%BB%AD%E8%BF%90%E6%8A%B5%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA",
-        "source": "百度"
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "hot": 152,
+        "url": "https://github.com/tenderlove/zruby",
+        "source": "HackerNews"
       },
       {
-        "title": "2026年贺岁档票房破8亿元",
-        "hot": 6947298,
-        "url": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E8%B4%BA%E5%B2%81%E6%A1%A3%E7%A5%A8%E6%88%BF%E7%A0%B48%E4%BA%BF%E5%85%83",
-        "source": "百度"
+        "title": "Cornell-born detector that sees atoms now on the market",
+        "hot": 12,
+        "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+        "source": "HackerNews"
       },
       {
-        "title": "这些降雪天气相关信息都是假的",
-        "hot": 6857912,
-        "url": "https://www.baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84",
-        "source": "百度"
+        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+        "hot": 138,
+        "url": "https://news.ycombinator.com/item?id=50908326",
+        "source": "HackerNews"
       },
       {
-        "title": "花80元打车只送2瓶水暗藏猫腻",
-        "hot": 6754675,
-        "url": "https://www.baidu.com/s?wd=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB",
-        "source": "百度"
+        "title": "I found a bird in Gaussian primes",
+        "hot": 42,
+        "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+        "source": "HackerNews"
       },
       {
-        "title": "武汉市委组织部发布最新通知",
-        "hot": 6659566,
-        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E7%BB%84%E7%BB%87%E9%83%A8%E5%8F%91%E5%B8%83%E6%9C%80%E6%96%B0%E9%80%9A%E7%9F%A5",
-        "source": "百度"
+        "title": "Sprites 2",
+        "hot": 81,
+        "url": "https://docs.fly.io/sprites/sprites-2/overview",
+        "source": "HackerNews"
       },
       {
-        "title": "大国重器又刷新世界纪录",
-        "hot": 6567870,
-        "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%8F%88%E5%88%B7%E6%96%B0%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95",
-        "source": "百度"
+        "title": "Why Devs Shouldn't Concatenate Translated Strings",
+        "hot": 9,
+        "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+        "source": "HackerNews"
       }
     ],
     "juejin": [
@@ -542,7 +450,7 @@
       },
       {
         "title": "从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流",
-        "hot": 171,
+        "hot": 180,
         "url": "https://juejin.cn/post/7719110819489841215",
         "source": "掘金"
       },
@@ -552,26 +460,118 @@
         "url": "https://juejin.cn/post/7718379947174363170",
         "source": "掘金"
       }
+    ],
+    "baidu": [
+      {
+        "title": "从深圳到迈阿密",
+        "hot": 7904047,
+        "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86",
+        "source": "百度"
+      },
+      {
+        "title": "习近平出席G20峰会第二阶段会议",
+        "hot": 7809671,
+        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%E4%BC%9A%E8%AE%AE",
+        "source": "百度"
+      },
+      {
+        "title": "宇树科技：拟用35亿闲置资金理财",
+        "hot": 7712434,
+        "url": "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2",
+        "source": "百度"
+      },
+      {
+        "title": "消费税新政落地带来哪些变化",
+        "hot": 7616470,
+        "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
+        "source": "百度"
+      },
+      {
+        "title": "新疆塔克拉玛干沙漠下雪了",
+        "hot": 7522088,
+        "url": "https://www.baidu.com/s?wd=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86",
+        "source": "百度"
+      },
+      {
+        "title": "普京：俄罗斯已准备好实现和平",
+        "hot": 7425154,
+        "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%B2%E5%87%86%E5%A4%87%E5%A5%BD%E5%AE%9E%E7%8E%B0%E5%92%8C%E5%B9%B3",
+        "source": "百度"
+      },
+      {
+        "title": "武汉教育局：12月16日再停课一天",
+        "hot": 7334065,
+        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%95%99%E8%82%B2%E5%B1%80%EF%BC%9A12%E6%9C%8816%E6%97%A5%E5%86%8D%E5%81%9C%E8%AF%BE%E4%B8%80%E5%A4%A9",
+        "source": "百度"
+      },
+      {
+        "title": "G20会场上的这个细节 寓意十分深远",
+        "hot": 7236779,
+        "url": "https://www.baidu.com/s?wd=G20%E4%BC%9A%E5%9C%BA%E4%B8%8A%E7%9A%84%E8%BF%99%E4%B8%AA%E7%BB%86%E8%8A%82%20%E5%AF%93%E6%84%8F%E5%8D%81%E5%88%86%E6%B7%B1%E8%BF%9C",
+        "source": "百度"
+      },
+      {
+        "title": "花80元打车只送2瓶水暗藏猫腻",
+        "hot": 7136243,
+        "url": "https://www.baidu.com/s?wd=%E8%8A%B180%E5%85%83%E6%89%93%E8%BD%A6%E5%8F%AA%E9%80%812%E7%93%B6%E6%B0%B4%E6%9A%97%E8%97%8F%E7%8C%AB%E8%85%BB",
+        "source": "百度"
+      },
+      {
+        "title": "各方物资持续运抵会宁地震灾区",
+        "hot": 7039866,
+        "url": "https://www.baidu.com/s?wd=%E5%90%84%E6%96%B9%E7%89%A9%E8%B5%84%E6%8C%81%E7%BB%AD%E8%BF%90%E6%8A%B5%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA",
+        "source": "百度"
+      },
+      {
+        "title": "2026年贺岁档票房破8亿元",
+        "hot": 6952540,
+        "url": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E8%B4%BA%E5%B2%81%E6%A1%A3%E7%A5%A8%E6%88%BF%E7%A0%B48%E4%BA%BF%E5%85%83",
+        "source": "百度"
+      },
+      {
+        "title": "这些降雪天气相关信息都是假的",
+        "hot": 6854007,
+        "url": "https://www.baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84",
+        "source": "百度"
+      },
+      {
+        "title": "六大行集体发声",
+        "hot": 6762821,
+        "url": "https://www.baidu.com/s?wd=%E5%85%AD%E5%A4%A7%E8%A1%8C%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0",
+        "source": "百度"
+      },
+      {
+        "title": "大国重器又刷新世界纪录",
+        "hot": 6664922,
+        "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%8F%88%E5%88%B7%E6%96%B0%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95",
+        "source": "百度"
+      },
+      {
+        "title": "《复联5》口碑两极分化",
+        "hot": 6564571,
+        "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E5%8F%A3%E7%A2%91%E4%B8%A4%E6%9E%81%E5%88%86%E5%8C%96",
+        "source": "百度"
+      }
     ]
   },
   "github": [
     {
       "title": "tiann/iDroid —— Open an app. You're in iOS.",
-      "hot": "⭐ 13891",
+      "hot": "⭐ 13903",
       "url": "https://github.com/tiann/iDroid",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "51bodila/all-uncensored-ai —— Your own uncensored AI on your computer ",
-      "hot": "⭐ 6978",
+      "hot": "⭐ 6984",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "walidboulanouar/freefall —— The #1 open-source alternative to OpenAI",
-      "hot": "⭐ 5571",
+      "hot": "⭐ 5740",
       "url": "https://github.com/walidboulanouar/freefall",
       "source": "GitHub",
       "tag": "Python"
@@ -585,14 +585,14 @@
     },
     {
       "title": "51bodila/quant-trading-math —— The math behind quant trading bots: 10 l",
-      "hot": "⭐ 3978",
+      "hot": "⭐ 3982",
       "url": "https://github.com/51bodila/quant-trading-math",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "anshpay/simbox —— Open-source execution fabric for mobile ",
-      "hot": "⭐ 3456",
+      "hot": "⭐ 3460",
       "url": "https://github.com/anshpay/simbox",
       "source": "GitHub",
       "tag": "Python"
@@ -606,49 +606,49 @@
     },
     {
       "title": "QwenLM/Qwen-SVG",
-      "hot": "⭐ 3326",
+      "hot": "⭐ 3329",
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "GitHub",
       "tag": ""
     },
     {
       "title": "RitOnchain/awesome-free-ai-apis —— Curated factory of every free AI API : 8",
-      "hot": "⭐ 2941",
+      "hot": "⭐ 2945",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "ACE-Music/ACE-Music-V1-Flash —— ACE Music V1 Flash: text to whole songs ",
-      "hot": "⭐ 2669",
+      "hot": "⭐ 2678",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "anomalyco/blood —— A safe systems programming language with",
-      "hot": "⭐ 2043",
+      "hot": "⭐ 2049",
       "url": "https://github.com/anomalyco/blood",
       "source": "GitHub",
       "tag": ""
     },
     {
       "title": "petergpt/cpp-3d-styles —— Explore 630 animation styles and 15 long",
-      "hot": "⭐ 1940",
+      "hot": "⭐ 1943",
       "url": "https://github.com/petergpt/cpp-3d-styles",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "anomalyco/tear —— Deterministic simulation and model-based",
-      "hot": "⭐ 1886",
+      "hot": "⭐ 1887",
       "url": "https://github.com/anomalyco/tear",
       "source": "GitHub",
       "tag": "TypeScript"
     },
     {
       "title": "erkamyaman/sleepytoken —— Spends your leftover AI tokens while you",
-      "hot": "⭐ 1804",
+      "hot": "⭐ 1808",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "source": "GitHub",
       "tag": "Rust"
