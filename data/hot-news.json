@@ -1,71 +1,77 @@
 {
-  "updatedAt": "2026-12-16T15:01:11.764Z",
+  "updatedAt": "2026-12-16T15:31:09.098Z",
   "dailyhot": {
     "hackernews": [
       {
         "title": "Decoupling the Unix Dynamic Linker from the C Library",
-        "hot": 40,
+        "hot": 72,
         "url": "https://arxiv.org/abs/2612.23815",
         "source": "HackerNews"
       },
       {
         "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-        "hot": 275,
+        "hot": 295,
         "url": "https://cloud-lab-lovis.vercel.app",
         "source": "HackerNews"
       },
       {
         "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-        "hot": 93,
+        "hot": 119,
         "url": "https://blog.ui.com/article/introducing-unifi-remote",
         "source": "HackerNews"
       },
       {
+        "title": "Micron and Apple expand partnership with American-made memory",
+        "hot": 28,
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+        "source": "HackerNews"
+      },
+      {
         "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-        "hot": 866,
+        "hot": 886,
         "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
         "source": "HackerNews"
       },
       {
         "title": "Researcher releases iOS zero-day after no response from Apple",
-        "hot": 2366,
+        "hot": 2391,
         "url": "https://github.com/lostfnm/hotd0g",
         "source": "HackerNews"
       },
       {
+        "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+        "hot": 4,
+        "url": "https://github.com/saadkamal/opensky",
+        "source": "HackerNews"
+      },
+      {
         "title": "AI attack tools are making margin calls on tech debt",
-        "hot": 346,
+        "hot": 365,
         "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
         "source": "HackerNews"
       },
       {
+        "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+        "hot": 16,
+        "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+        "source": "HackerNews"
+      },
+      {
         "title": "Myths of Maths: The Golden Ratio",
-        "hot": 118,
+        "hot": 130,
         "url": "https://plus.maths.org/myths-maths-golden-ratio",
         "source": "HackerNews"
       },
       {
         "title": "OpenPilot 1.0",
-        "hot": 992,
+        "hot": 1012,
         "url": "https://blog.comma.ai/openpilot1.0/",
         "source": "HackerNews"
       },
       {
         "title": "Pwned Rewind: Your Data Breach History in Review",
-        "hot": 59,
+        "hot": 67,
         "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "WD TrackFlex switches between conventional and shingled capacity levels",
-        "hot": 10,
-        "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Gemini Decision 2",
-        "hot": 518,
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
         "source": "HackerNews"
       },
       {
@@ -75,112 +81,106 @@
         "source": "HackerNews"
       },
       {
-        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-        "hot": 386,
-        "url": "https://www.health100.com/phr_privacy_policy",
+        "title": "Why Do Animals Keep Evolving into Crabs? (2023)",
+        "hot": 30,
+        "url": "https://www.scientificamerican.com/article/why-do-animals-keep-evolving-into-crabs/",
         "source": "HackerNews"
       },
       {
-        "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-        "hot": 177,
-        "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Mapping my living room with a toy drone",
-        "hot": 38,
-        "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+        "title": "Path to Flying FPV Quads",
+        "hot": 7,
+        "url": "https://spaq.in/blog/pov-fpv-path",
         "source": "HackerNews"
       }
     ],
     "zhihu": [
       {
         "title": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
-        "hot": 18240000,
+        "hot": 18850000,
         "url": "https://www.zhihu.com/question/2116436456860395000",
         "source": "知乎"
       },
       {
         "title": "G20晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？",
-        "hot": 10600000,
+        "hot": 10760000,
         "url": "https://www.zhihu.com/question/2116267446273438200",
         "source": "知乎"
       },
       {
-        "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？",
-        "hot": 3890000,
-        "url": "https://www.zhihu.com/question/2116234623311206100",
-        "source": "知乎"
-      },
-      {
         "title": "特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动，如何理解这一表态？",
-        "hot": 3450000,
+        "hot": 3700000,
         "url": "https://www.zhihu.com/question/2116511518892356900",
         "source": "知乎"
       },
       {
         "title": "武汉这轮暴雪为什么下得又急又大？",
-        "hot": 2630000,
+        "hot": 2810000,
         "url": "https://www.zhihu.com/question/2116110195482943700",
         "source": "知乎"
       },
       {
+        "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？",
+        "hot": 2650000,
+        "url": "https://www.zhihu.com/question/2116234623311206100",
+        "source": "知乎"
+      },
+      {
         "title": "马斯克旗下Grok被指生成儿童性虐待及深度伪造色情内容，SpaceX被起诉，股价跳水，具体情况如何？",
-        "hot": 1840000,
+        "hot": 1940000,
         "url": "https://www.zhihu.com/question/2108924074198034000",
         "source": "知乎"
       },
       {
         "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
-        "hot": 1760000,
+        "hot": 1910000,
         "url": "https://www.zhihu.com/question/2116243809835152400",
         "source": "知乎"
       },
       {
-        "title": "马丽艾伦魏翔都是好演员，为何离了沈腾票房就是不行？",
-        "hot": 1720000,
+        "title": "马丽艾���魏翔都是好演员，为何离了沈腾票房就是不行？",
+        "hot": 1830000,
         "url": "https://www.zhihu.com/question/2022350806599434800",
         "source": "知乎"
       },
       {
         "title": "怎么看待deepseek v4.1 flash 1214在AA榜单拿下41分？符合你心理预期吗？",
-        "hot": 1700000,
+        "hot": 1790000,
         "url": "https://www.zhihu.com/question/2116459641458668800",
         "source": "知乎"
       },
       {
-        "title": "意大利乒乓球教练撰文分析国乒，里面提到中国队的技术落后，和无法享受比赛背后的心理问题，对此你怎么看？",
-        "hot": 1690000,
-        "url": "https://www.zhihu.com/question/2116134059453837800",
-        "source": "知乎"
-      },
-      {
         "title": "澳大利亚央行抛售 36 吨黄金，接近该行黄金持仓总量的一半，释放了什么信号？",
-        "hot": 1680000,
+        "hot": 1760000,
         "url": "https://www.zhihu.com/question/2116188993637332500",
         "source": "知乎"
       },
       {
-        "title": "如何评价电影《复仇者联盟5：毁灭之日》里的美队史蒂���·罗杰斯？",
-        "hot": 1430000,
-        "url": "https://www.zhihu.com/question/2116516253250631700",
-        "source": "知乎"
-      },
-      {
         "title": "问界新 M7 上市 1 小时大定突破 5800 台，该车型热销的核心原因是什么？",
-        "hot": 1130000,
+        "hot": 1300000,
         "url": "https://www.zhihu.com/question/2116284249565294800",
         "source": "知乎"
       },
       {
+        "title": "如何评价电影《复仇者联盟5：毁灭之日》里的美队史蒂夫·罗杰斯？",
+        "hot": 1160000,
+        "url": "https://www.zhihu.com/question/2116516253250631700",
+        "source": "知乎"
+      },
+      {
+        "title": "如何评价原神7.3版本中，天空岛命令生之执政用深渊给至冬降下惩罚？",
+        "hot": 1150000,
+        "url": "https://www.zhihu.com/question/2116525615050385200",
+        "source": "知乎"
+      },
+      {
         "title": "罗永浩怒批索尼 3 万元随身听和砖头一样，宣称有「镀金螺丝」的这类高端随身听实际使用体验如何？",
-        "hot": 970000,
+        "hot": 1000000,
         "url": "https://www.zhihu.com/question/2106164975773430800",
         "source": "知乎"
       },
       {
         "title": "中国足协回应中青赛男子 U13 组冠军无人入选精英训练营，该选拔规则合理吗？",
-        "hot": 890000,
+        "hot": 900000,
         "url": "https://www.zhihu.com/question/2115827436587963400",
         "source": "知乎"
       }
@@ -193,9 +193,9 @@
         "source": "微博"
       },
       {
-        "title": "民航局回应充电宝新规",
+        "title": "华春莹再度出任中国外交部新闻发言人",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
+        "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%BA%A6%E5%87%BA%E4%BB%BB%E4%B8%AD%E5%9B%BD%E5%A4%96%E4%BA%A4%E9%83%A8%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA",
         "source": "微博"
       },
       {
@@ -205,9 +205,9 @@
         "source": "微博"
       },
       {
-        "title": "闲鱼服务代办可以办哪些事",
+        "title": "问界新M7售价28.98万起",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%97%B2%E9%B1%BC%E6%9C%8D%E5%8A%A1%E4%BB%A3%E5%8A%9E%E5%8F%AF%E4%BB%A5%E5%8A%9E%E5%93%AA%E4%BA%9B%E4%BA%8B",
+        "url": "https://s.weibo.com/weibo?q=%E9%97%AE%E7%95%8C%E6%96%B0M7%E5%94%AE%E4%BB%B728.98%E4%B8%87%E8%B5%B7",
         "source": "微博"
       },
       {
@@ -217,9 +217,15 @@
         "source": "微博"
       },
       {
-        "title": "国剧盛典内场",
+        "title": "Suk回应TEC无缘刺激杯决赛",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E5%86%85%E5%9C%BA",
+        "url": "https://s.weibo.com/weibo?q=Suk%E5%9B%9E%E5%BA%94TEC%E6%97%A0%E7%BC%98%E5%88%BA%E6%BF%80%E6%9D%AF%E5%86%B3%E8%B5%9B",
+        "source": "微博"
+      },
+      {
+        "title": "民航局回应充电宝新规",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
         "source": "微博"
       },
       {
@@ -229,21 +235,9 @@
         "source": "微博"
       },
       {
-        "title": "轻享秋冬好食光",
+        "title": "国剧盛典内场",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E8%BD%BB%E4%BA%AB%E7%A7%8B%E5%86%AC%E5%A5%BD%E9%A3%9F%E5%85%89",
-        "source": "微博"
-      },
-      {
-        "title": "青稚远点三杀",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%BF%9C%E7%82%B9%E4%B8%89%E6%9D%80",
-        "source": "微博"
-      },
-      {
-        "title": "参加央视跨年晚会录制的明星",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%8F%82%E5%8A%A0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E5%BD%95%E5%88%B6%E7%9A%84%E6%98%8E%E6%98%9F",
+        "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E5%86%85%E5%9C%BA",
         "source": "微博"
       },
       {
@@ -253,27 +247,33 @@
         "source": "微博"
       },
       {
-        "title": "TEC换人遭质疑",
+        "title": "参加央视跨年晚会录制的明星",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=TEC%E6%8D%A2%E4%BA%BA%E9%81%AD%E8%B4%A8%E7%96%91",
+        "url": "https://s.weibo.com/weibo?q=%E5%8F%82%E5%8A%A0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E5%BD%95%E5%88%B6%E7%9A%84%E6%98%8E%E6%98%9F",
         "source": "微博"
       },
       {
-        "title": "TEC回应",
+        "title": "广东加入全国下雪群聊",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=TEC%E5%9B%9E%E5%BA%94",
-        "source": "微博"
-      },
-      {
-        "title": "手握5部以上爆剧的��员",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%89%8B%E6%8F%A15%E9%83%A8%E4%BB%A5%E4%B8%8A%E7%88%86%E5%89%A7%E7%9A%84%E6%BC%94%E5%91%98",
+        "url": "https://s.weibo.com/weibo?q=%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E5%85%A8%E5%9B%BD%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A",
         "source": "微博"
       },
       {
         "title": "关晓彤被李佳琦的狗震惊了",
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E5%85%B3%E6%99%93%E5%BD%A4%E8%A2%AB%E6%9D%8E%E4%BD%B3%E7%90%A6%E7%9A%84%E7%8B%97%E9%9C%87%E6%83%8A%E4%BA%86",
+        "source": "微博"
+      },
+      {
+        "title": "女子带狗吃自助火锅门店永久关停",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85%E9%97%A8%E5%BA%97%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C",
+        "source": "微博"
+      },
+      {
+        "title": "3纯",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=3%E7%BA%AF",
         "source": "微博"
       }
     ],
@@ -286,7 +286,7 @@
       },
       {
         "title": "全人类，正在严肃进入「睡大觉时代」",
-        "hot": 78,
+        "hot": 83,
         "url": "https://www.36kr.com/p/4114205238298369",
         "source": "36氪"
       },
@@ -298,7 +298,7 @@
       },
       {
         "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-        "hot": 14,
+        "hot": 17,
         "url": "https://www.36kr.com/p/4114073028626177",
         "source": "36氪"
       },
@@ -363,7 +363,7 @@
         "source": "36氪"
       },
       {
-        "title": "Anthropic自曝4.3万超级智能军团，5300员工仅��1/9",
+        "title": "Anthropic自曝4.3万超级智能军团，5300员工仅占1/9",
         "hot": 3,
         "url": "https://www.36kr.com/p/4114137299044098",
         "source": "36氪"
@@ -372,19 +372,19 @@
     "juejin": [
       {
         "title": "前端生成10000页矢量PDF耗时不到10秒，dompdf.js v2.0.9版本性能大提升",
-        "hot": 1035,
+        "hot": 1044,
         "url": "https://juejin.cn/post/7719040580436918313",
         "source": "掘金"
       },
       {
         "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清",
-        "hot": 810,
+        "hot": 846,
         "url": "https://juejin.cn/post/7719435503519891471",
         "source": "掘金"
       },
       {
         "title": "我做了个本地优先的在线工具箱：118 款工具，打开浏览器就能用",
-        "hot": 612,
+        "hot": 621,
         "url": "https://juejin.cn/post/7719451481528123392",
         "source": "掘金"
       },
@@ -408,25 +408,25 @@
       },
       {
         "title": "从零写一个 RAG Demo：用 Node.js + Ollama + Vectra 搭建本地知识库",
-        "hot": 387,
+        "hot": 405,
         "url": "https://juejin.cn/post/7719467001668223011",
         "source": "掘金"
       },
       {
         "title": "反重力接入 Cua Driver，我又震惊瘫坐了",
-        "hot": 378,
+        "hot": 387,
         "url": "https://juejin.cn/post/7719427367622803465",
         "source": "掘金"
       },
       {
         "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
-        "hot": 360,
+        "hot": 369,
         "url": "https://juejin.cn/post/7719089686044246050",
         "source": "掘金"
       },
       {
         "title": "从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流",
-        "hot": 315,
+        "hot": 324,
         "url": "https://juejin.cn/post/7719110819489841215",
         "source": "掘金"
       },
@@ -438,7 +438,7 @@
       },
       {
         "title": "【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）",
-        "hot": 252,
+        "hot": 261,
         "url": "https://juejin.cn/post/7719467001668091939",
         "source": "掘金"
       },
@@ -463,93 +463,7 @@
     ],
     "baidu": [
       {
-        "title": "习近平主席为全球增长提供重要指引",
-        "hot": 7904638,
-        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95",
-        "source": "百度"
-      },
-      {
-        "title": "特朗普：与习主席关系比好还好",
-        "hot": 7809423,
-        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%85%B3%E7%B3%BB%E6%AF%94%E5%A5%BD%E8%BF%98%E5%A5%BD",
-        "source": "百度"
-      },
-      {
-        "title": "高市离开后墨西哥女总统表情亮了",
-        "hot": 7714192,
-        "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86",
-        "source": "百度"
-      },
-      {
-        "title": "数读消费市场新动向",
-        "hot": 7615961,
-        "url": "https://www.baidu.com/s?wd=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91",
-        "source": "百度"
-      },
-      {
-        "title": "武汉这场雪为何这么大",
-        "hot": 7522198,
-        "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E8%BF%99%E5%9C%BA%E9%9B%AA%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%A4%A7",
-        "source": "百度"
-      },
-      {
-        "title": "广东加入下雪群聊",
-        "hot": 7429205,
-        "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A",
-        "source": "百度"
-      },
-      {
-        "title": "圆明园内出现罕见“冰蝴蝶”景观",
-        "hot": 7328876,
-        "url": "https://www.baidu.com/s?wd=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%86%85%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E2%80%9C%E5%86%B0%E8%9D%B4%E8%9D%B6%E2%80%9D%E6%99%AF%E8%A7%82",
-        "source": "百度"
-      },
-      {
-        "title": "“不要可怜孩子冷 可怜的是家长”",
-        "hot": 7238246,
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%8D%E8%A6%81%E5%8F%AF%E6%80%9C%E5%AD%A9%E5%AD%90%E5%86%B7%20%E5%8F%AF%E6%80%9C%E7%9A%84%E6%98%AF%E5%AE%B6%E9%95%BF%E2%80%9D",
-        "source": "百度"
-      },
-      {
-        "title": "外交部回应巴西拒绝联署G20宣言",
-        "hot": 7140478,
-        "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E5%B7%B4%E8%A5%BF%E6%8B%92%E7%BB%9D%E8%81%94%E7%BD%B2G20%E5%AE%A3%E8%A8%80",
-        "source": "百度"
-      },
-      {
-        "title": "看不见的六张网 托起热气腾腾的日子",
-        "hot": 7044108,
-        "url": "https://www.baidu.com/s?wd=%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E5%85%AD%E5%BC%A0%E7%BD%91%20%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90",
-        "source": "百度"
-      },
-      {
-        "title": "羊毛羊绒“扎人”不是质量差",
-        "hot": 6951017,
-        "url": "https://www.baidu.com/s?wd=%E7%BE%8A%E6%AF%9B%E7%BE%8A%E7%BB%92%E2%80%9C%E6%89%8E%E4%BA%BA%E2%80%9D%E4%B8%8D%E6%98%AF%E8%B4%A8%E9%87%8F%E5%B7%AE",
-        "source": "百度"
-      },
-      {
-        "title": "网传“河南濮阳地震”不实",
-        "hot": 6854075,
-        "url": "https://www.baidu.com/s?wd=%E7%BD%91%E4%BC%A0%E2%80%9C%E6%B2%B3%E5%8D%97%E6%BF%AE%E9%98%B3%E5%9C%B0%E9%9C%87%E2%80%9D%E4%B8%8D%E5%AE%9E",
-        "source": "百度"
-      },
-      {
-        "title": "刘德华朱丽蒨被偶遇",
-        "hot": 6753355,
-        "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%9C%B1%E4%B8%BD%E8%92%A8%E8%A2%AB%E5%81%B6%E9%81%87",
-        "source": "百度"
-      },
-      {
-        "title": "《复联5》观众看后直呼不该拍",
-        "hot": 6661439,
-        "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E8%A7%82%E4%BC%97%E7%9C%8B%E5%90%8E%E7%9B%B4%E5%91%BC%E4%B8%8D%E8%AF%A5%E6%8B%8D",
-        "source": "百度"
-      },
-      {
-        "title": "博主称向甘肃地震捐款100万实际捐1毛",
-        "hot": 6571309,
-        "url": "https://www.baidu.com/s?wd=%E5%8D%9A%E4%B8%BB%E7%A7%B0%E5%90%91%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E6%8D%90%E6%AC%BE100%E4%B8%87%E5%AE%9E%E9%99%85%E6%8D%901%E6%AF%9B",
+        "title": "暂无数据",
         "source": "百度"
       }
     ]
@@ -557,80 +471,87 @@
   "github": [
     {
       "title": "walidboulanouar/freefall —— The #1 open-source alternative to OpenAI",
-      "hot": "⭐ 14942",
+      "hot": "⭐ 15282",
       "url": "https://github.com/walidboulanouar/freefall",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "tiann/iDroid —— Open an app. You're in iOS.",
-      "hot": "⭐ 14530",
+      "hot": "⭐ 14555",
       "url": "https://github.com/tiann/iDroid",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "51bodila/all-uncensored-ai —— Your own uncensored AI on your computer ",
-      "hot": "⭐ 7102",
+      "hot": "⭐ 7105",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "51bodila/quant-trading-math —— The math behind quant trading bots: 10 l",
-      "hot": "⭐ 4030",
+      "hot": "⭐ 4032",
       "url": "https://github.com/51bodila/quant-trading-math",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "Misakago/langcore-live2d-studio —— LangCore Live2D Studio · 语核酱公益站 · 开源 Web",
-      "hot": "⭐ 3516",
+      "hot": "⭐ 3518",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "source": "GitHub",
       "tag": "TypeScript"
     },
     {
       "title": "RitOnchain/awesome-free-ai-apis —— Curated factory of every free AI API : 8",
-      "hot": "⭐ 3027",
+      "hot": "⭐ 3028",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "ACE-Music/ACE-Music-V1-Flash —— ACE Music V1 Flash: text to whole songs ",
-      "hot": "⭐ 2859",
+      "hot": "⭐ 2863",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "anomalyco/blood —— A safe systems programming language with",
-      "hot": "⭐ 2187",
+      "hot": "⭐ 2194",
       "url": "https://github.com/anomalyco/blood",
       "source": "GitHub",
       "tag": ""
     },
     {
       "title": "petergpt/cpp-3d-styles —— Explore 630 animation styles and 15 long",
-      "hot": "⭐ 2067",
+      "hot": "⭐ 2069",
       "url": "https://github.com/petergpt/cpp-3d-styles",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "anomalyco/tear —— Deterministic simulation and model-based",
-      "hot": "⭐ 1936",
+      "hot": "⭐ 1937",
       "url": "https://github.com/anomalyco/tear",
       "source": "GitHub",
       "tag": "TypeScript"
     },
     {
       "title": "saadkamal/opensky —— The best open-source alternative to Open",
-      "hot": "⭐ 1752",
+      "hot": "⭐ 1782",
       "url": "https://github.com/saadkamal/opensky",
       "source": "GitHub",
       "tag": "JavaScript"
+    },
+    {
+      "title": "lostfnm/hotd0g",
+      "hot": "⭐ 1713",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "GitHub",
+      "tag": "Objective-C"
     },
     {
       "title": "facebookresearch/universal-brain —— Universal Brain Model: a single foundati",
@@ -640,22 +561,15 @@
       "tag": "Jupyter Notebook"
     },
     {
-      "title": "lostfnm/hotd0g",
-      "hot": "⭐ 1693",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "source": "GitHub",
-      "tag": "Objective-C"
-    },
-    {
       "title": "warpdotdev/open-factory-spec —— Open Factory Spec is an open, declarativ",
-      "hot": "⭐ 1443",
+      "hot": "⭐ 1447",
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "source": "GitHub",
       "tag": ""
     },
     {
       "title": "maobao-ai/banana3-25d-parallax —— Turn ONE flat image into a 60fps 2.5D pa",
-      "hot": "⭐ 1314",
+      "hot": "⭐ 1315",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
       "source": "GitHub",
       "tag": "Python"
