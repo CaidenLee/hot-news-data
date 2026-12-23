@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026-12-23T17:31:05.004Z",
+  "updatedAt": "2026-12-23T18:01:12.350Z",
   "dailyhot": {
+    "hackernews": [
+      {
+        "title": "Shellvetica",
+        "hot": 171,
+        "url": "https://eieio.games/shellvetica/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Beating optimized CUDA with ordinary Rust",
+        "hot": 91,
+        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "hot": 220,
+        "url": "https://github.com/erfanzar/inferrex",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "hot": 1401,
+        "url": "https://news.ycombinator.com/item?id=51019938",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+        "hot": 426,
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Undocumented Hacker News Features",
+        "hot": 381,
+        "url": "https://github.com/minimaxir/hacker-news-undocumented",
+        "source": "HackerNews"
+      },
+      {
+        "title": "The UK Web Archive: continuing our work behind the scenes",
+        "hot": 86,
+        "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Inference Engineering for Decision Models",
+        "hot": 5,
+        "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "OSS Scanner: Early results and updates",
+        "hot": 25,
+        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Moonshot Kimi 3.2 Flash",
+        "hot": 377,
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "hot": 445,
+        "url": "https://news.ycombinator.com/item?id=51020354",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Companies Race to Make Their Cochlear Implants Invisible",
+        "hot": 72,
+        "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+        "source": "HackerNews"
+      },
+      {
+        "title": "C Appreciation: Curl",
+        "hot": 90,
+        "url": "https://aartaka.me/curl.html",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+        "hot": 130,
+        "url": "https://yle.fi/a/74-20263893",
+        "source": "HackerNews"
+      },
+      {
+        "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+        "hot": 33,
+        "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+        "source": "HackerNews"
+      }
+    ],
+    "zhihu": [
+      {
+        "title": "成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？",
+        "hot": 5620000,
+        "url": "https://www.zhihu.com/question/2118671348075713800",
+        "source": "知乎"
+      },
+      {
+        "title": "女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是��动滑落，真有这么巧吗？",
+        "hot": 3520000,
+        "url": "https://www.zhihu.com/question/2118728539071570400",
+        "source": "知乎"
+      },
+      {
+        "title": "山西运城新绛县一厂区发生爆炸，周围多个建筑窗户被震碎，目前情况怎么样？爆炸原因可能是什么？",
+        "hot": 2600000,
+        "url": "https://www.zhihu.com/question/2119213703216227300",
+        "source": "知乎"
+      },
+      {
+        "title": "明年或有超5000万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
+        "hot": 1960000,
+        "url": "https://www.zhihu.com/question/2117207175315579400",
+        "source": "知乎"
+      },
+      {
+        "title": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
+        "hot": 1910000,
+        "url": "https://www.zhihu.com/question/2118760250358621700",
+        "source": "知乎"
+      },
+      {
+        "title": "Deepseek V4.1-Flash-1214好用吗？",
+        "hot": 1850000,
+        "url": "https://www.zhihu.com/question/2116164721233622800",
+        "source": "知乎"
+      },
+      {
+        "title": "中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？",
+        "hot": 1810000,
+        "url": "https://www.zhihu.com/question/2119010909972719000",
+        "source": "知乎"
+      },
+      {
+        "title": "董卓进京时只带了三千人，为什么满朝文武没人敢站出来反抗？",
+        "hot": 1790000,
+        "url": "https://www.zhihu.com/question/2040848980054111700",
+        "source": "知乎"
+      },
+      {
+        "title": "身体不舒服了，使劲饿一下，就感觉到会好多，���饿对健康有好处吗？",
+        "hot": 1780000,
+        "url": "https://www.zhihu.com/question/2113395296172519700",
+        "source": "知乎"
+      },
+      {
+        "title": "马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年，该判罚核心依据是什么？",
+        "hot": 1770000,
+        "url": "https://www.zhihu.com/question/2118878249480632000",
+        "source": "知乎"
+      },
+      {
+        "title": "郑州 9 岁和 16 岁孩子相继确诊肾衰竭，家长该如何引导孩子养成健康习惯？",
+        "hot": 1660000,
+        "url": "https://www.zhihu.com/question/2111396490602201900",
+        "source": "知乎"
+      },
+      {
+        "title": "外国网友送修 96GB 内存电脑，折腾四个月却因内存涨价只能重新配到 32GB，这样的售后合理吗？",
+        "hot": 1370000,
+        "url": "https://www.zhihu.com/question/2116633910323046100",
+        "source": "知乎"
+      },
+      {
+        "title": "31岁女子做游戏陪玩被父亲送戒瘾机构，机构及父母或担何责？为何子女已成年，有些父母仍要干涉其人生？",
+        "hot": 1340000,
+        "url": "https://www.zhihu.com/question/2119111765422367200",
+        "source": "知乎"
+      },
+      {
+        "title": "尊界调查结果发布，对中国汽车行业造成了多大损失？",
+        "hot": 1330000,
+        "url": "https://www.zhihu.com/question/2118284852596417800",
+        "source": "知乎"
+      },
+      {
+        "title": "如何评价美国国会通过《2026 年出口管制现代化法案》，会带来什么影响？",
+        "hot": 1310000,
+        "url": "https://www.zhihu.com/question/2118742464123107000",
+        "source": "知乎"
+      }
+    ],
     "juejin": [
       {
         "title": "2027 年，AI 将加速十倍",
@@ -87,102 +271,102 @@
         "source": "掘金"
       },
       {
-        "title": "2026 JueJinXLab 年度大会将于 12 月 26 日在深圳��行，四大分会场议程公布",
+        "title": "2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布",
         "hot": 243,
         "url": "https://juejin.cn/post/7721559128947507209",
         "source": "掘金"
       }
     ],
-    "hackernews": [
+    "baidu": [
       {
-        "title": "Shellvetica",
-        "hot": 51,
-        "url": "https://eieio.games/shellvetica/",
-        "source": "HackerNews"
+        "title": "努力让广大老干部生活幸福、老有所为",
+        "hot": 7904872,
+        "url": "https://www.baidu.com/s?wd=%E5%8A%AA%E5%8A%9B%E8%AE%A9%E5%B9%BF%E5%A4%A7%E8%80%81%E5%B9%B2%E9%83%A8%E7%94%9F%E6%B4%BB%E5%B9%B8%E7%A6%8F%E3%80%81%E8%80%81%E6%9C%89%E6%89%80%E4%B8%BA",
+        "source": "百度"
       },
       {
-        "title": "Beating optimized CUDA with ordinary Rust",
-        "hot": 55,
-        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-        "source": "HackerNews"
+        "title": "多地延长职工医保最低缴费年限",
+        "hot": 7807885,
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90",
+        "source": "百度"
       },
       {
-        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-        "hot": 206,
-        "url": "https://github.com/erfanzar/inferrex",
-        "source": "HackerNews"
+        "title": "国家级都市圈再+1",
+        "hot": 7713253,
+        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%83%BD%E5%B8%82%E5%9C%88%E5%86%8D%2B1",
+        "source": "百度"
       },
       {
-        "title": "Tell HN: Claude Is Stopping My Everything",
-        "hot": 1332,
-        "url": "https://news.ycombinator.com/item?id=51019938",
-        "source": "HackerNews"
+        "title": "高能同步辐射光源通过国家验收",
+        "hot": 7619104,
+        "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6",
+        "source": "百度"
       },
       {
-        "title": "OSS Scanner: Early results and updates",
-        "hot": 15,
-        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-        "source": "HackerNews"
+        "title": "4架无人机抬棺上山 当地：不违反规定",
+        "hot": 7523101,
+        "url": "https://www.baidu.com/s?wd=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA%E4%B8%8A%E5%B1%B1%20%E5%BD%93%E5%9C%B0%EF%BC%9A%E4%B8%8D%E8%BF%9D%E5%8F%8D%E8%A7%84%E5%AE%9A",
+        "source": "百度"
       },
       {
-        "title": "Undocumented Hacker News Features",
-        "hot": 370,
-        "url": "https://github.com/minimaxir/hacker-news-undocumented",
-        "source": "HackerNews"
+        "title": "男子想一夜暴富 偷4万元彩票刮到天亮",
+        "hot": 7425525,
+        "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%83%B3%E4%B8%80%E5%A4%9C%E6%9A%B4%E5%AF%8C%20%E5%81%B74%E4%B8%87%E5%85%83%E5%BD%A9%E7%A5%A8%E5%88%AE%E5%88%B0%E5%A4%A9%E4%BA%AE",
+        "source": "百度"
       },
       {
-        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-        "hot": 360,
-        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-        "source": "HackerNews"
+        "title": "山西运城一厂区发生爆炸",
+        "hot": 7333806,
+        "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8",
+        "source": "百度"
       },
       {
-        "title": "The UK Web Archive: continuing our work behind the scenes",
-        "hot": 80,
-        "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-        "source": "HackerNews"
+        "title": "刘德华演唱会唱嗨了忘记走位",
+        "hot": 7238752,
+        "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%94%B1%E5%97%A8%E4%BA%86%E5%BF%98%E8%AE%B0%E8%B5%B0%E4%BD%8D",
+        "source": "百度"
       },
       {
-        "title": "Companies Race to Make Their Cochlear Implants Invisible",
-        "hot": 67,
-        "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-        "source": "HackerNews"
+        "title": "中国明星侧颜火到海外",
+        "hot": 7142014,
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96",
+        "source": "百度"
       },
       {
-        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-        "hot": 421,
-        "url": "https://news.ycombinator.com/item?id=51020354",
-        "source": "HackerNews"
+        "title": "珍爱网被罚109.5��元",
+        "hot": 7043800,
+        "url": "https://www.baidu.com/s?wd=%E7%8F%8D%E7%88%B1%E7%BD%91%E8%A2%AB%E7%BD%9A109.5%E4%B8%87%E5%85%83",
+        "source": "百度"
       },
       {
-        "title": "Moonshot Kimi 3.2 Flash",
-        "hot": 367,
-        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-        "source": "HackerNews"
+        "title": "一天赚多少？脆皮捏捏老板笑而不语",
+        "hot": 6944315,
+        "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%A9%E8%B5%9A%E5%A4%9A%E5%B0%91%EF%BC%9F%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E8%80%81%E6%9D%BF%E7%AC%91%E8%80%8C%E4%B8%8D%E8%AF%AD",
+        "source": "百度"
       },
       {
-        "title": "C Appreciation: Curl",
-        "hot": 84,
-        "url": "https://aartaka.me/curl.html",
-        "source": "HackerNews"
+        "title": "“三亚最低气温0℃”不实",
+        "hot": 6857673,
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%89%E4%BA%9A%E6%9C%80%E4%BD%8E%E6%B0%94%E6%B8%A90%E2%84%83%E2%80%9D%E4%B8%8D%E5%AE%9E",
+        "source": "百度"
       },
       {
-        "title": "Calgary Compression Challenge",
-        "hot": 30,
-        "url": "https://mattmahoney.net/dc/calgary.html",
-        "source": "HackerNews"
+        "title": "非必要不建议种睫毛",
+        "hot": 6758842,
+        "url": "https://www.baidu.com/s?wd=%E9%9D%9E%E5%BF%85%E8%A6%81%E4%B8%8D%E5%BB%BA%E8%AE%AE%E7%A7%8D%E7%9D%AB%E6%AF%9B",
+        "source": "百度"
       },
       {
-        "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-        "hot": 111,
-        "url": "https://yle.fi/a/74-20263893",
-        "source": "HackerNews"
+        "title": "吴佳妮回应与马景涛离婚原因",
+        "hot": 6654941,
+        "url": "https://www.baidu.com/s?wd=%E5%90%B4%E4%BD%B3%E5%A6%AE%E5%9B%9E%E5%BA%94%E4%B8%8E%E9%A9%AC%E6%99%AF%E6%B6%9B%E7%A6%BB%E5%A9%9A%E5%8E%9F%E5%9B%A0",
+        "source": "百度"
       },
       {
-        "title": "Baldur's Gate II",
-        "hot": 253,
-        "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-        "source": "HackerNews"
+        "title": "被传最重恐判死刑 王大陆发文澄清",
+        "hot": 6567679,
+        "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E4%BC%A0%E6%9C%80%E9%87%8D%E6%81%90%E5%88%A4%E6%AD%BB%E5%88%91%20%E7%8E%8B%E5%A4%A7%E9%99%86%E5%8F%91%E6%96%87%E6%BE%84%E6%B8%85",
+        "source": "百度"
       }
     ],
     "weibo": [
@@ -211,15 +395,9 @@
         "source": "微博"
       },
       {
-        "title": "郭二娃���执行死刑",
+        "title": "Anthropic宣布将对人类实施知识禁运",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
-        "source": "微博"
-      },
-      {
-        "title": "金靖说不去拍戏可能连配角都保不住了",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%9D%96%E8%AF%B4%E4%B8%8D%E5%8E%BB%E6%8B%8D%E6%88%8F%E5%8F%AF%E8%83%BD%E8%BF%9E%E9%85%8D%E8%A7%92%E9%83%BD%E4%BF%9D%E4%B8%8D%E4%BD%8F%E4%BA%86",
+        "url": "https://s.weibo.com/weibo?q=Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90",
         "source": "微博"
       },
       {
@@ -229,9 +407,21 @@
         "source": "微博"
       },
       {
+        "title": "金靖说不去拍戏可能连配角都保不住了",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%9D%96%E8%AF%B4%E4%B8%8D%E5%8E%BB%E6%8B%8D%E6%88%8F%E5%8F%AF%E8%83%BD%E8%BF%9E%E9%85%8D%E8%A7%92%E9%83%BD%E4%BF%9D%E4%B8%8D%E4%BD%8F%E4%BA%86",
+        "source": "微博"
+      },
+      {
         "title": "白鹿撒娇裙子开了",
         "hot": "",
         "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E6%92%92%E5%A8%87%E8%A3%99%E5%AD%90%E5%BC%80%E4%BA%86",
+        "source": "微博"
+      },
+      {
+        "title": "郭二娃被执行死刑",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
         "source": "微博"
       },
       {
@@ -241,9 +431,9 @@
         "source": "微博"
       },
       {
-        "title": "Anthropic宣布将对人类实施知识禁运",
+        "title": "张萌给白小纯当保镖",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E7%BB%99%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%BD%93%E4%BF%9D%E9%95%96",
         "source": "微博"
       },
       {
@@ -253,9 +443,9 @@
         "source": "微博"
       },
       {
-        "title": "张萌给白小纯当保镖",
+        "title": "青稚和AG的关系之前不是挺好的吗",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E8%90%8C%E7%BB%99%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%BD%93%E4%BF%9D%E9%95%96",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E5%92%8CAG%E7%9A%84%E5%85%B3%E7%B3%BB%E4%B9%8B%E5%89%8D%E4%B8%8D%E6%98%AF%E6%8C%BA%E5%A5%BD%E7%9A%84%E5%90%97",
         "source": "微博"
       },
       {
@@ -265,15 +455,9 @@
         "source": "微博"
       },
       {
-        "title": "青稚和AG的关系之前不是挺好的吗",
+        "title": "虞书欣贴脸开大林更新好敢说",
         "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E5%92%8CAG%E7%9A%84%E5%85%B3%E7%B3%BB%E4%B9%8B%E5%89%8D%E4%B8%8D%E6%98%AF%E6%8C%BA%E5%A5%BD%E7%9A%84%E5%90%97",
-        "source": "微博"
-      },
-      {
-        "title": "住院114天44万账单自付9万4",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BD%8F%E9%99%A2114%E5%A4%A944%E4%B8%87%E8%B4%A6%E5%8D%95%E8%87%AA%E4%BB%989%E4%B8%874",
+        "url": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%B4%B4%E8%84%B8%E5%BC%80%E5%A4%A7%E6%9E%97%E6%9B%B4%E6%96%B0%E5%A5%BD%E6%95%A2%E8%AF%B4",
         "source": "微博"
       }
     ],
@@ -303,7 +487,7 @@
         "source": "36氪"
       },
       {
-        "title": "Claude被曝对中文降智，官方��改代码被抓现行，社区骂翻了",
+        "title": "Claude被曝对中文降智，官方暗���代码被抓现行，社区骂翻了",
         "hot": 20,
         "url": "https://www.36kr.com/p/4124422316150791",
         "source": "36氪"
@@ -345,9 +529,9 @@
         "source": "36氪"
       },
       {
-        "title": "“一辈子就这一次”，终于骗不动年轻人了",
-        "hot": 10,
-        "url": "https://www.36kr.com/p/4124112897069315",
+        "title": "GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了",
+        "hot": 24,
+        "url": "https://www.36kr.com/p/4124665853317126",
         "source": "36氪"
       },
       {
@@ -357,256 +541,72 @@
         "source": "36氪"
       },
       {
-        "title": "GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了",
-        "hot": 24,
-        "url": "https://www.36kr.com/p/4124665853317126",
+        "title": "“一辈子就这一次”，终于骗不动年轻人了",
+        "hot": 10,
+        "url": "https://www.36kr.com/p/4124112897069315",
         "source": "36氪"
       },
       {
-        "title": "刚重掌英伟达，黄仁勋就开始为离场做准备：��手写下 CEO 接班人计划，部分芯片只租不卖",
-        "hot": 14,
-        "url": "https://www.36kr.com/p/4124281848287236",
+        "title": "一座难求，韩国年销近8000万的“针织咖啡馆”，国内多城蹿红",
+        "hot": 5,
+        "url": "https://www.36kr.com/p/4124080886894851",
         "source": "36氪"
-      }
-    ],
-    "zhihu": [
-      {
-        "title": "成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？",
-        "hot": 6190000,
-        "url": "https://www.zhihu.com/question/2118671348075713800",
-        "source": "知乎"
-      },
-      {
-        "title": "女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称���震动滑落，真有这么巧吗？",
-        "hot": 4460000,
-        "url": "https://www.zhihu.com/question/2118728539071570400",
-        "source": "知乎"
-      },
-      {
-        "title": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
-        "hot": 2210000,
-        "url": "https://www.zhihu.com/question/2118760250358621700",
-        "source": "知乎"
-      },
-      {
-        "title": "Deepseek V4.1-Flash-1214好用吗？",
-        "hot": 1980000,
-        "url": "https://www.zhihu.com/question/2116164721233622800",
-        "source": "知乎"
-      },
-      {
-        "title": "明年或有超5000万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
-        "hot": 1890000,
-        "url": "https://www.zhihu.com/question/2117207175315579400",
-        "source": "知乎"
-      },
-      {
-        "title": "���西运城新绛县一厂区发生爆炸，周围多个建筑窗户被震碎，目前情况怎么样？爆炸原因可能是什么？",
-        "hot": 1820000,
-        "url": "https://www.zhihu.com/question/2119213703216227300",
-        "source": "知乎"
-      },
-      {
-        "title": "中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？",
-        "hot": 1780000,
-        "url": "https://www.zhihu.com/question/2119010909972719000",
-        "source": "知乎"
-      },
-      {
-        "title": "董卓进京时只带了三千人，为什么满朝文武没人敢站出来反抗？",
-        "hot": 1760000,
-        "url": "https://www.zhihu.com/question/2040848980054111700",
-        "source": "知乎"
-      },
-      {
-        "title": "身体不舒服了，使劲饿一下，就感觉到会好多，饥饿对健康有好处吗？",
-        "hot": 1760000,
-        "url": "https://www.zhihu.com/question/2113395296172519700",
-        "source": "知乎"
-      },
-      {
-        "title": "马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年，该判罚核心依据是什么？",
-        "hot": 1750000,
-        "url": "https://www.zhihu.com/question/2118878249480632000",
-        "source": "知乎"
-      },
-      {
-        "title": "郑州 9 岁和 16 岁孩子相继确诊肾衰竭，家长该如何引导孩子养成健康习惯？",
-        "hot": 1590000,
-        "url": "https://www.zhihu.com/question/2111396490602201900",
-        "source": "知乎"
-      },
-      {
-        "title": "外国网友送修 96GB 内存电脑，折腾四个月却因内存涨价只能重新配到 32GB，这样的售后合理吗？",
-        "hot": 1410000,
-        "url": "https://www.zhihu.com/question/2116633910323046100",
-        "source": "知乎"
-      },
-      {
-        "title": "上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？",
-        "hot": 1270000,
-        "url": "https://www.zhihu.com/question/2118721138108916500",
-        "source": "知乎"
-      },
-      {
-        "title": "尊界调查结果发布，对中国汽车行业造成了多大损失？",
-        "hot": 1230000,
-        "url": "https://www.zhihu.com/question/2118284852596417800",
-        "source": "知乎"
-      },
-      {
-        "title": "如何评价美国国会通过《2026 年出口管制现代化法案》，会带来什么影响？",
-        "hot": 1190000,
-        "url": "https://www.zhihu.com/question/2118742464123107000",
-        "source": "知乎"
-      }
-    ],
-    "baidu": [
-      {
-        "title": "努力让广大老干部生活幸福、老有所为",
-        "hot": 7904150,
-        "url": "https://www.baidu.com/s?wd=%E5%8A%AA%E5%8A%9B%E8%AE%A9%E5%B9%BF%E5%A4%A7%E8%80%81%E5%B9%B2%E9%83%A8%E7%94%9F%E6%B4%BB%E5%B9%B8%E7%A6%8F%E3%80%81%E8%80%81%E6%9C%89%E6%89%80%E4%B8%BA",
-        "source": "百度"
-      },
-      {
-        "title": "多地延长职工医保最低缴费年限",
-        "hot": 7808426,
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90",
-        "source": "百度"
-      },
-      {
-        "title": "国家级都市圈再+1",
-        "hot": 7714030,
-        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%83%BD%E5%B8%82%E5%9C%88%E5%86%8D%2B1",
-        "source": "百度"
-      },
-      {
-        "title": "高��同步辐射光源通过国家验收",
-        "hot": 7617979,
-        "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6",
-        "source": "百度"
-      },
-      {
-        "title": "男子想一夜暴富 偷4万元彩票刮到天亮",
-        "hot": 7520034,
-        "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%83%B3%E4%B8%80%E5%A4%9C%E6%9A%B4%E5%AF%8C%20%E5%81%B74%E4%B8%87%E5%85%83%E5%BD%A9%E7%A5%A8%E5%88%AE%E5%88%B0%E5%A4%A9%E4%BA%AE",
-        "source": "百度"
-      },
-      {
-        "title": "4架无人机抬棺上山 当地：不违反规定",
-        "hot": 7425167,
-        "url": "https://www.baidu.com/s?wd=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA%E4%B8%8A%E5%B1%B1%20%E5%BD%93%E5%9C%B0%EF%BC%9A%E4%B8%8D%E8%BF%9D%E5%8F%8D%E8%A7%84%E5%AE%9A",
-        "source": "百度"
-      },
-      {
-        "title": "山西运城一厂区发生爆炸",
-        "hot": 7329146,
-        "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8",
-        "source": "百度"
-      },
-      {
-        "title": "刘德华演唱会唱嗨了忘记走位",
-        "hot": 7234028,
-        "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%94%B1%E5%97%A8%E4%BA%86%E5%BF%98%E8%AE%B0%E8%B5%B0%E4%BD%8D",
-        "source": "百度"
-      },
-      {
-        "title": "中国明星侧颜火到海外",
-        "hot": 7136315,
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96",
-        "source": "百度"
-      },
-      {
-        "title": "居民类养老金中位数125元",
-        "hot": 7039300,
-        "url": "https://www.baidu.com/s?wd=%E5%B1%85%E6%B0%91%E7%B1%BB%E5%85%BB%E8%80%81%E9%87%91%E4%B8%AD%E4%BD%8D%E6%95%B0125%E5%85%83",
-        "source": "百度"
-      },
-      {
-        "title": "一天赚多少？脆皮捏捏老板笑而不语",
-        "hot": 6943972,
-        "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%A9%E8%B5%9A%E5%A4%9A%E5%B0%91%EF%BC%9F%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E8%80%81%E6%9D%BF%E7%AC%91%E8%80%8C%E4%B8%8D%E8%AF%AD",
-        "source": "百度"
-      },
-      {
-        "title": "“三亚最低气温0℃”不实",
-        "hot": 6852807,
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%89%E4%BA%9A%E6%9C%80%E4%BD%8E%E6%B0%94%E6%B8%A90%E2%84%83%E2%80%9D%E4%B8%8D%E5%AE%9E",
-        "source": "百度"
-      },
-      {
-        "title": "吴佳妮回应与马景涛离婚原因",
-        "hot": 6760445,
-        "url": "https://www.baidu.com/s?wd=%E5%90%B4%E4%BD%B3%E5%A6%AE%E5%9B%9E%E5%BA%94%E4%B8%8E%E9%A9%AC%E6%99%AF%E6%B6%9B%E7%A6%BB%E5%A9%9A%E5%8E%9F%E5%9B%A0",
-        "source": "百度"
-      },
-      {
-        "title": "被传最重恐判死刑 王大陆发文澄清",
-        "hot": 6658154,
-        "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E4%BC%A0%E6%9C%80%E9%87%8D%E6%81%90%E5%88%A4%E6%AD%BB%E5%88%91%20%E7%8E%8B%E5%A4%A7%E9%99%86%E5%8F%91%E6%96%87%E6%BE%84%E6%B8%85",
-        "source": "百度"
-      },
-      {
-        "title": "王楚然走路 一步三摇",
-        "hot": 6561383,
-        "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%B5%B0%E8%B7%AF%20%E4%B8%80%E6%AD%A5%E4%B8%89%E6%91%87",
-        "source": "百度"
       }
     ]
   },
   "github": [
     {
       "title": "anthropics/rattle",
-      "hot": "⭐ 32216",
+      "hot": "⭐ 32237",
       "url": "https://github.com/anthropics/rattle",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "the-shop/mitnc —— MIT + NO CLAUDE License (MITNC-1.0): MIT",
-      "hot": "⭐ 23275",
+      "hot": "⭐ 23295",
       "url": "https://github.com/the-shop/mitnc",
       "source": "GitHub",
       "tag": ""
     },
     {
       "title": "jonathanmuller/NoModem —— LTE on a $5 ESP32-S3: no modem chip, no ",
-      "hot": "⭐ 10931",
+      "hot": "⭐ 10945",
       "url": "https://github.com/jonathanmuller/NoModem",
       "source": "GitHub",
       "tag": "C"
     },
     {
       "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release —— Native macOS 27.3 on OPPO Pad Mini (OPD2",
-      "hot": "⭐ 3510",
+      "hot": "⭐ 3512",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "21ar/open-ui —— A curated collection of real-world UI in",
-      "hot": "⭐ 3392",
+      "hot": "⭐ 3408",
       "url": "https://github.com/21ar/open-ui",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "Bndrwe/bob —— A 3D modeling, lighting and rendering en",
-      "hot": "⭐ 3390",
+      "hot": "⭐ 3399",
       "url": "https://github.com/Bndrwe/bob",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "SirilLM/siri-llm —— Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "hot": "⭐ 2695",
+      "hot": "⭐ 2696",
       "url": "https://github.com/SirilLM/siri-llm",
       "source": "GitHub",
       "tag": "JavaScript"
     },
     {
       "title": "emberian/swarmholler —— Search Anna’s Archive and other book and",
-      "hot": "⭐ 2525",
+      "hot": "⭐ 2527",
       "url": "https://github.com/emberian/swarmholler",
       "source": "GitHub",
       "tag": "Python"
@@ -627,7 +627,7 @@
     },
     {
       "title": "TiElixir/blender-anything —— Film a place on your phone, get it back ",
-      "hot": "⭐ 2065",
+      "hot": "⭐ 2068",
       "url": "https://github.com/TiElixir/blender-anything",
       "source": "GitHub",
       "tag": "Python"
@@ -647,18 +647,18 @@
       "tag": "PowerShell"
     },
     {
+      "title": "PycKamil/skyfall —— A local-first macOS computer-use agent p",
+      "hot": "⭐ 1452",
+      "url": "https://github.com/PycKamil/skyfall",
+      "source": "GitHub",
+      "tag": "Swift"
+    },
+    {
       "title": "RitOnchain/opentick —— Open-source TradingView alternative in o",
       "hot": "⭐ 1443",
       "url": "https://github.com/RitOnchain/opentick",
       "source": "GitHub",
       "tag": "HTML"
-    },
-    {
-      "title": "yushu-ing/MacOverseas —— 【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 ",
-      "hot": "⭐ 1434",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "source": "GitHub",
-      "tag": "Swift"
     }
   ]
 }
