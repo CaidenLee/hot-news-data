@@ -1,76 +1,82 @@
 {
-  "updatedAt": "2027-01-02T10:00:22.707Z",
+  "updatedAt": "2027-01-02T10:30:22.792Z",
   "dailyhot": {
     "hackernews": [
       {
         "title": "Stewart Brand has died",
-        "hot": 514,
+        "hot": 536,
         "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
         "source": "HackerNews"
       },
       {
         "title": "Blood language: More sweat and tears than proper benchmarking",
-        "hot": 183,
+        "hot": 235,
         "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
         "source": "HackerNews"
       },
       {
-        "title": "StarCraft Ghost Full Game Restored (Mostly)",
-        "hot": 175,
-        "url": "https://ghost.hack.build",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Ask HN: What tools are you using to avoid AI lock in?",
-        "hot": 543,
-        "url": "https://news.ycombinator.com/item?id=51147014",
-        "source": "HackerNews"
-      },
-      {
         "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-        "hot": 37,
+        "hot": 58,
         "url": "https://font.subf.dev/?v=8",
         "source": "HackerNews"
       },
       {
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "hot": 558,
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "source": "HackerNews"
+      },
+      {
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "hot": 181,
+        "url": "https://ghost.hack.build",
+        "source": "HackerNews"
+      },
+      {
         "title": "3D printing: How we print our own server parts",
-        "hot": 124,
+        "hot": 130,
         "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
         "source": "HackerNews"
       },
       {
         "title": "2026 in LLMs: The year of tools in a loop",
-        "hot": 260,
+        "hot": 270,
         "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
         "source": "HackerNews"
       },
       {
         "title": "How many hours does it take to make a friend?",
-        "hot": 46,
+        "hot": 56,
         "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
         "source": "HackerNews"
       },
       {
         "title": "TRELLIS.3",
-        "hot": 801,
+        "hot": 804,
         "url": "https://microsoft.github.io/TRELLIS.3/",
         "source": "HackerNews"
       },
       {
         "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-        "hot": 238,
+        "hot": 243,
         "url": "https://ooopsie.dev/",
         "source": "HackerNews"
       },
       {
         "title": "Vim flaw allows Linux, macOS command execution when opening files",
-        "hot": 260,
+        "hot": 266,
         "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
         "source": "HackerNews"
       },
       {
+        "title": "My 250-kilowatt home radar system",
+        "hot": 44,
+        "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+        "source": "HackerNews"
+      },
+      {
         "title": "What if the bottleneck is software demand, not supply?",
-        "hot": 602,
+        "hot": 608,
         "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
         "source": "HackerNews"
       },
@@ -82,15 +88,377 @@
       },
       {
         "title": "Turn your Mermaid architecture into claymotion",
-        "hot": 130,
+        "hot": 136,
         "url": "https://suvirbhargav.github.io/claymaid/",
         "source": "HackerNews"
+      }
+    ],
+    "zhihu": [
+      {
+        "title": "美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？",
+        "hot": 39670000,
+        "url": "https://www.zhihu.com/question/2122273599398614800",
+        "source": "知乎"
       },
       {
-        "title": "Detecting speech without AI in just 18 KiB of C",
-        "hot": 236,
-        "url": "https://arxiv.org/abs/2612.49265",
-        "source": "HackerNews"
+        "title": "手��国补退出后，部分机型降价千元，如何看待这一现象?",
+        "hot": 5790000,
+        "url": "https://www.zhihu.com/question/2122291834911208700",
+        "source": "知乎"
+      },
+      {
+        "title": "曝以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，随后穆杰塔巴社媒更新但未提及美以打击，具体情况如何？",
+        "hot": 5250000,
+        "url": "https://www.zhihu.com/question/2122639702310384000",
+        "source": "知乎"
+      },
+      {
+        "title": "安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？",
+        "hot": 4710000,
+        "url": "https://www.zhihu.com/question/2122029336039518200",
+        "source": "知乎"
+      },
+      {
+        "title": "曝《复联 5》4K 完整版网络泄露，是真的吗？这类泄露会对票房和发行造成多大影响？",
+        "hot": 2170000,
+        "url": "https://www.zhihu.com/question/2122400191169028600",
+        "source": "知乎"
+      },
+      {
+        "title": "伊朗总统称将对侵略者予以有力回击，凭伊朗现在的军事力量，能牵制美以吗？战争局势是否会进一步升级？",
+        "hot": 2150000,
+        "url": "https://www.zhihu.com/question/2122713012964554000",
+        "source": "知乎"
+      },
+      {
+        "title": "羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？",
+        "hot": 2120000,
+        "url": "https://www.zhihu.com/question/2118745710321522400",
+        "source": "知乎"
+      },
+      {
+        "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
+        "hot": 1940000,
+        "url": "https://www.zhihu.com/question/2116194532253623600",
+        "source": "知乎"
+      },
+      {
+        "title": "电视剧亮剑中如果谢宝庆一伙弄死的不是魏和尚而是老师长会怎么样？",
+        "hot": 1710000,
+        "url": "https://www.zhihu.com/question/1993160620783190300",
+        "source": "知乎"
+      },
+      {
+        "title": "为什么草原只长草不长树呢？为什么会出现这种情况？",
+        "hot": 1690000,
+        "url": "https://www.zhihu.com/question/2053180030927254800",
+        "source": "知乎"
+      },
+      {
+        "title": "美军在对伊朗新一轮打击中投下 GBU-43「炸弹之母」，为何时隔十年再次启用这种炸弹？威力有多大？",
+        "hot": 1690000,
+        "url": "https://www.zhihu.com/question/2122629801613735200",
+        "source": "知乎"
+      },
+      {
+        "title": "博主用AI视频「复活」因与母亲吵架而自杀的孩子向其道歉，这种做法合适吗？AI创作的伦理边界应如何划定？",
+        "hot": 1680000,
+        "url": "https://www.zhihu.com/question/2122467479364687000",
+        "source": "知乎"
+      },
+      {
+        "title": "美国众议员称将于 1 月 3 日提交针对特朗普的弹劾条款，特朗普被弹劾的可能性有多大？",
+        "hot": 1250000,
+        "url": "https://www.zhihu.com/question/2122613819860185600",
+        "source": "知乎"
+      },
+      {
+        "title": "摄影师拍到罕见场景「一只蜜獾独自挑战两只老虎」，蜜獾为何敢于挑战老虎？它的战斗力究竟怎么样？",
+        "hot": 1230000,
+        "url": "https://www.zhihu.com/question/1968687192256767500",
+        "source": "知乎"
+      },
+      {
+        "title": "南大碎尸案靠谱线索有哪些?",
+        "hot": 1220000,
+        "url": "https://www.zhihu.com/question/1908940257073804000",
+        "source": "知乎"
+      }
+    ],
+    "weibo": [
+      {
+        "title": "伊朗将进行毁灭性回击",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%AF%81%E7%81%AD%E6%80%A7%E5%9B%9E%E5%87%BB",
+        "source": "微博"
+      },
+      {
+        "title": "美顺与长生",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F",
+        "source": "微博"
+      },
+      {
+        "title": "元旦消费市场热力全开",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80",
+        "source": "微博"
+      },
+      {
+        "title": "伊朗最高领袖社媒账号更新动态",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81",
+        "source": "微博"
+      },
+      {
+        "title": "PEL这波是首发退让者原则了",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=PEL%E8%BF%99%E6%B3%A2%E6%98%AF%E9%A6%96%E5%8F%91%E9%80%80%E8%AE%A9%E8%80%85%E5%8E%9F%E5%88%99%E4%BA%86",
+        "source": "微博"
+      },
+      {
+        "title": "钟薛高回归雪糕降至6.9元",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E9%92%9F%E8%96%9B%E9%AB%98%E5%9B%9E%E5%BD%92%E9%9B%AA%E7%B3%95%E9%99%8D%E8%87%B36.9%E5%85%83",
+        "source": "微博"
+      },
+      {
+        "title": "李莎旻子拍的青稚白小纯",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E8%8E%8E%E6%97%BB%E5%AD%90%E6%8B%8D%E7%9A%84%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF",
+        "source": "微博"
+      },
+      {
+        "title": "女子未婚生女被村里停发集体分红",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E6%9C%AA%E5%A9%9A%E7%94%9F%E5%A5%B3%E8%A2%AB%E6%9D%91%E9%87%8C%E5%81%9C%E5%8F%91%E9%9B%86%E4%BD%93%E5%88%86%E7%BA%A2",
+        "source": "微博"
+      },
+      {
+        "title": "冬天给电车充电是个体力活",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%86%AC%E5%A4%A9%E7%BB%99%E7%94%B5%E8%BD%A6%E5%85%85%E7%94%B5%E6%98%AF%E4%B8%AA%E4%BD%93%E5%8A%9B%E6%B4%BB",
+        "source": "微博"
+      },
+      {
+        "title": "高海宝 尤物奖请投给李明磊",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E6%B5%B7%E5%AE%9D%20%E5%B0%A4%E7%89%A9%E5%A5%96%E8%AF%B7%E6%8A%95%E7%BB%99%E6%9D%8E%E6%98%8E%E7%A3%8A",
+        "source": "微博"
+      },
+      {
+        "title": "南大碎尸案",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
+        "source": "微博"
+      },
+      {
+        "title": "杨阳洋脖子上好多草莓印",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E9%98%B3%E6%B4%8B%E8%84%96%E5%AD%90%E4%B8%8A%E5%A5%BD%E5%A4%9A%E8%8D%89%E8%8E%93%E5%8D%B0",
+        "source": "微博"
+      },
+      {
+        "title": "南大碎尸案死者母亲靠干活疲劳入睡",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E6%AD%BB%E8%80%85%E6%AF%8D%E4%BA%B2%E9%9D%A0%E5%B9%B2%E6%B4%BB%E7%96%B2%E5%8A%B3%E5%85%A5%E7%9D%A1",
+        "source": "微博"
+      },
+      {
+        "title": "吴宜泽 孙怡",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%AE%9C%E6%B3%BD%20%E5%AD%99%E6%80%A1",
+        "source": "微博"
+      },
+      {
+        "title": "美顺与长生冯永坐牢",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%86%AF%E6%B0%B8%E5%9D%90%E7%89%A2",
+        "source": "微博"
+      }
+    ],
+    "36kr": [
+      {
+        "title": "突发，Anthropic新规：今日起未满18岁禁用Claude",
+        "hot": 37,
+        "url": "https://www.36kr.com/p/4138259945448967",
+        "source": "36氪"
+      },
+      {
+        "title": "连韦神都被 AI 逼急了，8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑",
+        "hot": 35,
+        "url": "https://www.36kr.com/p/4138331240392196",
+        "source": "36氪"
+      },
+      {
+        "title": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
+        "hot": 7,
+        "url": "https://www.36kr.com/p/4137741513877249",
+        "source": "36氪"
+      },
+      {
+        "title": "美国最聪明的一批人，开始「抢着」来中国了",
+        "hot": 34,
+        "url": "https://www.36kr.com/p/4138269689128707",
+        "source": "36氪"
+      },
+      {
+        "title": "100多元的“显眼包”，成了“中产新宠”，有商家年入3亿",
+        "hot": 25,
+        "url": "https://www.36kr.com/p/4137561532360195",
+        "source": "36氪"
+      },
+      {
+        "title": "2027年第一天，六家AI巨头迎来最严监管",
+        "hot": 19,
+        "url": "https://www.36kr.com/p/4138357135779590",
+        "source": "36氪"
+      },
+      {
+        "title": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙",
+        "hot": 17,
+        "url": "https://www.36kr.com/p/4138399774434050",
+        "source": "36氪"
+      },
+      {
+        "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
+        "hot": 2,
+        "url": "https://www.36kr.com/p/4137839154292482",
+        "source": "36氪"
+      },
+      {
+        "title": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
+        "hot": "",
+        "url": "https://www.36kr.com/p/4137736861886209",
+        "source": "36氪"
+      },
+      {
+        "title": "克服情绪惯性：如何放下某种情绪？",
+        "hot": 27,
+        "url": "https://www.36kr.com/p/3975582651674880",
+        "source": "36氪"
+      },
+      {
+        "title": "求求各大APP的年终报告，不要再假装懂我",
+        "hot": 5,
+        "url": "https://www.36kr.com/p/4138286780540421",
+        "source": "36氪"
+      },
+      {
+        "title": "新势力2026年交卷：零跑破百万，小鹏小米理想争第二",
+        "hot": "",
+        "url": "https://www.36kr.com/p/4138450947909125",
+        "source": "36氪"
+      },
+      {
+        "title": "读了这四本书，你更懂如何成为自己",
+        "hot": 7,
+        "url": "https://www.36kr.com/p/4138310668560133",
+        "source": "36氪"
+      },
+      {
+        "title": "东外39MALL开业实探：老东直门的新商业，究竟怎么样？",
+        "hot": "",
+        "url": "https://www.36kr.com/p/4138199946176261",
+        "source": "36氪"
+      },
+      {
+        "title": "AI「狂卷」，人类真的能「大睡」吗？",
+        "hot": 3,
+        "url": "https://www.36kr.com/p/4138428213995270",
+        "source": "36氪"
+      }
+    ],
+    "baidu": [
+      {
+        "title": "习近平同乌兹别克斯坦总统互致贺电",
+        "hot": 7904010,
+        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E4%B9%8C%E5%85%B9%E5%88%AB%E5%85%8B%E6%96%AF%E5%9D%A6%E6%80%BB%E7%BB%9F%E4%BA%92%E8%87%B4%E8%B4%BA%E7%94%B5",
+        "source": "百度"
+      },
+      {
+        "title": "伊朗革命卫队总司令瓦希迪发声",
+        "hot": 7809470,
+        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E6%80%BB%E5%8F%B8%E4%BB%A4%E7%93%A6%E5%B8%8C%E8%BF%AA%E5%8F%91%E5%A3%B0",
+        "source": "百度"
+      },
+      {
+        "title": "中方回应美以再次打击伊朗",
+        "hot": 7714659,
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BE%8E%E4%BB%A5%E5%86%8D%E6%AC%A1%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97",
+        "source": "百度"
+      },
+      {
+        "title": "人间烟火里的温情 千万奋斗者的奉献",
+        "hot": 7618512,
+        "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E9%97%B4%E7%83%9F%E7%81%AB%E9%87%8C%E7%9A%84%E6%B8%A9%E6%83%85%20%E5%8D%83%E4%B8%87%E5%A5%8B%E6%96%97%E8%80%85%E7%9A%84%E5%A5%89%E7%8C%AE",
+        "source": "百度"
+      },
+      {
+        "title": "韦东奕7年一剑论文差点被AI抢发",
+        "hot": 7520662,
+        "url": "https://www.baidu.com/s?wd=%E9%9F%A6%E4%B8%9C%E5%A5%957%E5%B9%B4%E4%B8%80%E5%89%91%E8%AE%BA%E6%96%87%E5%B7%AE%E7%82%B9%E8%A2%ABAI%E6%8A%A2%E5%8F%91",
+        "source": "百度"
+      },
+      {
+        "title": "冬天是养脾胃“黄金季”",
+        "hot": 7424744,
+        "url": "https://www.baidu.com/s?wd=%E5%86%AC%E5%A4%A9%E6%98%AF%E5%85%BB%E8%84%BE%E8%83%83%E2%80%9C%E9%BB%84%E9%87%91%E5%AD%A3%E2%80%9D",
+        "source": "百度"
+      },
+      {
+        "title": "法医刘良谈被悬赏：大不了一条命给他",
+        "hot": 7327525,
+        "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%8C%BB%E5%88%98%E8%89%AF%E8%B0%88%E8%A2%AB%E6%82%AC%E8%B5%8F%EF%BC%9A%E5%A4%A7%E4%B8%8D%E4%BA%86%E4%B8%80%E6%9D%A1%E5%91%BD%E7%BB%99%E4%BB%96",
+        "source": "百度"
+      },
+      {
+        "title": "美军暂停在霍尔木兹海峡提供护航",
+        "hot": 7236511,
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E6%9A%82%E5%81%9C%E5%9C%A8%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1%E6%8F%90%E4%BE%9B%E6%8A%A4%E8%88%AA",
+        "source": "百度"
+      },
+      {
+        "title": "龙芯3B6600首次公开",
+        "hot": 7144004,
+        "url": "https://www.baidu.com/s?wd=%E9%BE%99%E8%8A%AF3B6600%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80",
+        "source": "百度"
+      },
+      {
+        "title": "女子未婚生女被村里停发集体分红",
+        "hot": 7040676,
+        "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%9C%AA%E5%A9%9A%E7%94%9F%E5%A5%B3%E8%A2%AB%E6%9D%91%E9%87%8C%E5%81%9C%E5%8F%91%E9%9B%86%E4%BD%93%E5%88%86%E7%BA%A2",
+        "source": "百度"
+      },
+      {
+        "title": "以军确认对伊朗最高领导人实施打击",
+        "hot": 6951543,
+        "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E7%A1%AE%E8%AE%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%AE%9E%E6%96%BD%E6%89%93%E5%87%BB",
+        "source": "百度"
+      },
+      {
+        "title": "新年启新程 开篇先清朗",
+        "hot": 6849535,
+        "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%20%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
+        "source": "百度"
+      },
+      {
+        "title": "以媒称评估认为伊朗最高领袖遇袭身亡",
+        "hot": 6756445,
+        "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%AA%92%E7%A7%B0%E8%AF%84%E4%BC%B0%E8%AE%A4%E4%B8%BA%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1",
+        "source": "百度"
+      },
+      {
+        "title": "伊朗最高领袖社媒账号更新动态",
+        "hot": 6666755,
+        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81",
+        "source": "百度"
+      },
+      {
+        "title": "美国驻沙特大使馆遭袭",
+        "hot": 6564091,
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E9%A9%BB%E6%B2%99%E7%89%B9%E5%A4%A7%E4%BD%BF%E9%A6%86%E9%81%AD%E8%A2%AD",
+        "source": "百度"
       }
     ],
     "juejin": [
@@ -161,15 +529,15 @@
         "source": "掘金"
       },
       {
-        "title": "是 AI 的一年，不是我的一年 | 2026 年终总结",
-        "hot": 126,
-        "url": "https://juejin.cn/post/7725323486566531108",
-        "source": "掘金"
-      },
-      {
         "title": "Agent 点错按钮，多半不是模型看不清",
         "hot": 126,
         "url": "https://juejin.cn/post/7724985518816854051",
+        "source": "掘金"
+      },
+      {
+        "title": "是 AI 的一年，不是我的一年 | 2026 年终总结",
+        "hot": 126,
+        "url": "https://juejin.cn/post/7725323486566531108",
         "source": "掘金"
       },
       {
@@ -184,429 +552,61 @@
         "url": "https://juejin.cn/post/7725291121828118555",
         "source": "掘金"
       }
-    ],
-    "weibo": [
-      {
-        "title": "伊朗将进行毁灭性回击",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%AF%81%E7%81%AD%E6%80%A7%E5%9B%9E%E5%87%BB",
-        "source": "微博"
-      },
-      {
-        "title": "雨果说国乒现在只有一人特别厉害",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%9B%A8%E6%9E%9C%E8%AF%B4%E5%9B%BD%E4%B9%92%E7%8E%B0%E5%9C%A8%E5%8F%AA%E6%9C%89%E4%B8%80%E4%BA%BA%E7%89%B9%E5%88%AB%E5%8E%89%E5%AE%B3",
-        "source": "微博"
-      },
-      {
-        "title": "元旦消费市场热力全开",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80",
-        "source": "微博"
-      },
-      {
-        "title": "伊朗最高领袖社媒账号更新动态",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81",
-        "source": "微博"
-      },
-      {
-        "title": "美顺与长生",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F",
-        "source": "微博"
-      },
-      {
-        "title": "钟薛高回归雪糕降至6.9元",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%92%9F%E8%96%9B%E9%AB%98%E5%9B%9E%E5%BD%92%E9%9B%AA%E7%B3%95%E9%99%8D%E8%87%B36.9%E5%85%83",
-        "source": "微博"
-      },
-      {
-        "title": "PEL这波是首发退让者原则了",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=PEL%E8%BF%99%E6%B3%A2%E6%98%AF%E9%A6%96%E5%8F%91%E9%80%80%E8%AE%A9%E8%80%85%E5%8E%9F%E5%88%99%E4%BA%86",
-        "source": "微博"
-      },
-      {
-        "title": "女子未婚生女被村里停发集体分红",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E6%9C%AA%E5%A9%9A%E7%94%9F%E5%A5%B3%E8%A2%AB%E6%9D%91%E9%87%8C%E5%81%9C%E5%8F%91%E9%9B%86%E4%BD%93%E5%88%86%E7%BA%A2",
-        "source": "微博"
-      },
-      {
-        "title": "李莎旻子拍的青稚白小纯",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E8%8E%8E%E6%97%BB%E5%AD%90%E6%8B%8D%E7%9A%84%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF",
-        "source": "微博"
-      },
-      {
-        "title": "美顺与长生冯永坐牢",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%86%AF%E6%B0%B8%E5%9D%90%E7%89%A2",
-        "source": "微博"
-      },
-      {
-        "title": "南大碎尸案",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
-        "source": "微博"
-      },
-      {
-        "title": "杨阳洋脖子上好多草莓印",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E9%98%B3%E6%B4%8B%E8%84%96%E5%AD%90%E4%B8%8A%E5%A5%BD%E5%A4%9A%E8%8D%89%E8%8E%93%E5%8D%B0",
-        "source": "微博"
-      },
-      {
-        "title": "吴宜泽 孙怡",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%AE%9C%E6%B3%BD%20%E5%AD%99%E6%80%A1",
-        "source": "微博"
-      },
-      {
-        "title": "沈梦辰晒了好多张凌赫",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%A2%A6%E8%BE%B0%E6%99%92%E4%BA%86%E5%A5%BD%E5%A4%9A%E5%BC%A0%E5%87%8C%E8%B5%AB",
-        "source": "微博"
-      },
-      {
-        "title": "哈梅内伊",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A",
-        "source": "微博"
-      }
-    ],
-    "zhihu": [
-      {
-        "title": "美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？",
-        "hot": 52510000,
-        "url": "https://www.zhihu.com/question/2122273599398614800",
-        "source": "知乎"
-      },
-      {
-        "title": "手机国补退出后��部分机型降价千元，如何看待这一现象?",
-        "hot": 6160000,
-        "url": "https://www.zhihu.com/question/2122291834911208700",
-        "source": "知乎"
-      },
-      {
-        "title": "曝以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，随后穆杰塔巴社媒更新但未提及美以打击，具体情况如何？",
-        "hot": 5410000,
-        "url": "https://www.zhihu.com/question/2122639702310384000",
-        "source": "知乎"
-      },
-      {
-        "title": "安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？",
-        "hot": 4680000,
-        "url": "https://www.zhihu.com/question/2122029336039518200",
-        "source": "知乎"
-      },
-      {
-        "title": "羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？",
-        "hot": 2580000,
-        "url": "https://www.zhihu.com/question/2118745710321522400",
-        "source": "知乎"
-      },
-      {
-        "title": "伊朗总统称将对侵略者予以有力回击，凭伊朗现在的军事力量，能牵制美以吗？战争局势是否会进一步升级？",
-        "hot": 2560000,
-        "url": "https://www.zhihu.com/question/2122713012964554000",
-        "source": "知乎"
-      },
-      {
-        "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
-        "hot": 2540000,
-        "url": "https://www.zhihu.com/question/2116194532253623600",
-        "source": "知乎"
-      },
-      {
-        "title": "比亚迪2026年销量突破460万辆，海外销量首次超过180万辆，同比增长76.5%，如何评价这一成绩？",
-        "hot": 2080000,
-        "url": "https://www.zhihu.com/question/2122410158831825200",
-        "source": "知乎"
-      },
-      {
-        "title": "曝《复联 5》4K 完整版网络泄露，是真的吗？这类泄露会对票房和发行造成多大影响？",
-        "hot": 1930000,
-        "url": "https://www.zhihu.com/question/2122400191169028600",
-        "source": "知乎"
-      },
-      {
-        "title": "为什么草原只长草不长树呢？为什么会出现这种情况？",
-        "hot": 1770000,
-        "url": "https://www.zhihu.com/question/2053180030927254800",
-        "source": "知乎"
-      },
-      {
-        "title": "美军在对伊朗新一轮打击中投下 GBU-43「炸弹之母」，为何时隔十年再次启用这种炸弹？威力有多大？",
-        "hot": 1690000,
-        "url": "https://www.zhihu.com/question/2122629801613735200",
-        "source": "知乎"
-      },
-      {
-        "title": "电视剧亮剑中如果谢宝庆一伙弄死的不是魏和尚而是老师长会怎么样？",
-        "hot": 1610000,
-        "url": "https://www.zhihu.com/question/1993160620783190300",
-        "source": "知乎"
-      },
-      {
-        "title": "如何看待高中班主任叫班里跑得快的学生帮忙抢食堂干拌面，和学生像朋友一样相处？",
-        "hot": 1410000,
-        "url": "https://www.zhihu.com/question/2122093830027612200",
-        "source": "知乎"
-      },
-      {
-        "title": "摄影师拍到罕见场景「一只蜜獾独自挑战两只老虎」，蜜獾为何敢于挑战老虎？它的战斗力究竟怎么样？",
-        "hot": 1280000,
-        "url": "https://www.zhihu.com/question/1968687192256767500",
-        "source": "知乎"
-      },
-      {
-        "title": "南大碎尸案靠谱线索有哪些?",
-        "hot": 1250000,
-        "url": "https://www.zhihu.com/question/1908940257073804000",
-        "source": "知乎"
-      }
-    ],
-    "baidu": [
-      {
-        "title": "习近平同乌兹别克斯坦总统互致贺电",
-        "hot": 7903965,
-        "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E4%B9%8C%E5%85%B9%E5%88%AB%E5%85%8B%E6%96%AF%E5%9D%A6%E6%80%BB%E7%BB%9F%E4%BA%92%E8%87%B4%E8%B4%BA%E7%94%B5",
-        "source": "百度"
-      },
-      {
-        "title": "伊朗最高领袖社媒账号更新动态",
-        "hot": 7808569,
-        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81",
-        "source": "百度"
-      },
-      {
-        "title": "伊朗发动猛烈反击",
-        "hot": 7712298,
-        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E7%8C%9B%E7%83%88%E5%8F%8D%E5%87%BB",
-        "source": "百度"
-      },
-      {
-        "title": "人间烟火���的温情 千万奋斗者的奉献",
-        "hot": 7617486,
-        "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E9%97%B4%E7%83%9F%E7%81%AB%E9%87%8C%E7%9A%84%E6%B8%A9%E6%83%85%20%E5%8D%83%E4%B8%87%E5%A5%8B%E6%96%97%E8%80%85%E7%9A%84%E5%A5%89%E7%8C%AE",
-        "source": "百度"
-      },
-      {
-        "title": "韦东奕7年一剑论文差点被AI抢发",
-        "hot": 7523237,
-        "url": "https://www.baidu.com/s?wd=%E9%9F%A6%E4%B8%9C%E5%A5%957%E5%B9%B4%E4%B8%80%E5%89%91%E8%AE%BA%E6%96%87%E5%B7%AE%E7%82%B9%E8%A2%ABAI%E6%8A%A2%E5%8F%91",
-        "source": "百度"
-      },
-      {
-        "title": "美伊战火外溢",
-        "hot": 7428806,
-        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BC%8A%E6%88%98%E7%81%AB%E5%A4%96%E6%BA%A2",
-        "source": "百度"
-      },
-      {
-        "title": "曹骏亮相音乐节 差点没认出来",
-        "hot": 7333366,
-        "url": "https://www.baidu.com/s?wd=%E6%9B%B9%E9%AA%8F%E4%BA%AE%E7%9B%B8%E9%9F%B3%E4%B9%90%E8%8A%82%20%E5%B7%AE%E7%82%B9%E6%B2%A1%E8%AE%A4%E5%87%BA%E6%9D%A5",
-        "source": "百度"
-      },
-      {
-        "title": "中方回应美以再次打击伊朗",
-        "hot": 7235677,
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BE%8E%E4%BB%A5%E5%86%8D%E6%AC%A1%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97",
-        "source": "百度"
-      },
-      {
-        "title": "8200元始祖鸟冲锋衣被炒至1万6",
-        "hot": 7136830,
-        "url": "https://www.baidu.com/s?wd=8200%E5%85%83%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%86%B2%E9%94%8B%E8%A1%A3%E8%A2%AB%E7%82%92%E8%87%B31%E4%B8%876",
-        "source": "百度"
-      },
-      {
-        "title": "女子未婚生女被村里停发集体分红",
-        "hot": 7042801,
-        "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%9C%AA%E5%A9%9A%E7%94%9F%E5%A5%B3%E8%A2%AB%E6%9D%91%E9%87%8C%E5%81%9C%E5%8F%91%E9%9B%86%E4%BD%93%E5%88%86%E7%BA%A2",
-        "source": "百度"
-      },
-      {
-        "title": "以军确认对伊朗最高领导人实施打击",
-        "hot": 6953776,
-        "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%86%9B%E7%A1%AE%E8%AE%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%AE%9E%E6%96%BD%E6%89%93%E5%87%BB",
-        "source": "百度"
-      },
-      {
-        "title": "新年启新程 开篇先清朗",
-        "hot": 6852551,
-        "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%20%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
-        "source": "百度"
-      },
-      {
-        "title": "以媒称评估认为伊朗最高领袖遇袭身亡",
-        "hot": 6762492,
-        "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%AA%92%E7%A7%B0%E8%AF%84%E4%BC%B0%E8%AE%A4%E4%B8%BA%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1",
-        "source": "百度"
-      },
-      {
-        "title": "南大碎尸案嫌疑人已招供？公安局回应",
-        "hot": 6666012,
-        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%AB%8C%E7%96%91%E4%BA%BA%E5%B7%B2%E6%8B%9B%E4%BE%9B%EF%BC%9F%E5%85%AC%E5%AE%89%E5%B1%80%E5%9B%9E%E5%BA%94",
-        "source": "百度"
-      },
-      {
-        "title": "若穆杰塔巴被证实身亡 伊朗会怎么做",
-        "hot": 6566091,
-        "url": "https://www.baidu.com/s?wd=%E8%8B%A5%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%E8%A2%AB%E8%AF%81%E5%AE%9E%E8%BA%AB%E4%BA%A1%20%E4%BC%8A%E6%9C%97%E4%BC%9A%E6%80%8E%E4%B9%88%E5%81%9A",
-        "source": "百度"
-      }
-    ],
-    "36kr": [
-      {
-        "title": "突发，Anthropic新规：今日起未满18岁禁用Claude",
-        "hot": 37,
-        "url": "https://www.36kr.com/p/4138259945448967",
-        "source": "36氪"
-      },
-      {
-        "title": "连韦神都被 AI 逼急了，8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑",
-        "hot": 33,
-        "url": "https://www.36kr.com/p/4138331240392196",
-        "source": "36氪"
-      },
-      {
-        "title": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
-        "hot": 7,
-        "url": "https://www.36kr.com/p/4137741513877249",
-        "source": "36氪"
-      },
-      {
-        "title": "美国最聪明的一批人，开始「抢着」来中国了",
-        "hot": 34,
-        "url": "https://www.36kr.com/p/4138269689128707",
-        "source": "36氪"
-      },
-      {
-        "title": "100多元的“显眼包”，成了“中产新宠”，有商家年入3亿",
-        "hot": 25,
-        "url": "https://www.36kr.com/p/4137561532360195",
-        "source": "36氪"
-      },
-      {
-        "title": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙",
-        "hot": 15,
-        "url": "https://www.36kr.com/p/4138399774434050",
-        "source": "36氪"
-      },
-      {
-        "title": "2027年第一天，六家AI巨头迎来最严监管",
-        "hot": 7,
-        "url": "https://www.36kr.com/p/4138357135779590",
-        "source": "36氪"
-      },
-      {
-        "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
-        "hot": 2,
-        "url": "https://www.36kr.com/p/4137839154292482",
-        "source": "36氪"
-      },
-      {
-        "title": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4137736861886209",
-        "source": "36氪"
-      },
-      {
-        "title": "克服情绪惯性：如何放下某种情绪？",
-        "hot": 26,
-        "url": "https://www.36kr.com/p/3975582651674880",
-        "source": "36氪"
-      },
-      {
-        "title": "求求各大APP的年终报告，不要再假装懂我",
-        "hot": 3,
-        "url": "https://www.36kr.com/p/4138286780540421",
-        "source": "36氪"
-      },
-      {
-        "title": "新势力2026年交卷：零跑破百万，小鹏小米理想争第二",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4138450947909125",
-        "source": "36氪"
-      },
-      {
-        "title": "东外39MALL开业实探：老东直门的新商业，究竟怎么样？",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4138199946176261",
-        "source": "36氪"
-      },
-      {
-        "title": "读了这四本书，你更懂如何成为自己",
-        "hot": 3,
-        "url": "https://www.36kr.com/p/4138310668560133",
-        "source": "36氪"
-      },
-      {
-        "title": "AI「狂卷」，人类真的能「大睡」吗？",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4138428213995270",
-        "source": "36氪"
-      }
     ]
   },
   "github": [
     {
       "title": "zhinea/tinydroid —— An entire Android emulator in 50 MB of R",
-      "hot": "⭐ 5796",
+      "hot": "⭐ 5823",
       "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "DeadInternetStudios/wet-pixels —— Pixel art, solved. With dynamic lighting",
-      "hot": "⭐ 5698",
+      "hot": "⭐ 5723",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "everettjf/PocketNT —— Run Windows programs on Android without ",
-      "hot": "⭐ 5608",
+      "hot": "⭐ 5632",
       "url": "https://github.com/everettjf/PocketNT",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "NarYuki/Droidmony —— HarmonyOS as an ordinary app on arm64 An",
-      "hot": "⭐ 3748",
+      "hot": "⭐ 3761",
       "url": "https://github.com/NarYuki/Droidmony",
       "source": "GitHub",
       "tag": "Kotlin"
     },
     {
       "title": "constantterm/gln",
-      "hot": "⭐ 3166",
+      "hot": "⭐ 3168",
       "url": "https://github.com/constantterm/gln",
       "source": "GitHub",
       "tag": "Lean"
     },
     {
       "title": "mino-minomushi/NatuPy —— 自然な乳揺れを、科学する。Natural Breast Motion Physi",
-      "hot": "⭐ 2816",
+      "hot": "⭐ 2824",
       "url": "https://github.com/mino-minomushi/NatuPy",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "colombo-77/Trapman —— Endless honeypot maze for AI attack agen",
-      "hot": "⭐ 2786",
+      "hot": "⭐ 2817",
       "url": "https://github.com/colombo-77/Trapman",
       "source": "GitHub",
       "tag": "JavaScript"
     },
     {
       "title": "anomalyco/bleed —— A design tool in your browser. Layout, p",
-      "hot": "⭐ 2359",
+      "hot": "⭐ 2375",
       "url": "https://github.com/anomalyco/bleed",
       "source": "GitHub",
       "tag": ""
@@ -620,42 +620,42 @@
     },
     {
       "title": "yasirnoori/unslop-dashboard —— A Claude skill that turns a vibecoded da",
-      "hot": "⭐ 1544",
+      "hot": "⭐ 1564",
       "url": "https://github.com/yasirnoori/unslop-dashboard",
       "source": "GitHub",
       "tag": "CSS"
     },
     {
       "title": "WindySha/WinDroid —— Run unmodified Windows 10 Mobile (ARM64)",
-      "hot": "⭐ 1531",
+      "hot": "⭐ 1533",
       "url": "https://github.com/WindySha/WinDroid",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "anomalyco/switchblade —— A native keyboard launcher for macOS, Wi",
-      "hot": "⭐ 1496",
+      "hot": "⭐ 1502",
       "url": "https://github.com/anomalyco/switchblade",
       "source": "GitHub",
       "tag": "C"
     },
     {
       "title": "34306/jinsb —— a random injection tool for sb and apps",
-      "hot": "⭐ 1464",
+      "hot": "⭐ 1470",
       "url": "https://github.com/34306/jinsb",
       "source": "GitHub",
       "tag": "Assembly"
     },
     {
       "title": "iagoesteevezz/toysRust —— A lightweight, drop-in replacement for M",
-      "hot": "⭐ 1443",
+      "hot": "⭐ 1467",
       "url": "https://github.com/iagoesteevezz/toysRust",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "andrewtdiz/anime-pilot —— An anime character built from code in Cl",
-      "hot": "⭐ 1440",
+      "hot": "⭐ 1439",
       "url": "https://github.com/andrewtdiz/anime-pilot",
       "source": "GitHub",
       "tag": "TypeScript"
