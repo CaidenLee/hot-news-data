@@ -1,96 +1,464 @@
 {
-  "updatedAt": "2027-01-02T01:00:44.673Z",
+  "updatedAt": "2027-01-02T01:30:46.304Z",
   "dailyhot": {
+    "hackernews": [
+      {
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "hot": 239,
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "source": "HackerNews"
+      },
+      {
+        "title": "TRELLIS.3",
+        "hot": 670,
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "hot": 159,
+        "url": "https://ooopsie.dev/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Vim flaw allows Linux, macOS command execution when opening files",
+        "hot": 103,
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+        "source": "HackerNews"
+      },
+      {
+        "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+        "hot": 146,
+        "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "hot": 135,
+        "url": "https://arxiv.org/abs/2612.49265",
+        "source": "HackerNews"
+      },
+      {
+        "title": "What if the bottleneck is software demand, not supply?",
+        "hot": 468,
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "localhost has automatic subdomains",
+        "hot": 877,
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Outperforming Rust's HashMap with 300 Lines of C",
+        "hot": 26,
+        "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "OpenAudible Has Been Discontinued",
+        "hot": 11,
+        "url": "https://openaudible.org/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+        "hot": 52,
+        "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Is there anything left in the dream of cold fusion?",
+        "hot": 58,
+        "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Ask HN: What hidden gems did you ship in 2026?",
+        "hot": 81,
+        "url": "https://news.ycombinator.com/item?id=51144935",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Tell HN: Travis CI shutting down by July 2027",
+        "hot": 317,
+        "url": "https://news.ycombinator.com/item?id=51150413",
+        "source": "HackerNews"
+      },
+      {
+        "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+        "hot": 1,
+        "url": "https://www.heliosinc.ai/engineer",
+        "source": "HackerNews"
+      }
+    ],
     "zhihu": [
       {
         "title": "听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？",
-        "hot": 11890000,
+        "hot": 12700000,
         "url": "https://www.zhihu.com/question/2122045653853409300",
         "source": "知乎"
       },
       {
         "title": "你无意间做过哪些好事？",
-        "hot": 7040000,
+        "hot": 7790000,
         "url": "https://www.zhihu.com/question/291727586",
         "source": "知乎"
       },
       {
         "title": "美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？",
-        "hot": 4780000,
+        "hot": 5490000,
         "url": "https://www.zhihu.com/question/2122273599398614800",
         "source": "知乎"
       },
       {
         "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
-        "hot": 2610000,
+        "hot": 3300000,
         "url": "https://www.zhihu.com/question/2122291834911208700",
         "source": "知乎"
       },
       {
         "title": "比亚迪2026年销量突破460万辆，海外销量首次超过180万辆，同比增长76.5%，如何评价这一成绩？",
-        "hot": 2170000,
+        "hot": 2430000,
         "url": "https://www.zhihu.com/question/2122410158831825200",
         "source": "知乎"
       },
       {
         "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
-        "hot": 1610000,
+        "hot": 1940000,
         "url": "https://www.zhihu.com/question/2116194532253623600",
         "source": "知乎"
       },
       {
-        "title": "羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？",
-        "hot": 1060000,
+        "title": "消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？",
+        "hot": 1440000,
+        "url": "https://www.zhihu.com/question/2122599232750348000",
+        "source": "知乎"
+      },
+      {
+        "title": "羽绒���本持续走高，为什么市面上一直没有出现「鸡绒服」？",
+        "hot": 1150000,
         "url": "https://www.zhihu.com/question/2118745710321522400",
         "source": "知乎"
       },
       {
         "title": "如何评价库洛新游《不完全燃烧》长文表示自己不是MMO是AMO？",
-        "hot": 1030000,
+        "hot": 1070000,
         "url": "https://www.zhihu.com/question/2122072007445575200",
         "source": "知乎"
       },
       {
-        "title": "本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
-        "hot": 900000,
-        "url": "https://www.zhihu.com/question/2122382423480723000",
-        "source": "知乎"
-      },
-      {
         "title": "为什么很多真品瓷器上印有“大明康熙年制“？",
-        "hot": 860000,
+        "hot": 1050000,
         "url": "https://www.zhihu.com/question/2111840311697790700",
         "source": "知乎"
       },
       {
         "title": "原主人否认虐待「宫百万」，称「保护组织负责人经常撒谎」，双方各执一词，真相究竟如何？你相信哪一方说辞？",
-        "hot": 850000,
+        "hot": 1050000,
         "url": "https://www.zhihu.com/question/2122033074171024100",
         "source": "知乎"
       },
       {
-        "title": "如何评价张子枫、马嘉祺主演的科幻剧《我们生活在南京》？",
-        "hot": 850000,
-        "url": "https://www.zhihu.com/question/2121998380222248200",
-        "source": "知乎"
-      },
-      {
         "title": "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
-        "hot": 840000,
+        "hot": 1040000,
         "url": "https://www.zhihu.com/question/2122456834690832100",
         "source": "知乎"
       },
       {
-        "title": "消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？",
-        "hot": 830000,
-        "url": "https://www.zhihu.com/question/2122599232750348000",
+        "title": "本科高薪专业从传统IT向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
+        "hot": 1030000,
+        "url": "https://www.zhihu.com/question/2122382423480723000",
         "source": "知乎"
       },
       {
-        "title": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新��？",
-        "hot": 820000,
-        "url": "https://www.zhihu.com/question/2121268018382628400",
+        "title": "OpenAI 确认 Codex 存在漏洞，关闭分析功能仍会上传本地代码，会带来哪些实际安全隐患？",
+        "hot": 960000,
+        "url": "https://www.zhihu.com/question/2122214576288699600",
         "source": "知乎"
+      },
+      {
+        "title": "AI让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？",
+        "hot": 930000,
+        "url": "https://www.zhihu.com/question/2118843883635470300",
+        "source": "知乎"
+      }
+    ],
+    "weibo": [
+      {
+        "title": "美国对伊朗发动大规模空袭",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
+        "source": "微博"
+      },
+      {
+        "title": "特朗普发表声明",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E",
+        "source": "微博"
+      },
+      {
+        "title": "足迹2026",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E8%B6%B3%E8%BF%B92026",
+        "source": "微博"
+      },
+      {
+        "title": "一夜之间伊朗发生了什么",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88",
+        "source": "微博"
+      },
+      {
+        "title": "美顺与长生 Lisa",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%20Lisa",
+        "source": "微博"
+      },
+      {
+        "title": "杨紫跨年夜台上变装原来是这样",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%8F%B0%E4%B8%8A%E5%8F%98%E8%A3%85%E5%8E%9F%E6%9D%A5%E6%98%AF%E8%BF%99%E6%A0%B7",
+        "source": "微博"
+      },
+      {
+        "title": "以色列试图刺杀伊朗最高领袖",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E4%BB%A5%E8%89%B2%E5%88%97%E8%AF%95%E5%9B%BE%E5%88%BA%E6%9D%80%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96",
+        "source": "微博"
+      },
+      {
+        "title": "睡觉并非越早越好",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD",
+        "source": "微博"
+      },
+      {
+        "title": "伊朗称已向敌方发射导弹",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E7%A7%B0%E5%B7%B2%E5%90%91%E6%95%8C%E6%96%B9%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9",
+        "source": "微博"
+      },
+      {
+        "title": "导师称论文AI感太重取消预答辩",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E5%AF%BC%E5%B8%88%E7%A7%B0%E8%AE%BA%E6%96%87AI%E6%84%9F%E5%A4%AA%E9%87%8D%E5%8F%96%E6%B6%88%E9%A2%84%E7%AD%94%E8%BE%A9",
+        "source": "微博"
+      },
+      {
+        "title": "爸爸去哪儿杨阳洋官宣恋情",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E7%88%B8%E7%88%B8%E5%8E%BB%E5%93%AA%E5%84%BF%E6%9D%A8%E9%98%B3%E6%B4%8B%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85",
+        "source": "微博"
+      },
+      {
+        "title": "贝儿 张家齐",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E8%B4%9D%E5%84%BF%20%E5%BC%A0%E5%AE%B6%E9%BD%90",
+        "source": "微博"
+      },
+      {
+        "title": "贾玲 如果把我换成马丽��",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2%20%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2",
+        "source": "微博"
+      },
+      {
+        "title": "苗苗把空地种成了可食花园",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E8%8B%97%E8%8B%97%E6%8A%8A%E7%A9%BA%E5%9C%B0%E7%A7%8D%E6%88%90%E4%BA%86%E5%8F%AF%E9%A3%9F%E8%8A%B1%E5%9B%AD",
+        "source": "微博"
+      },
+      {
+        "title": "伊朗",
+        "hot": "",
+        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97",
+        "source": "微博"
+      }
+    ],
+    "baidu": [
+      {
+        "title": "相互支撑的“人”字 立己达人的胸怀",
+        "hot": 7904602,
+        "url": "https://www.baidu.com/s?wd=%E7%9B%B8%E4%BA%92%E6%94%AF%E6%92%91%E7%9A%84%E2%80%9C%E4%BA%BA%E2%80%9D%E5%AD%97%20%E7%AB%8B%E5%B7%B1%E8%BE%BE%E4%BA%BA%E7%9A%84%E8%83%B8%E6%80%80",
+        "source": "百度"
+      },
+      {
+        "title": "伊朗最高领袖位于马什哈德的地堡遭袭",
+        "hot": 7807948,
+        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E4%BD%8D%E4%BA%8E%E9%A9%AC%E4%BB%80%E5%93%88%E5%BE%B7%E7%9A%84%E5%9C%B0%E5%A0%A1%E9%81%AD%E8%A2%AD",
+        "source": "百度"
+      },
+      {
+        "title": "伊朗向以色列发射超30枚弹道导弹",
+        "hot": 7711930,
+        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%91%E5%B0%84%E8%B6%8530%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9",
+        "source": "百度"
+      },
+      {
+        "title": "每一步都凝结着大家辛勤的付出",
+        "hot": 7615756,
+        "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E4%B8%80%E6%AD%A5%E9%83%BD%E5%87%9D%E7%BB%93%E7%9D%80%E5%A4%A7%E5%AE%B6%E8%BE%9B%E5%8B%A4%E7%9A%84%E4%BB%98%E5%87%BA",
+        "source": "百度"
+      },
+      {
+        "title": "伊朗军方：已开始反击美以军事袭击",
+        "hot": 7523546,
+        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%86%9B%E6%96%B9%EF%BC%9A%E5%B7%B2%E5%BC%80%E5%A7%8B%E5%8F%8D%E5%87%BB%E7%BE%8E%E4%BB%A5%E5%86%9B%E4%BA%8B%E8%A2%AD%E5%87%BB",
+        "source": "百度"
+      },
+      {
+        "title": "直击美以对伊朗联合军事行动",
+        "hot": 7428793,
+        "url": "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E8%81%94%E5%90%88%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8",
+        "source": "百度"
+      },
+      {
+        "title": "美以袭击目标包括多名伊朗高官住宅",
+        "hot": 7331044,
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E8%A2%AD%E5%87%BB%E7%9B%AE%E6%A0%87%E5%8C%85%E6%8B%AC%E5%A4%9A%E5%90%8D%E4%BC%8A%E6%9C%97%E9%AB%98%E5%AE%98%E4%BD%8F%E5%AE%85",
+        "source": "百度"
+      },
+      {
+        "title": "沈腾贾玲一出现瞬间破防",
+        "hot": 7236462,
+        "url": "https://www.baidu.com/s?wd=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E4%B8%80%E5%87%BA%E7%8E%B0%E7%9E%AC%E9%97%B4%E7%A0%B4%E9%98%B2",
+        "source": "百度"
+      },
+      {
+        "title": "车厘子为啥变难吃了",
+        "hot": 7139462,
+        "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86",
+        "source": "百度"
+      },
+      {
+        "title": "伊朗武装部队已向敌方目标发射导弹",
+        "hot": 7039827,
+        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F%E5%B7%B2%E5%90%91%E6%95%8C%E6%96%B9%E7%9B%AE%E6%A0%87%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9",
+        "source": "百度"
+      },
+      {
+        "title": "哈兰德：听说你们春节放9天假有点嫉妒",
+        "hot": 6950184,
+        "url": "https://www.baidu.com/s?wd=%E5%93%88%E5%85%B0%E5%BE%B7%EF%BC%9A%E5%90%AC%E8%AF%B4%E4%BD%A0%E4%BB%AC%E6%98%A5%E8%8A%82%E6%94%BE9%E5%A4%A9%E5%81%87%E6%9C%89%E7%82%B9%E5%AB%89%E5%A6%92",
+        "source": "百度"
+      },
+      {
+        "title": "新年启新程 开篇先清朗",
+        "hot": 6858672,
+        "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%20%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
+        "source": "百度"
+      },
+      {
+        "title": "美国对伊朗发动新一轮大规模空袭",
+        "hot": 6755963,
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
+        "source": "百度"
+      },
+      {
+        "title": "特朗普证实袭击伊朗：规模实属罕见",
+        "hot": 6666011,
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%81%E5%AE%9E%E8%A2%AD%E5%87%BB%E4%BC%8A%E6%9C%97%EF%BC%9A%E8%A7%84%E6%A8%A1%E5%AE%9E%E5%B1%9E%E7%BD%95%E8%A7%81",
+        "source": "百度"
+      },
+      {
+        "title": "美以对伊朗境内多个目标发动袭击",
+        "hot": 6559720,
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A2%83%E5%86%85%E5%A4%9A%E4%B8%AA%E7%9B%AE%E6%A0%87%E5%8F%91%E5%8A%A8%E8%A2%AD%E5%87%BB",
+        "source": "百度"
+      }
+    ],
+    "36kr": [
+      {
+        "title": "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队",
+        "hot": 17,
+        "url": "https://www.36kr.com/p/4136905972392453",
+        "source": "36氪"
+      },
+      {
+        "title": "OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？",
+        "hot": 26,
+        "url": "https://www.36kr.com/p/4137097086166792",
+        "source": "36氪"
+      },
+      {
+        "title": "马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局",
+        "hot": 10,
+        "url": "https://www.36kr.com/p/4136868679673609",
+        "source": "36氪"
+      },
+      {
+        "title": "年轻人不喝白酒了，为什么劲酒和汾酒反而卖爆了？",
+        "hot": 28,
+        "url": "https://www.36kr.com/p/4137031374022152",
+        "source": "36氪"
+      },
+      {
+        "title": "跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸",
+        "hot": "",
+        "url": "https://www.36kr.com/p/4137149690160896",
+        "source": "36氪"
+      },
+      {
+        "title": "年轻人把面包，买成了速冻饺子",
+        "hot": 22,
+        "url": "https://www.36kr.com/p/4137136617825793",
+        "source": "36氪"
+      },
+      {
+        "title": "2027年第一天，全球AI一线大佬集体立下开年Flag，存档待验！",
+        "hot": 3,
+        "url": "https://www.36kr.com/p/4136915012445958",
+        "source": "36氪"
+      },
+      {
+        "title": "“翻完普通人的「2026幸福账单」，我破防了”",
+        "hot": 32,
+        "url": "https://www.36kr.com/p/4136854037538313",
+        "source": "36氪"
+      },
+      {
+        "title": "HBM，新博弈",
+        "hot": "",
+        "url": "https://www.36kr.com/p/4136948707239430",
+        "source": "36氪"
+      },
+      {
+        "title": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
+        "hot": 3,
+        "url": "https://www.36kr.com/p/4137741513877249",
+        "source": "36氪"
+      },
+      {
+        "title": "突发，Anthropic新规：今日起未满18岁禁用Claude",
+        "hot": 12,
+        "url": "https://www.36kr.com/p/4138259945448967",
+        "source": "36氪"
+      },
+      {
+        "title": "有研硅，为何要27亿买一家亏损公司？",
+        "hot": 2,
+        "url": "https://www.36kr.com/p/4136804313638657",
+        "source": "36氪"
+      },
+      {
+        "title": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
+        "hot": "",
+        "url": "https://www.36kr.com/p/4137736861886209",
+        "source": "36氪"
+      },
+      {
+        "title": "克服情绪惯性：如何放下某种情绪？",
+        "hot": 10,
+        "url": "https://www.36kr.com/p/3975582651674880",
+        "source": "36氪"
+      },
+      {
+        "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
+        "hot": 2,
+        "url": "https://www.36kr.com/p/4137839154292482",
+        "source": "36氪"
       }
     ],
     "juejin": [
@@ -137,15 +505,15 @@
         "source": "掘金"
       },
       {
-        "title": "vite 开发服务器暴露漏洞",
-        "hot": 207,
-        "url": "https://juejin.cn/post/7724927875980869651",
-        "source": "掘金"
-      },
-      {
         "title": "程序员被裁别先签“个人原因”！从取证、写仲裁申请书到强制执行，一篇讲透 N 与 2N",
         "hot": 198,
         "url": "https://juejin.cn/post/7725009021103800335",
+        "source": "掘金"
+      },
+      {
+        "title": "vite 开发服务器暴露漏洞",
+        "hot": 198,
+        "url": "https://juejin.cn/post/7724927875980869651",
         "source": "掘金"
       },
       {
@@ -184,401 +552,33 @@
         "url": "https://juejin.cn/post/7724651946582114367",
         "source": "掘金"
       }
-    ],
-    "hackernews": [
-      {
-        "title": "Ask HN: What tools are you using to avoid AI lock in?",
-        "hot": 206,
-        "url": "https://news.ycombinator.com/item?id=51147014",
-        "source": "HackerNews"
-      },
-      {
-        "title": "TRELLIS.3",
-        "hot": 659,
-        "url": "https://microsoft.github.io/TRELLIS.3/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-        "hot": 154,
-        "url": "https://ooopsie.dev/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-        "hot": 141,
-        "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Detecting speech without AI in just 18 KiB of C",
-        "hot": 123,
-        "url": "https://arxiv.org/abs/2612.49265",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Vim flaw allows Linux, macOS command execution when opening files",
-        "hot": 85,
-        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-        "source": "HackerNews"
-      },
-      {
-        "title": "What if the bottleneck is software demand, not supply?",
-        "hot": 463,
-        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "localhost has automatic subdomains",
-        "hot": 866,
-        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Is there anything left in the dream of cold fusion?",
-        "hot": 51,
-        "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-        "hot": 45,
-        "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Ask HN: What hidden gems did you ship in 2026?",
-        "hot": 76,
-        "url": "https://news.ycombinator.com/item?id=51144935",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Outperforming Rust's HashMap with 300 Lines of C",
-        "hot": 18,
-        "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Tell HN: Travis CI shutting down by July 2027",
-        "hot": 310,
-        "url": "https://news.ycombinator.com/item?id=51150413",
-        "source": "HackerNews"
-      },
-      {
-        "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-        "hot": 1,
-        "url": "https://www.heliosinc.ai/engineer",
-        "source": "HackerNews"
-      },
-      {
-        "title": "OpenAudible Has Been Discontinued",
-        "hot": 4,
-        "url": "https://openaudible.org/",
-        "source": "HackerNews"
-      }
-    ],
-    "36kr": [
-      {
-        "title": "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队",
-        "hot": 17,
-        "url": "https://www.36kr.com/p/4136905972392453",
-        "source": "36氪"
-      },
-      {
-        "title": "OpenAI一夜狂甩55篇论文，打破爱因斯坦宇宙！霍金竟赌输了？",
-        "hot": 26,
-        "url": "https://www.36kr.com/p/4137097086166792",
-        "source": "36氪"
-      },
-      {
-        "title": "马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局",
-        "hot": 10,
-        "url": "https://www.36kr.com/p/4136868679673609",
-        "source": "36氪"
-      },
-      {
-        "title": "假肢公司，盯上了机器人的手",
-        "hot": 29,
-        "url": "https://www.36kr.com/p/4136195816547843",
-        "source": "36氪"
-      },
-      {
-        "title": "年轻人不喝白酒了，为什么劲酒和汾酒反而卖爆了？",
-        "hot": 28,
-        "url": "https://www.36kr.com/p/4137031374022152",
-        "source": "36氪"
-      },
-      {
-        "title": "跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4137149690160896",
-        "source": "36氪"
-      },
-      {
-        "title": "年轻人把面包，买成了速冻饺子",
-        "hot": 22,
-        "url": "https://www.36kr.com/p/4137136617825793",
-        "source": "36氪"
-      },
-      {
-        "title": "2027年第一天，全球AI一线大佬集体立下开年Flag，存档待验！",
-        "hot": 3,
-        "url": "https://www.36kr.com/p/4136915012445958",
-        "source": "36氪"
-      },
-      {
-        "title": "“翻完普通人的「2026幸福账单」，我破防了”",
-        "hot": 31,
-        "url": "https://www.36kr.com/p/4136854037538313",
-        "source": "36氪"
-      },
-      {
-        "title": "HBM，新博弈",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4136948707239430",
-        "source": "36氪"
-      },
-      {
-        "title": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
-        "hot": 2,
-        "url": "https://www.36kr.com/p/4137741513877249",
-        "source": "36氪"
-      },
-      {
-        "title": "有研硅，为何要27亿买一家亏损公司？",
-        "hot": 2,
-        "url": "https://www.36kr.com/p/4136804313638657",
-        "source": "36氪"
-      },
-      {
-        "title": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4137736861886209",
-        "source": "36氪"
-      },
-      {
-        "title": "克服情绪惯性：如何放下某种情绪？",
-        "hot": 7,
-        "url": "https://www.36kr.com/p/3975582651674880",
-        "source": "36氪"
-      },
-      {
-        "title": "东外39MALL开业实探：老东直门的新商业，究竟怎么样？",
-        "hot": "",
-        "url": "https://www.36kr.com/p/4138199946176261",
-        "source": "36氪"
-      }
-    ],
-    "baidu": [
-      {
-        "title": "相互支撑的“人”字 立己达人的胸怀",
-        "hot": 7904633,
-        "url": "https://www.baidu.com/s?wd=%E7%9B%B8%E4%BA%92%E6%94%AF%E6%92%91%E7%9A%84%E2%80%9C%E4%BA%BA%E2%80%9D%E5%AD%97%20%E7%AB%8B%E5%B7%B1%E8%BE%BE%E4%BA%BA%E7%9A%84%E8%83%B8%E6%80%80",
-        "source": "百度"
-      },
-      {
-        "title": "美国对伊朗发动新一轮大规模空袭",
-        "hot": 7809294,
-        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
-        "source": "百度"
-      },
-      {
-        "title": "伊朗最高领袖位于马什哈德的地堡遭袭",
-        "hot": 7712601,
-        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E4%BD%8D%E4%BA%8E%E9%A9%AC%E4%BB%80%E5%93%88%E5%BE%B7%E7%9A%84%E5%9C%B0%E5%A0%A1%E9%81%AD%E8%A2%AD",
-        "source": "百度"
-      },
-      {
-        "title": "每一步都凝结着大家辛勤的付出",
-        "hot": 7615935,
-        "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E4%B8%80%E6%AD%A5%E9%83%BD%E5%87%9D%E7%BB%93%E7%9D%80%E5%A4%A7%E5%AE%B6%E8%BE%9B%E5%8B%A4%E7%9A%84%E4%BB%98%E5%87%BA",
-        "source": "百度"
-      },
-      {
-        "title": "伊朗军方：已开始反击美以军事袭击",
-        "hot": 7520687,
-        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%86%9B%E6%96%B9%EF%BC%9A%E5%B7%B2%E5%BC%80%E5%A7%8B%E5%8F%8D%E5%87%BB%E7%BE%8E%E4%BB%A5%E5%86%9B%E4%BA%8B%E8%A2%AD%E5%87%BB",
-        "source": "百度"
-      },
-      {
-        "title": "美以袭击目标包括多名伊朗高官住宅",
-        "hot": 7427272,
-        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E8%A2%AD%E5%87%BB%E7%9B%AE%E6%A0%87%E5%8C%85%E6%8B%AC%E5%A4%9A%E5%90%8D%E4%BC%8A%E6%9C%97%E9%AB%98%E5%AE%98%E4%BD%8F%E5%AE%85",
-        "source": "百度"
-      },
-      {
-        "title": "“不倒翁小姐姐”正式演出 年薪50万",
-        "hot": 7327914,
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%E6%AD%A3%E5%BC%8F%E6%BC%94%E5%87%BA%20%E5%B9%B4%E8%96%AA50%E4%B8%87",
-        "source": "百度"
-      },
-      {
-        "title": "伊朗武装部队已向敌方目标发射导弹",
-        "hot": 7233978,
-        "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F%E5%B7%B2%E5%90%91%E6%95%8C%E6%96%B9%E7%9B%AE%E6%A0%87%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9",
-        "source": "百度"
-      },
-      {
-        "title": "车厘子为���变难吃了",
-        "hot": 7137129,
-        "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86",
-        "source": "百度"
-      },
-      {
-        "title": "元旦假期强冷空气南下 北方剧烈降温",
-        "hot": 7044913,
-        "url": "https://www.baidu.com/s?wd=%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E5%BC%BA%E5%86%B7%E7%A9%BA%E6%B0%94%E5%8D%97%E4%B8%8B%20%E5%8C%97%E6%96%B9%E5%89%A7%E7%83%88%E9%99%8D%E6%B8%A9",
-        "source": "百度"
-      },
-      {
-        "title": "哈兰德：听说你们春节放9天假有点嫉妒",
-        "hot": 6943544,
-        "url": "https://www.baidu.com/s?wd=%E5%93%88%E5%85%B0%E5%BE%B7%EF%BC%9A%E5%90%AC%E8%AF%B4%E4%BD%A0%E4%BB%AC%E6%98%A5%E8%8A%82%E6%94%BE9%E5%A4%A9%E5%81%87%E6%9C%89%E7%82%B9%E5%AB%89%E5%A6%92",
-        "source": "百度"
-      },
-      {
-        "title": "新年启新程 开篇先清朗",
-        "hot": 6850427,
-        "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B%20%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97",
-        "source": "百度"
-      },
-      {
-        "title": "特朗普证实袭击伊朗：规模实属罕见",
-        "hot": 6751199,
-        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%81%E5%AE%9E%E8%A2%AD%E5%87%BB%E4%BC%8A%E6%9C%97%EF%BC%9A%E8%A7%84%E6%A8%A1%E5%AE%9E%E5%B1%9E%E7%BD%95%E8%A7%81",
-        "source": "百度"
-      },
-      {
-        "title": "美以对伊朗境内多个目标发动袭击",
-        "hot": 6659741,
-        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%A2%83%E5%86%85%E5%A4%9A%E4%B8%AA%E7%9B%AE%E6%A0%87%E5%8F%91%E5%8A%A8%E8%A2%AD%E5%87%BB",
-        "source": "百度"
-      },
-      {
-        "title": "沈腾贾玲一出现瞬间破防",
-        "hot": 6565802,
-        "url": "https://www.baidu.com/s?wd=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E4%B8%80%E5%87%BA%E7%8E%B0%E7%9E%AC%E9%97%B4%E7%A0%B4%E9%98%B2",
-        "source": "百度"
-      }
-    ],
-    "weibo": [
-      {
-        "title": "美国对伊朗发动大规模空袭",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
-        "source": "微博"
-      },
-      {
-        "title": "特朗普发表声明",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E",
-        "source": "微博"
-      },
-      {
-        "title": "足迹2026",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E8%B6%B3%E8%BF%B92026",
-        "source": "微博"
-      },
-      {
-        "title": "一夜之间伊朗发生了什么",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88",
-        "source": "微博"
-      },
-      {
-        "title": "睡觉并非越早越好",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD",
-        "source": "微博"
-      },
-      {
-        "title": "以色列试图刺杀伊朗最高领袖",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BB%A5%E8%89%B2%E5%88%97%E8%AF%95%E5%9B%BE%E5%88%BA%E6%9D%80%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96",
-        "source": "微博"
-      },
-      {
-        "title": "伊朗称已向敌方发射导弹",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E7%A7%B0%E5%B7%B2%E5%90%91%E6%95%8C%E6%96%B9%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9",
-        "source": "微博"
-      },
-      {
-        "title": "杨紫跨年夜台上变装原来是这样",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%8F%B0%E4%B8%8A%E5%8F%98%E8%A3%85%E5%8E%9F%E6%9D%A5%E6%98%AF%E8%BF%99%E6%A0%B7",
-        "source": "微博"
-      },
-      {
-        "title": "伊朗领空已关闭",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E9%A2%86%E7%A9%BA%E5%B7%B2%E5%85%B3%E9%97%AD",
-        "source": "微博"
-      },
-      {
-        "title": "短剧演员夸肖战",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E5%A4%B8%E8%82%96%E6%88%98",
-        "source": "微博"
-      },
-      {
-        "title": "爸爸去哪儿杨阳洋官宣恋情",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%88%B8%E7%88%B8%E5%8E%BB%E5%93%AA%E5%84%BF%E6%9D%A8%E9%98%B3%E6%B4%8B%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85",
-        "source": "微博"
-      },
-      {
-        "title": "苗苗把空地种成了可食花园",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E8%8B%97%E8%8B%97%E6%8A%8A%E7%A9%BA%E5%9C%B0%E7%A7%8D%E6%88%90%E4%BA%86%E5%8F%AF%E9%A3%9F%E8%8A%B1%E5%9B%AD",
-        "source": "微博"
-      },
-      {
-        "title": "伊朗",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97",
-        "source": "微博"
-      },
-      {
-        "title": "邓超昨天发疯今天拄拐",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E9%82%93%E8%B6%85%E6%98%A8%E5%A4%A9%E5%8F%91%E7%96%AF%E4%BB%8A%E5%A4%A9%E6%8B%84%E6%8B%90",
-        "source": "微博"
-      },
-      {
-        "title": "皮卡晨50万年薪入职新景区",
-        "hot": "",
-        "url": "https://s.weibo.com/weibo?q=%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA",
-        "source": "微博"
-      }
     ]
   },
   "github": [
     {
       "title": "zhinea/tinydroid —— An entire Android emulator in 50 MB of R",
-      "hot": "⭐ 5364",
+      "hot": "⭐ 5393",
       "url": "https://github.com/zhinea/tinydroid",
       "source": "GitHub",
       "tag": "Rust"
     },
     {
       "title": "DeadInternetStudios/wet-pixels —— Pixel art, solved. With dynamic lighting",
-      "hot": "⭐ 5293",
+      "hot": "⭐ 5305",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "everettjf/PocketNT —— Run Windows programs on Android without ",
-      "hot": "⭐ 5240",
+      "hot": "⭐ 5256",
       "url": "https://github.com/everettjf/PocketNT",
       "source": "GitHub",
       "tag": "C++"
     },
     {
       "title": "NarYuki/Droidmony —— HarmonyOS as an ordinary app on arm64 An",
-      "hot": "⭐ 3642",
+      "hot": "⭐ 3644",
       "url": "https://github.com/NarYuki/Droidmony",
       "source": "GitHub",
       "tag": "Kotlin"
@@ -592,14 +592,14 @@
     },
     {
       "title": "mino-minomushi/NatuPy —— 自然な乳揺れを、科学する。Natural Breast Motion Physi",
-      "hot": "⭐ 2512",
+      "hot": "⭐ 2523",
       "url": "https://github.com/mino-minomushi/NatuPy",
       "source": "GitHub",
       "tag": "Python"
     },
     {
       "title": "colombo-77/Trapman —— Endless honeypot maze for AI attack agen",
-      "hot": "⭐ 2431",
+      "hot": "⭐ 2459",
       "url": "https://github.com/colombo-77/Trapman",
       "source": "GitHub",
       "tag": "JavaScript"
@@ -613,14 +613,14 @@
     },
     {
       "title": "anomalyco/bleed —— A design tool in your browser. Layout, p",
-      "hot": "⭐ 2103",
+      "hot": "⭐ 2108",
       "url": "https://github.com/anomalyco/bleed",
       "source": "GitHub",
       "tag": ""
     },
     {
       "title": "WindySha/WinDroid —— Run unmodified Windows 10 Mobile (ARM64)",
-      "hot": "⭐ 1482",
+      "hot": "⭐ 1483",
       "url": "https://github.com/WindySha/WinDroid",
       "source": "GitHub",
       "tag": "C++"
@@ -634,28 +634,28 @@
     },
     {
       "title": "anomalyco/switchblade —— A native keyboard launcher for macOS, Wi",
-      "hot": "⭐ 1409",
+      "hot": "⭐ 1416",
       "url": "https://github.com/anomalyco/switchblade",
       "source": "GitHub",
       "tag": "C"
     },
     {
       "title": "EddizEge/nobody —— A man who does not exist, drawn live in ",
-      "hot": "⭐ 1300",
+      "hot": "⭐ 1302",
       "url": "https://github.com/EddizEge/nobody",
       "source": "GitHub",
       "tag": "TypeScript"
     },
     {
       "title": "34306/jinsb —— a random injection tool for sb and apps",
-      "hot": "⭐ 1292",
+      "hot": "⭐ 1299",
       "url": "https://github.com/34306/jinsb",
       "source": "GitHub",
       "tag": "Assembly"
     },
     {
       "title": "AffPapa/Kaban —— Kaban: Browser & Workspace — a Mac brows",
-      "hot": "⭐ 1240",
+      "hot": "⭐ 1243",
       "url": "https://github.com/AffPapa/Kaban",
       "source": "GitHub",
       "tag": "Swift"
